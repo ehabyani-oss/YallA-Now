@@ -19,3 +19,8 @@ Read it before writing UI code and run its "Before you finish" checklist before 
 - Schema lives in `supabase/migrations/` (applied to the Supabase project above). Add changes as new migrations; never edit applied ones.
 - Clients read the catalog (hotels, room_types, rate_plans, amenities, hotel_images, `hotel_summaries` view) directly.
 - Search, booking and cancelling go through RPCs: `search_available_rooms`, `create_booking`, `cancel_booking`. Clients cannot insert or update `bookings` directly.
+
+## Web app
+- Lives in `web/` (Vite, plain JavaScript, `@supabase/supabase-js`, Lucide icons). See `web/README.md`.
+- Bookings are made only with the `create_booking` / `cancel_booking` RPCs, never by inserting into `bookings`.
+- Amenity icons are picked in the app from `amenities.code` (`AMENITY_ICONS` in `web/src/main.js`); `amenities.icon` is ignored.
