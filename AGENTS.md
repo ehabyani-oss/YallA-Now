@@ -14,3 +14,8 @@ Read it before writing UI code and run its "Before you finish" checklist before 
 ## Project defaults
 - GitHub repo: `ehabyani-oss/YallA-Now`
 - Supabase project: "YallA Now Project", ref `grnxmkuacmbdloqzeyjl` (region eu-west-1). Use this project for all Supabase work unless told otherwise.
+
+## Database
+- Schema lives in `supabase/migrations/` (applied to the Supabase project above). Add changes as new migrations; never edit applied ones.
+- Clients read the catalog (hotels, room_types, rate_plans, amenities, hotel_images, `hotel_summaries` view) directly.
+- Search, booking and cancelling go through RPCs: `search_available_rooms`, `create_booking`, `cancel_booking`. Clients cannot insert or update `bookings` directly.
