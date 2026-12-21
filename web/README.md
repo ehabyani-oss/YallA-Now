@@ -47,3 +47,11 @@ To deploy a newer version: push, put the new commit SHA in `deploy/vercel-build.
 3. Set `hotels.tripadvisor_location_id` for each real hotel: the number after `-d` in its Tripadvisor URL.
 
 Until both are set the block stays hidden. Each hotel page view costs about 3 billable calls (details, reviews, photos).
+
+### Linking hotels (admin)
+The `tripadvisor-admin` Edge Function needs header `x-admin-token` (value: `select value from admin_settings where key = 'tripadvisor_admin_token'`).
+- `GET /functions/v1/tripadvisor-admin/key-check`: is the saved key valid (shows its shape, never its value)
+- `GET /functions/v1/tripadvisor-admin/candidates`: catalog matches for info-only hotels with no Location ID
+- `POST /functions/v1/tripadvisor-admin/sync-allowlist`: add every saved Location ID to the Tripadvisor allowlist
+
+Tripadvisor only returns details, reviews and photos for IDs on your allowlist, so run sync after setting IDs.
