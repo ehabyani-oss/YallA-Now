@@ -24,3 +24,12 @@ Read it before writing UI code and run its "Before you finish" checklist before 
 - Lives in `web/` (Vite, plain JavaScript, `@supabase/supabase-js`, Lucide icons). See `web/README.md`.
 - Bookings are made only with the `create_booking` / `cancel_booking` RPCs, never by inserting into `bookings`.
 - Amenity icons are picked in the app from `amenities.code` (`AMENITY_ICONS` in `web/src/main.js`); `amenities.icon` is ignored.
+
+## Tripadvisor
+- Hotel pages show live Tripadvisor ratings, reviews and photos from the Supabase Edge Function `tripadvisor`
+  (`supabase/functions/tripadvisor`), reached at `/api/ta/hotel/<hotel id>` (Vercel rewrite in `deploy/vercel.json`, Vite proxy in dev).
+- The API key lives only in the Edge Function secret `TRIPADVISOR_API_KEY`. Never put it in the web app or the repo.
+- Store only `hotels.tripadvisor_location_id`. Tripadvisor's terms forbid caching or storing anything else, so do not save
+  ratings, reviews or photos in tables, localStorage or a CDN cache.
+- Keep the required links back to Tripadvisor (name, review count, photos, "Read more…", "More on Tripadvisor",
+  "Write a review", "See all photos") and keep `/api/` disallowed in `web/public/robots.txt`.

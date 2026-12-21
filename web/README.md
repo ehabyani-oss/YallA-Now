@@ -40,3 +40,10 @@ Live at https://yalla-now.vercel.app (Vercel project `yalla-now`, team Ehab Yann
 Vercel isn't linked to GitHub, so each deploy uploads `deploy/vercel-build.sh` alone. That script downloads one pinned commit of this public repo and builds `web/`. Project settings: install command `echo skip`, build command `sh build.sh`, output directory `dist`.
 
 To deploy a newer version: push, put the new commit SHA in `deploy/vercel-build.sh`, and deploy that file again. Connecting the GitHub integration in Vercel would make deploys automatic on push.
+
+## Tripadvisor (live ratings and reviews)
+1. Get a Tripadvisor Terra (Discover) API key at tripadvisor.com/developers.
+2. In Supabase: Edge Functions → Secrets, add `TRIPADVISOR_API_KEY`.
+3. Set `hotels.tripadvisor_location_id` for each real hotel: the number after `-d` in its Tripadvisor URL.
+
+Until both are set the block stays hidden. Each hotel page view costs about 3 billable calls (details, reviews, photos).

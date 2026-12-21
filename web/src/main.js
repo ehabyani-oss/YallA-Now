@@ -177,7 +177,7 @@ function taSection(h) {
         <div>
           ${loc.name ? `<p class="ta-name">${taLink(links.main, `<span dir="auto">${esc(loc.name)}</span>`)}</p>` : ''}
           <div class="ta-score">
-            ${loc.rating != null ? `<span class="ta-rating">${esc(Number(loc.rating).toFixed(1))}</span>${ratingImg(loc.rating_icon_url, loc.rating)}` : ''}
+            ${loc.rating != null ? `<span class="ta-rating" aria-label="${esc(t('taRatingOf', loc.rating))}">${esc(Number(loc.rating).toFixed(1))}</span>${safeUrl(loc.rating_icon_url) ? `<img class="ta-bubbles" src="${esc(loc.rating_icon_url)}" alt="" height="20">` : ''}` : ''}
             ${taLink(links.main, esc(t('taBasedOn', Number(loc.review_count || 0).toLocaleString(locale()))), 'small')}
           </div>
           ${loc.ranking ? `<p class="muted small" dir="auto">${esc(loc.ranking)}</p>` : ''}

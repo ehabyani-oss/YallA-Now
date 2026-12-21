@@ -390,7 +390,7 @@ body:has(.compare-bar:not([hidden])) .toast { inset-block-end: calc(var(--s-9) +
 .ta-bar > span { display: block; block-size: 100%; background: var(--accent); border-radius: var(--r-full); }
 .ta-photos { display: grid; gap: var(--s-2); grid-template-columns: repeat(3, 1fr); }
 @media (min-width: 720px) { .ta-photos { grid-template-columns: repeat(6, 1fr); } }
-.ta-photos img { inline-size: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r-sm); background: var(--surface-muted); display: block; }
+.ta-photos img { inline-size: 100%; block-size: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r-sm); background: var(--surface-muted); display: block; }
 .ta-user { display: flex; align-items: center; gap: var(--s-2); margin-block-end: var(--s-1); }
 .ta-avatar { inline-size: 32px; block-size: 32px; border-radius: var(--r-full); object-fit: cover; background: var(--surface-muted); display: inline-grid; place-items: center; flex: none; }
 .ta-foot { display: flex; align-items: center; justify-content: space-between; gap: var(--s-4); margin: 0; }
