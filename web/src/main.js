@@ -62,6 +62,7 @@ const state = {
   bookingsStatus: 'idle',
   cancelConfirmId: null,
   reviewOpenId: null,
+  ta: { key: null, status: 'idle', data: null }, // live Tripadvisor block for the open hotel page (never stored)
 };
 
 const app = document.getElementById('main');
@@ -129,9 +130,92 @@ function validateSearch(s) {
   return null;
 }
 
+// ─── Tripadvisor ──────────────────────────────────────────────────────────────
+// Ratings, reviews and photos come live from our /api/ta proxy (Supabase Edge Function `tripadvisor`).
+// Tripadvisor's terms: nothing but the Location ID may be stored, review text must arrive by a script call to a path
+// our robots.txt disallows, and the name, review count and photos must link back to Tripadvisor.
+const TA_API = import.meta.env.VITE_TA_API || '/api/ta';
+const TA_TRUNCATE = 280;
+
+async function ensureTripadvisor(h) {
+  const key = `${h.id}:${getLang()}`;
+  if (!h.tripadvisor_location_id || state.ta.key === key) return;
+  state.ta = { key, status: 'loading', data: null };
+  let next;
+  try {
+    const res = await fetch(`${TA_API}/hotel/${encodeURIComponent(h.id)}?lang=${getLang()}`, { headers: { Accept: 'application/json' } });
+    const body = await res.json().catch(() => null);
+    next = res.ok && body?.location ? { status: 'ready', data: body } : { status: 'hidden', data: null };
+    if (!res.ok) console.info('Tripadvisor block hidden:', res.status, body?.error);
+  } catch (e) {
+    console.info('Tripadvisor block hidden:', e.message);
+    next = { status: 'hidden', data: null };
+  }
+  if (state.ta.key !== key) return; // the person moved on
+  state.ta = { key, ...next };
+  if (currentRoute().name === 'hotel') render();
+}
+
+const taLink = (url, html, cls = '') =>
+  safeUrl(url) ? `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener nofollow">${html}</a>` : html;
+
+function taSection(h) {
+  if (!h.tripadvisor_location_id || state.ta.key !== `${h.id}:${getLang()}`) return '';
+  if (state.ta.status === 'loading') {
+    return `<section class="ta" aria-busy="true"><h2>${t('taHeading')}</h2><p class="muted small">${t('taLoading')}</p><div class="sk-line w60"></div></section>`;
+  }
+  if (state.ta.status !== 'ready') return '';
+  const { location: loc, reviews = [], photos = [] } = state.ta.data;
+  const links = loc.links || {};
+  const ratingImg = (url, rating) =>
+    safeUrl(url) ? `<img class="ta-bubbles" src="${esc(url)}" alt="${esc(t('taRatingOf', rating))}" height="20">` : `<strong>${esc(t('taRatingOf', rating))}</strong>`;
+  const trip = t('taTrip');
+  return `
+    <section class="ta" aria-labelledby="ta-h">
+      <h2 id="ta-h">${t('taHeading')}</h2>
+      <div class="ta-summary">
+        <div>
+          ${loc.name ? `<p class="ta-name">${taLink(links.main, `<span dir="auto">${esc(loc.name)}</span>`)}</p>` : ''}
+          <div class="ta-score">
+            ${loc.rating != null ? `<span class="ta-rating">${esc(Number(loc.rating).toFixed(1))}</span>${ratingImg(loc.rating_icon_url, loc.rating)}` : ''}
+            ${taLink(links.main, esc(t('taBasedOn', Number(loc.review_count || 0).toLocaleString(locale()))), 'small')}
+          </div>
+          ${loc.ranking ? `<p class="muted small" dir="auto">${esc(loc.ranking)}</p>` : ''}
+        </div>
+        ${taLink(links.write_review, `${icon('star')}<span>${t('taWriteReview')}</span>`, 'btn btn-secondary')}
+      </div>
+      ${(loc.subratings || []).length ? `<ul class="ta-subratings">${loc.subratings.map((s) => `
+        <li><span dir="auto">${esc(s.name)}</span><span class="ta-bar" aria-hidden="true"><span style="inline-size:${Math.max(0, Math.min(100, Number(s.rating) * 20))}%"></span></span><strong>${esc(Number(s.rating).toFixed(1))}</strong></li>`).join('')}</ul>` : ''}
+      ${photos.length ? `
+        <h3 class="small-heading">${t('taPhotosHeading')}</h3>
+        <ul class="ta-photos">${photos.map((p) => `<li>${taLink(links.photos || links.main, `<img src="${esc(p.url)}" alt="${esc(p.caption)}" loading="lazy" width="240" height="160">`)}</li>`).join('')}</ul>
+        ${taLink(links.photos, `${t('taSeeAllPhotos')}${icon('external-link')}`, 'with-icon small')}` : ''}
+      ${reviews.length ? `<ul class="review-list ta-reviews">${reviews.map((r) => {
+        const long = (r.text || '').length > TA_TRUNCATE;
+        const text = long ? `${r.text.slice(0, TA_TRUNCATE).trimEnd()}…` : r.text || '';
+        return `
+        <li class="review">
+          <div class="ta-user">
+            ${safeUrl(r.user?.avatar_url) ? `<img class="ta-avatar" src="${esc(r.user.avatar_url)}" alt="" width="32" height="32" loading="lazy">` : `<span class="ta-avatar">${icon('user')}</span>`}
+            <span dir="auto">${esc(r.user?.name || '')}</span>
+            ${trip[r.trip_type] ? `<span class="muted small">· ${esc(trip[r.trip_type])}</span>` : ''}
+          </div>
+          <div class="card-meta">${ratingImg(r.rating_icon_url, r.rating)}${r.published ? `<span class="muted small">${fmtDate(String(r.published).slice(0, 10))}</span>` : ''}</div>
+          ${r.title ? `<strong dir="auto">${esc(r.title)}</strong>` : ''}
+          ${text ? `<p class="readable" dir="auto">${esc(text)}</p>` : ''}
+          ${long ? taLink(r.url, t('taReadMore'), 'small') : ''}
+        </li>`;
+      }).join('')}</ul>` : ''}
+      <p class="ta-foot">
+        ${taLink(links.main, `${t('taMoreReviews')}${icon('external-link')}`, 'with-icon')}
+        <span class="ta-attrib muted small">Tripadvisor</span>
+      </p>
+    </section>`;
+}
+
 // ─── Data ─────────────────────────────────────────────────────────────────────
 const HOTEL_SELECT = `
-  id, slug, name, description, address, city, country, star_rating, check_in_time, check_out_time, currency,
+  id, slug, name, description, address, city, country, star_rating, check_in_time, check_out_time, currency, tripadvisor_location_id,
   hotel_images ( url, caption, sort_order, room_type_id ),
   hotel_amenities ( amenities ( code, name ) ),
   reviews ( id, rating, title, body, created_at ),
@@ -536,6 +620,7 @@ function viewHotel(slug) {
           <div class="stay-box"><h3 class="small-heading">${t('yourStay')}</h3>${searchForm({ compact: true })}</div>
           <div class="room-list">${rooms}</div>
         </section>
+        ${taSection(h)}
         <section>
           <h2>${t('reviews')}</h2>
           ${reviews.length ? `<ul class="review-list">${reviews.map((r) => `
@@ -761,6 +846,10 @@ function render() {
     if (el && !el.disabled) el.value = value;
   });
   renderChrome();
+  if (route.name === 'hotel') {
+    const h = state.hotels.find((x) => x.slug === route.slug);
+    if (h) ensureTripadvisor(h);
+  }
   createIcons({ icons: ICONS, attrs: { 'stroke-width': 1.75 } });
   document.title = `Yalla Now${route.name === 'hotel' ? ` · ${state.hotels.find((h) => h.slug === route.slug)?.name || ''}` : ''}`;
 

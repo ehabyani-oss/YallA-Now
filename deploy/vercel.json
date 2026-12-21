@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/api/ta/:path*", "destination": "https://grnxmkuacmbdloqzeyjl.supabase.co/functions/v1/tripadvisor/:path*" }
+  ],
+  "headers": [
+    { "source": "/api/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] }
+  ]
+}
