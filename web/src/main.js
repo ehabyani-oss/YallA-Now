@@ -116,6 +116,8 @@ const ratingOf = (h) => {
 };
 const offersFor = (hotelId) => state.availability.filter((o) => o.hotel_id === hotelId);
 const cheapest = (offers) => offers.reduce((best, o) => (!best || Number(o.nightly_price) < Number(best.nightly_price) ? o : best), null);
+// A hotel with no room types is listed for information only: no prices, no booking.
+const isInfoOnly = (h) => !(h.room_types || []).length;
 const isPartner = (plan) => Boolean(plan.external_booking_url);
 
 function amenityChip(a) {
@@ -382,7 +384,7 @@ function filteredHotels() {
   const q = state.search.q;
   const list = state.hotels
     .map((h) => ({ h, offers: offersFor(h.id) }))
-    .filter(({ h, offers }) => offers.length && matchesQuery(h, q))
+    .filter(({ h, offers }) => (offers.length || isInfoOnly(h)) && matchesQuery(h, q))
     .filter(({ h, offers }) => {
       const codes = allAmenityCodes(h);
       switch (state.filter) {
@@ -395,7 +397,8 @@ function filteredHotels() {
       }
     })
     .map((x) => ({ ...x, best: cheapest(x.offers) }));
-  const byPrice = (a, b) => Number(a.best.nightly_price) - Number(b.best.nightly_price);
+  // Info-only hotels have no price, so they go after the priced ones.
+  const byPrice = (a, b) => (!a.best || !b.best ? !a.best - !b.best : Number(a.best.nightly_price) - Number(b.best.nightly_price));
   if (state.sort === 'price-asc') list.sort(byPrice);
   if (state.sort === 'price-desc') list.sort((a, b) => -byPrice(a, b));
   if (state.sort === 'stars') list.sort((a, b) => (b.h.star_rating || 0) - (a.h.star_rating || 0) || byPrice(a, b));
@@ -407,7 +410,7 @@ function hotelCard({ h, best }) {
   const fav = state.favorites.has(h.id);
   const inCompare = state.compare.includes(h.id);
   const rating = ratingOf(h);
-  const nights = Number(best.nights);
+  const nights = best ? Number(best.nights) : 0;
   return `
     <article class="card hotel-card">
       <div class="card-media">
@@ -421,15 +424,15 @@ function hotelCard({ h, best }) {
         <p class="muted with-icon">${icon('map-pin')}<span dir="auto">${esc([h.city, h.country].filter(Boolean).join(', '))}</span></p>
         <ul class="chip-list">${hotelAmenities(h).slice(0, 3).map(amenityChip).join('')}</ul>
         <div class="card-foot">
-          <div class="price">
+          ${best ? `<div class="price">
             <span class="muted small">${t('from')}</span>
             <strong>${money(best.nightly_price, best.currency)}</strong> <span class="muted small">${t('perNight')}</span>
             <div class="muted small">${t('totalFor', money(best.total_price, best.currency), t('nights', nights))}</div>
-          </div>
+          </div>` : `<div class="price"><span class="badge">${icon('info')}${t('infoOnly')}</span><div class="muted small">${t('infoOnlyCard')}</div></div>`}
           <div class="card-actions">
             <button class="btn btn-ghost ${inCompare ? 'is-on' : ''}" type="button" data-action="toggle-compare" data-id="${h.id}" aria-pressed="${inCompare}">
               ${icon(inCompare ? 'check' : 'scale')}<span>${inCompare ? t('comparing') : t('compare')}</span></button>
-            <a class="btn btn-secondary" href="#/hotel/${encodeURIComponent(h.slug)}">${t('viewRooms')}</a>
+            <a class="btn btn-secondary" href="#/hotel/${encodeURIComponent(h.slug)}">${best ? t('viewRooms') : t('viewDetails')}</a>
           </div>
         </div>
       </div>
@@ -586,6 +589,8 @@ function viewHotel(slug) {
   const rating = ratingOf(h);
   const fav = state.favorites.has(h.id);
   const reviews = [...(h.reviews || [])].sort((a, b) => b.created_at.localeCompare(a.created_at));
+  const infoOnly = isInfoOnly(h);
+  const taMain = state.ta.key === `${h.id}:${getLang()}` && state.ta.status === 'ready' ? state.ta.data.location.links?.main : '';
   let rooms;
   if (state.availabilityStatus === 'loading') rooms = `<div class="sk-line w60"></div><div class="card skeleton sk-room"></div>`;
   else if (state.availabilityStatus === 'error') rooms = `<p class="form-error" role="alert">${icon('circle-alert')}${esc(state.availabilityError)}</p>`;
@@ -613,13 +618,19 @@ function viewHotel(slug) {
         <section>
           <h2>${t('amenities')}</h2>
           <ul class="chip-list">${hotelAmenities(h).map(amenityChip).join('')}</ul>
-          <ul class="facts"><li>${icon('calendar')}${t('checkInFrom', fmtTime(h.check_in_time))}</li><li>${icon('calendar')}${t('checkOutUntil', fmtTime(h.check_out_time))}</li></ul>
+          ${infoOnly ? '' : `<ul class="facts"><li>${icon('calendar')}${t('checkInFrom', fmtTime(h.check_in_time))}</li><li>${icon('calendar')}${t('checkOutUntil', fmtTime(h.check_out_time))}</li></ul>`}
         </section>
+        ${infoOnly ? `
+        <section class="info-only" aria-labelledby="rooms-h">
+          <h2 id="rooms-h">${t('infoOnlyTitle')}</h2>
+          <p class="notice">${icon('info')}${t('infoOnlyText')}</p>
+          ${safeUrl(taMain) ? `<a class="btn btn-secondary" href="${esc(taMain)}" target="_blank" rel="noopener nofollow">${t('checkRates')}${icon('external-link')}</a>` : ''}
+        </section>` : `
         <section aria-labelledby="rooms-h">
           <h2 id="rooms-h">${t('chooseRoom')}</h2>
           <div class="stay-box"><h3 class="small-heading">${t('yourStay')}</h3>${searchForm({ compact: true })}</div>
           <div class="room-list">${rooms}</div>
-        </section>
+        </section>`}
         ${taSection(h)}
         <section>
           <h2>${t('reviews')}</h2>
@@ -772,7 +783,7 @@ function viewCompare() {
             <button class="btn btn-ghost btn-sm" type="button" data-action="toggle-compare" data-id="${h.id}">${icon('x')}<span>${t('remove')}</span></button>
           </th>`).join('')}</tr></thead>
         <tbody>
-          ${row(t('lowestPrice'), data.map(({ h, best }) => (best ? `<strong>${money(best.nightly_price, best.currency)}</strong>` : `<span class="muted">${t('soldOut')}</span>`)))}
+          ${row(t('lowestPrice'), data.map(({ h, best }) => (best ? `<strong>${money(best.nightly_price, best.currency)}</strong>` : `<span class="muted">${isInfoOnly(h) ? t('infoOnly') : t('soldOut')}</span>`)))}
           ${row(t('stayTotal'), data.map(({ best }) => (best ? money(best.total_price, best.currency) : '—')))}
           ${row(t('stars'), data.map(({ h }) => stars(h.star_rating) || '—'))}
           ${row(t('guestRating'), data.map(({ rating }) => (rating ? `${rating.avg.toFixed(1)} · ${t('reviewCount', rating.count)}` : '—')))}

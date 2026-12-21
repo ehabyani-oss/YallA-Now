@@ -155,6 +155,12 @@ const strings = {
     yes: 'متاح',
     no: 'غير متاح',
     soldOut: 'مكتمل في التواريخ دي',
+    infoOnly: 'معلومات فقط',
+    infoOnlyCard: 'الأسعار والحجز مش متاحين على يلا ناو لسه',
+    infoOnlyTitle: 'الفندق ده للمعلومات بس',
+    infoOnlyText: 'لسه مفيش أسعار ولا حجز للفندق ده على يلا ناو. شوف تقييمات المسافرين، أو اعرف الأسعار من Tripadvisor.',
+    checkRates: 'شوف الأسعار والأماكن المتاحة على Tripadvisor',
+    viewDetails: 'اعرض التفاصيل',
     // errors from the database, translated
     errors: {
       'not enough rooms available for these dates': 'الغرف خلصت في التواريخ دي. اختار غرفة أو تواريخ تانية.',
@@ -322,6 +328,12 @@ const strings = {
     yes: 'Available',
     no: 'Not available',
     soldOut: 'Sold out for these dates',
+    infoOnly: 'Info only',
+    infoOnlyCard: 'Prices and booking aren’t on Yalla Now yet',
+    infoOnlyTitle: 'This hotel is listed for information',
+    infoOnlyText: 'There are no prices or bookings for this hotel on Yalla Now yet. See what travellers say, or check rates on Tripadvisor.',
+    checkRates: 'Check rates & availability on Tripadvisor',
+    viewDetails: 'View details',
     errors: {
       'not enough rooms available for these dates': 'There are no rooms left for these dates. Pick another room or other dates.',
       'too many guests for this room': 'Too many guests for this room. Add a room or choose a bigger room.',
@@ -367,7 +379,7 @@ export const CITY_ALIASES = {
   'القاهرة': 'cairo', 'القاهره': 'cairo', 'دبي': 'dubai', 'دبى': 'dubai', 'عمان': 'amman', 'عمّان': 'amman',
   'اسطنبول': 'istanbul', 'إسطنبول': 'istanbul', 'مراكش': 'marrakech', 'الغردقة': 'hurghada', 'الغردقه': 'hurghada',
   'الجونة': 'hurghada', 'دهب': 'sinai', 'سيناء': 'sinai', 'جنوب سيناء': 'south sinai', 'شرم الشيخ': 'sinai',
-  'مصر': 'egypt', 'الإمارات': 'emirates', 'الاردن': 'jordan', 'الأردن': 'jordan', 'تركيا': 'türkiye', 'المغرب': 'morocco',
+  'الجيزة': 'giza', 'الجيزه': 'giza', 'أسوان': 'aswan', 'اسوان': 'aswan', 'مصر': 'egypt', 'الإمارات': 'emirates', 'الاردن': 'jordan', 'الأردن': 'jordan', 'تركيا': 'türkiye', 'المغرب': 'morocco',
 };
 
 setLang(lang);

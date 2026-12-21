@@ -23,6 +23,8 @@ Read it before writing UI code and run its "Before you finish" checklist before 
 ## Web app
 - Lives in `web/` (Vite, plain JavaScript, `@supabase/supabase-js`, Lucide icons). See `web/README.md`.
 - Bookings are made only with the `create_booking` / `cancel_booking` RPCs, never by inserting into `bookings`.
+- A hotel with no room types is "info only" (`isInfoOnly` in `web/src/main.js`): it is listed and searchable but shows no price and
+  can't be booked. The real hotels in `supabase/seed_real_hotels.sql` are info only until real rates are added.
 - Amenity icons are picked in the app from `amenities.code` (`AMENITY_ICONS` in `web/src/main.js`); `amenities.icon` is ignored.
 
 ## Tripadvisor
