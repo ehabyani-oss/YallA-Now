@@ -32,3 +32,11 @@ Pages use the URL hash (`#/hotel/<slug>`, `#/account`, `#/compare`, `#/signin`),
 - `src/main.js`: state, data loading, views and actions
 - `src/i18n.js`: Arabic and English text, database error messages translated for people
 - `src/style.css`: design tokens (light and dark) per `.agents/skills/design-taste/SKILL.md`
+
+## Deployment (Vercel)
+
+Live at https://yalla-now.vercel.app (Vercel project `yalla-now`, team Ehab Yanni).
+
+Vercel isn't linked to GitHub, so each deploy uploads `deploy/vercel-build.sh` alone. That script downloads one pinned commit of this public repo and builds `web/`. Project settings: install command `echo skip`, build command `sh build.sh`, output directory `dist`.
+
+To deploy a newer version: push, put the new commit SHA in `deploy/vercel-build.sh`, and deploy that file again. Connecting the GitHub integration in Vercel would make deploys automatic on push.
