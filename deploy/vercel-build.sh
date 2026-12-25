@@ -1,7 +1,7 @@
 #!/bin/sh
 # Builds the Yalla Now web app from a pinned, public commit of github.com/ehabyani-oss/YallA-Now.
 set -e
-SHA=e852bc8bc69671dc9b4d7c889757e6ca375c103d
+SHA=8932609251f23094aa646c84b220fc6baa9930b2
 rm -rf repo dist
 mkdir repo
 curl -fsSL "https://codeload.github.com/ehabyani-oss/YallA-Now/tar.gz/$SHA" | tar -xz -C repo --strip-components=1
