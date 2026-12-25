@@ -65,6 +65,7 @@ const state = {
   cancelConfirmId: null,
   reviewOpenId: null,
   ta: { key: null, status: 'idle', data: null },
+  cityPhotos: { status: 'idle', photos: {} }, // Unsplash photos for the Destinations section
   weather: { key: null, status: 'idle', days: [], partial: false }, // Open-Meteo forecast for the open hotel page // live Tripadvisor block for the open hotel page (never stored)
 };
 
@@ -316,6 +317,50 @@ function weatherSection(h) {
       <p class="muted small"><a href="https://open-meteo.com/" target="_blank" rel="noopener">${t('weatherSource')}</a></p>`;
   } else return '';
   return `<section class="wx" aria-labelledby="wx-h"><h2 id="wx-h">${t('weatherHeading')}</h2>${body}</section>`;
+}
+
+// ─── Destinations (photos from Unsplash via /api/photos) ──────────────────────
+const PHOTOS_API = import.meta.env.VITE_PHOTOS_API || '/api/photos';
+async function loadCityPhotos() {
+  if (state.cityPhotos.status !== 'idle') return;
+  state.cityPhotos = { status: 'loading', photos: {} };
+  try {
+    const res = await fetch(PHOTOS_API, { headers: { Accept: 'application/json' } });
+    const body = await res.json().catch(() => null);
+    state.cityPhotos = res.ok && body?.photos ? { status: 'ready', photos: body.photos } : { status: 'none', photos: {} };
+    if (!res.ok) console.info('City photos off:', res.status, body?.error);
+  } catch (e) {
+    console.info('City photos off:', e.message);
+    state.cityPhotos = { status: 'none', photos: {} };
+  }
+  if (currentRoute().name === 'home') render();
+}
+
+const cityName = (c) => t('cityNames')[c] || c;
+function destinationsHtml() {
+  if (state.catalogStatus !== 'ready') return '';
+  const counts = new Map();
+  state.hotels.forEach((h) => counts.set(h.city, (counts.get(h.city) || 0) + 1));
+  const cities = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  if (cities.length < 2) return '';
+  return `
+    <section class="destinations" aria-labelledby="dest-h">
+      <h2 id="dest-h">${t('destinations')}</h2>
+      <p class="muted">${t('destinationsText')}</p>
+      <ul class="dest-grid">${cities.map(([city, n]) => {
+        const p = state.cityPhotos.photos[city];
+        const img = p && safeUrl(p.url)
+          ? `<img src="${esc(p.url)}" alt="${esc(p.alt)}" loading="lazy" width="800" height="533" style="background:${esc(/^#[0-9a-f]{6}$/i.test(p.color) ? p.color : '#ccc')}">`
+          : `<div class="dest-fallback">${icon('map-pin')}</div>`;
+        return `<li class="dest-card">
+          <button type="button" class="dest-btn" data-action="pick-city" data-city="${esc(city)}" aria-pressed="${state.search.q === city}">
+            ${img}
+            <span class="dest-label"><strong>${esc(cityName(city))}</strong><span class="small">${t('hotelsInCity', n)}</span></span>
+          </button>
+          ${p && safeUrl(p.by_url) ? `<p class="dest-credit">${esc(t('photoBy', p.by))} <a href="${esc(p.by_url)}" target="_blank" rel="noopener">${esc(p.by)}</a> · <a href="${esc(p.unsplash_url)}" target="_blank" rel="noopener">Unsplash</a></p>` : ''}
+        </li>`;
+      }).join('')}</ul>
+    </section>`;
 }
 
 // ─── Data ─────────────────────────────────────────────────────────────────────
@@ -583,6 +628,7 @@ function viewHome() {
       <p class="lead muted">${t('heroText')}</p>
       ${searchForm()}
     </section>
+    ${destinationsHtml()}
     <section class="results" aria-labelledby="results-h">
       <h2 id="results-h" class="sr-only">${t('filters')}</h2>
       <div class="toolbar">
@@ -985,6 +1031,7 @@ function render() {
   });
   renderChrome();
   mountHotelMap();
+  if (route.name === 'home') loadCityPhotos();
   if (route.name === 'hotel') {
     const h = state.hotels.find((x) => x.slug === route.slug);
     if (h) { ensureTripadvisor(h); ensureWeather(h); }
@@ -1066,6 +1113,13 @@ app.addEventListener('click', async (e) => {
       state.search.q = '';
       localStorage.setItem('yalla.search', JSON.stringify(state.search));
       return render();
+    case 'pick-city':
+      skipDraftRestore = true;
+      state.search.q = state.search.q === el.dataset.city ? '' : el.dataset.city;
+      localStorage.setItem('yalla.search', JSON.stringify(state.search));
+      render();
+      document.getElementById('results')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      return;
     case 'clear-compare': state.compare = []; saveCompare(); return render();
     case 'book':
       if (!state.user) {

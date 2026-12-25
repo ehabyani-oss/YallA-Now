@@ -33,6 +33,9 @@ Read it before writing UI code and run its "Before you finish" checklist before 
 - The header currency picker shows approximate prices (`web/src/currency.js`, ExchangeRate-API open endpoint, no key).
   Rates are cached until their next daily update, as its terms ask. Bookings are always charged in the hotel's currency.
   Data credits (OpenStreetMap, Open-Meteo, ExchangeRate-API) live in the site footer; keep them.
+- The home page "Destinations" section gets one Unsplash photo per city from the `city-photos` Edge Function
+  (`/api/photos`). The key is the Edge Function secret `UNSPLASH_ACCESS_KEY`; without it the cards show an icon instead.
+  Keep the photographer and Unsplash credit links (with the utm parameters) under each photo.
 - Amenity icons are picked in the app from `amenities.code` (`AMENITY_ICONS` in `web/src/main.js`); `amenities.icon` is ignored.
 
 ## Tripadvisor

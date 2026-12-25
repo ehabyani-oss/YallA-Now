@@ -64,3 +64,8 @@ Run in the Supabase SQL editor, in this order:
 4. `supabase/seed_real_hotels.sql`: 8 real hotels, info only
 
 Edge Functions live in `supabase/functions/`. Secrets (`TRIPADVISOR_API_KEY`) and the admin token are never in the repo.
+
+## Unsplash city photos
+1. Create a free app at unsplash.com/developers and copy its **Access Key** (not the Secret key).
+2. Supabase → Edge Functions → Secrets: add `UNSPLASH_ACCESS_KEY`.
+The Destinations cards then show a photo of each city with the photographer's credit.
