@@ -55,3 +55,12 @@ The `tripadvisor-admin` Edge Function needs header `x-admin-token` (value: `sele
 - `POST /functions/v1/tripadvisor-admin/sync-allowlist`: add every saved Location ID to the Tripadvisor allowlist
 
 Tripadvisor only returns details, reviews and photos for IDs on your allowlist, so run sync after setting IDs.
+
+## Rebuilding the database
+Run in the Supabase SQL editor, in this order:
+1. Every file in `supabase/migrations/` (oldest first)
+2. `supabase/seed.sql`: amenities and 7 sample hotels
+3. `supabase/seed_extra_hotels.sql`: 3 more sample hotels
+4. `supabase/seed_real_hotels.sql`: 8 real hotels, info only
+
+Edge Functions live in `supabase/functions/`. Secrets (`TRIPADVISOR_API_KEY`) and the admin token are never in the repo.
