@@ -394,3 +394,8 @@ body:has(.compare-bar:not([hidden])) .toast { inset-block-end: calc(var(--s-9) +
 .ta-user { display: flex; align-items: center; gap: var(--s-2); margin-block-end: var(--s-1); }
 .ta-avatar { inline-size: 32px; block-size: 32px; border-radius: var(--r-full); object-fit: cover; background: var(--surface-muted); display: inline-grid; place-items: center; flex: none; }
 .ta-foot { display: flex; align-items: center; justify-content: space-between; gap: var(--s-4); margin: 0; }
+
+/* ── Hotel location map ── */
+.hotel-map { block-size: 320px; border-radius: var(--r-md); border: 1px solid var(--border); background: var(--surface-muted); margin-block-end: var(--s-2); z-index: 0; }
+@media (max-width: 480px) { .hotel-map { block-size: 240px; } }
+.hotel-map .leaflet-control-attribution { font-size: var(--fs-xs); }

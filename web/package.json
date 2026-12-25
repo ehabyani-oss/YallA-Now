@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.121.0",
+    "leaflet": "^1.9.4",
     "lucide": "^1.94.0"
   },
   "devDependencies": {

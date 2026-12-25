@@ -117,6 +117,7 @@ const ratingOf = (h) => {
 const offersFor = (hotelId) => state.availability.filter((o) => o.hotel_id === hotelId);
 const cheapest = (offers) => offers.reduce((best, o) => (!best || Number(o.nightly_price) < Number(best.nightly_price) ? o : best), null);
 // A hotel with no room types is listed for information only: no prices, no booking.
+const hasCoords = (h) => Number.isFinite(Number(h.latitude)) && Number.isFinite(Number(h.longitude)) && h.latitude !== null && h.longitude !== null;
 const isInfoOnly = (h) => !(h.room_types || []).length;
 const isPartner = (plan) => Boolean(plan.external_booking_url);
 
@@ -217,7 +218,7 @@ function taSection(h) {
 
 // ─── Data ─────────────────────────────────────────────────────────────────────
 const HOTEL_SELECT = `
-  id, slug, name, description, address, city, country, star_rating, check_in_time, check_out_time, currency, tripadvisor_location_id,
+  id, slug, name, description, address, city, country, star_rating, check_in_time, check_out_time, currency, tripadvisor_location_id, latitude, longitude, is_sample,
   hotel_images ( url, caption, sort_order, room_type_id ),
   hotel_amenities ( amenities ( code, name ) ),
   reviews ( id, rating, title, body, created_at ),
@@ -620,6 +621,15 @@ function viewHotel(slug) {
           <ul class="chip-list">${hotelAmenities(h).map(amenityChip).join('')}</ul>
           ${infoOnly ? '' : `<ul class="facts"><li>${icon('calendar')}${t('checkInFrom', fmtTime(h.check_in_time))}</li><li>${icon('calendar')}${t('checkOutUntil', fmtTime(h.check_out_time))}</li></ul>`}
         </section>
+        ${hasCoords(h) ? `
+        <section aria-labelledby="map-h">
+          <h2 id="map-h">${t('location')}</h2>
+          <div id="hotel-map" class="hotel-map" dir="ltr" role="region" aria-label="${esc(t('mapLabel', h.name))}"
+            data-lat="${Number(h.latitude)}" data-lng="${Number(h.longitude)}" data-label="${esc(h.name)}" data-approx="${h.is_sample ? '1' : ''}"></div>
+          ${h.is_sample
+            ? `<p class="muted small with-icon">${icon('info')}${t('approxArea')}</p>`
+            : `<a class="with-icon small" href="https://www.openstreetmap.org/?mlat=${Number(h.latitude)}&amp;mlon=${Number(h.longitude)}#map=17/${Number(h.latitude)}/${Number(h.longitude)}" target="_blank" rel="noopener">${t('openBigMap')}${icon('external-link')}</a>`}
+        </section>` : ''}
         ${infoOnly ? `
         <section class="info-only" aria-labelledby="rooms-h">
           <h2 id="rooms-h">${t('infoOnlyTitle')}</h2>
@@ -857,6 +867,7 @@ function render() {
     if (el && !el.disabled) el.value = value;
   });
   renderChrome();
+  mountHotelMap();
   if (route.name === 'hotel') {
     const h = state.hotels.find((x) => x.slug === route.slug);
     if (h) ensureTripadvisor(h);
@@ -875,6 +886,18 @@ function render() {
       if (caret !== null && 'setSelectionRange' in el) try { el.setSelectionRange(caret, caret); } catch { /* not a text input */ }
     }
   }
+}
+
+// The page is re-rendered with innerHTML, so the old map is removed and a new one is drawn each time.
+let hotelMap = null;
+async function mountHotelMap() {
+  if (hotelMap) { hotelMap.remove(); hotelMap = null; }
+  const el = document.getElementById('hotel-map');
+  if (!el) return;
+  const { mountMap } = await import('./map.js');
+  if (!el.isConnected) return; // the page changed while Leaflet was loading
+  if (hotelMap) hotelMap.remove();
+  hotelMap = mountMap(el, { lat: Number(el.dataset.lat), lng: Number(el.dataset.lng), label: el.dataset.label, approx: Boolean(el.dataset.approx) });
 }
 
 // ─── Actions ──────────────────────────────────────────────────────────────────

@@ -51,3 +51,17 @@ from public.hotels h
 where slug in ('marriott-mena-house-cairo','four-seasons-cairo-nile-plaza','sofitel-legend-old-cataract-aswan','atlantis-the-palm-dubai',
                'burj-al-arab-jumeirah','ciragan-palace-kempinski-istanbul','la-mamounia-marrakech','four-seasons-amman')
 order by city;
+
+-- Map coordinates from OpenStreetMap (© OpenStreetMap contributors, ODbL), looked up with Nominatim on 2026-12-25.
+update public.hotels h set latitude = v.lat, longitude = v.lon
+from (values
+  ('marriott-mena-house-cairo', 29.9858579, 31.1327491),
+  ('four-seasons-cairo-nile-plaza', 30.0362273, 31.2293727),
+  ('sofitel-legend-old-cataract-aswan', 24.0823108, 32.8877916),
+  ('atlantis-the-palm-dubai', 25.1304806, 55.1171610),
+  ('burj-al-arab-jumeirah', 25.1413271, 55.1853967),
+  ('ciragan-palace-kempinski-istanbul', 41.0434671, 29.0153145),
+  ('la-mamounia-marrakech', 31.6213829, -7.9974419),
+  ('four-seasons-amman', 31.9617045, 35.8809871)
+) as v(slug, lat, lon)
+where h.slug = v.slug;
