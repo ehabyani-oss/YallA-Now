@@ -7,6 +7,7 @@ import {
 } from 'lucide';
 import { db } from './supabase.js';
 import { t, getLang, setLang, errorText, CITY_ALIASES } from './i18n.js';
+import { DISPLAY_CURRENCIES, getDisplayCurrency, setDisplayCurrency, loadRates, convert } from './currency.js';
 
 const ICONS = {
   Wifi, Waves, Dumbbell, Sparkles, Car, Bus, Utensils, Umbrella, Baby, Snowflake, Wine, DoorOpen, Eye, CookingPot,
@@ -82,6 +83,14 @@ function money(value, currency) {
   } catch {
     return `${Math.round(Number(value || 0))} ${currency || ''}`;
   }
+}
+// "≈ US$78" under a price when the person picked a display currency that differs from the hotel's.
+function approx(value, currency) {
+  const to = getDisplayCurrency();
+  if (!to || to === currency) return '';
+  const v = convert(value, currency, to);
+  if (v == null) return '';
+  return `<span class="approx muted small" title="${esc(t('approxNote'))}">≈ ${money(v, to)}</span>`;
 }
 const fmtDate = (iso) =>
   new Intl.DateTimeFormat(locale(), { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(`${iso}T12:00:00`));
@@ -521,6 +530,7 @@ function hotelCard({ h, best }) {
           ${best ? `<div class="price">
             <span class="muted small">${t('from')}</span>
             <strong>${money(best.nightly_price, best.currency)}</strong> <span class="muted small">${t('perNight')}</span>
+            ${approx(best.nightly_price, best.currency)}
             <div class="muted small">${t('totalFor', money(best.total_price, best.currency), t('nights', nights))}</div>
           </div>` : `<div class="price"><span class="badge">${icon('info')}${t('infoOnly')}</span><div class="muted small">${t('infoOnlyCard')}</div></div>`}
           <div class="card-actions">
@@ -662,6 +672,7 @@ function roomCard(h, room) {
               <div class="plan-info"><strong>${esc(plan.name)}</strong>${planBadges(plan)}</div>
               <div class="plan-price">
                 <strong>${money(plan.price_per_night, h.currency)}</strong> <span class="muted small">${t('perNight')}</span>
+                ${approx(plan.price_per_night, h.currency)}
                 ${offer ? `<div class="muted small">${t('totalFor', money(offer.total_price, offer.currency), t('nights', Number(offer.nights)))}</div>` : ''}
               </div>
               <div class="plan-action">${action}</div>
@@ -791,7 +802,7 @@ function bookingItem(b) {
         ${b.special_requests ? `<p class="muted small">${esc(b.special_requests)}</p>` : ''}
       </div>
       <div class="booking-side">
-        <strong class="price-lg">${money(b.total_price, b.currency)}</strong>
+        <strong class="price-lg">${money(b.total_price, b.currency)}</strong>${approx(b.total_price, b.currency)}
         ${upcoming && !confirming ? `<button class="btn btn-ghost btn-danger" type="button" data-action="cancel-booking" data-id="${b.id}">${t('cancelBooking')}</button>` : ''}
         ${confirming ? `<div class="confirm-row" role="group">
             <button class="btn btn-danger-solid" type="button" data-action="confirm-cancel" data-id="${b.id}">${t('confirmCancel')}</button>
@@ -887,7 +898,7 @@ function viewCompare() {
             <button class="btn btn-ghost btn-sm" type="button" data-action="toggle-compare" data-id="${h.id}">${icon('x')}<span>${t('remove')}</span></button>
           </th>`).join('')}</tr></thead>
         <tbody>
-          ${row(t('lowestPrice'), data.map(({ h, best }) => (best ? `<strong>${money(best.nightly_price, best.currency)}</strong>` : `<span class="muted">${isInfoOnly(h) ? t('infoOnly') : t('soldOut')}</span>`)))}
+          ${row(t('lowestPrice'), data.map(({ h, best }) => (best ? `<strong>${money(best.nightly_price, best.currency)}</strong>${approx(best.nightly_price, best.currency)}` : `<span class="muted">${isInfoOnly(h) ? t('infoOnly') : t('soldOut')}</span>`)))}
           ${row(t('stayTotal'), data.map(({ best }) => (best ? money(best.total_price, best.currency) : '—')))}
           ${row(t('stars'), data.map(({ h }) => stars(h.star_rating) || '—'))}
           ${row(t('guestRating'), data.map(({ rating }) => (rating ? `${rating.avg.toFixed(1)} · ${t('reviewCount', rating.count)}` : '—')))}
@@ -902,6 +913,18 @@ function viewCompare() {
 }
 
 function renderChrome() {
+  const sel = document.getElementById('currencySelect');
+  sel.setAttribute('aria-label', t('currencyLabel'));
+  sel.title = t('currencyLabel');
+  sel.innerHTML = [['', t('currencyOriginal')], ...DISPLAY_CURRENCIES.map((c) => [c, c])]
+    .map(([v, label]) => `<option value="${v}" ${v === getDisplayCurrency() ? 'selected' : ''}>${label}</option>`).join('');
+  document.getElementById('footerCredits').innerHTML = `
+    <h2 class="small-heading">${t('creditsTitle')}</h2>
+    <ul class="credits">
+      <li><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">${t('creditMaps')}</a></li>
+      <li><a href="https://open-meteo.com/" target="_blank" rel="noopener">${t('creditWeather')}</a></li>
+      <li><a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">${t('creditFx')}</a></li>
+    </ul>`;
   document.getElementById('langToggle').innerHTML = `${icon('languages')}<span>${t('switchLang')}</span>`;
   document.getElementById('langToggle').setAttribute('lang', getLang() === 'ar' ? 'en' : 'ar');
   const account = document.getElementById('accountLink');
@@ -1085,6 +1108,13 @@ document.getElementById('compareBar').addEventListener('click', (e) => {
     render();
   }
 });
+document.getElementById('currencySelect').addEventListener('change', async (e) => {
+  setDisplayCurrency(e.target.value);
+  if (e.target.value) await loadRates();
+  render();
+});
+if (getDisplayCurrency()) loadRates().then((ok) => ok && render());
+
 document.getElementById('langToggle').addEventListener('click', () => {
   setLang(getLang() === 'ar' ? 'en' : 'ar');
   render();

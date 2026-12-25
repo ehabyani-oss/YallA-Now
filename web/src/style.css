@@ -405,3 +405,38 @@ body:has(.compare-bar:not([hidden])) .toast { inset-block-end: calc(var(--s-9) +
 .wx-day { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s-1); padding: var(--s-3); border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface-raised); }
 .wx-icon { inline-size: 28px; block-size: 28px; color: var(--accent); }
 .wx .muted > .icon { vertical-align: -3px; margin-inline-end: var(--s-1); }
+
+/* ── Currency picker and approximate prices ── */
+.currency-select {
+  min-height: 40px; padding-block: var(--s-2); padding-inline: var(--s-3) var(--s-6); border-radius: var(--r-sm);
+  border: 1px solid var(--border); background-color: var(--surface); color: var(--text); font: inherit; font-size: var(--fs-sm); font-weight: 600;
+  max-inline-size: 9.5rem;
+}
+.approx { display: block; }
+
+/* ── Footer credits ── */
+.site-footer { border-block-start: 1px solid var(--border); margin-block-start: var(--s-8); padding-block: var(--s-6) var(--s-9); color: var(--text-muted); }
+.credits { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); margin-block-start: var(--s-2); font-size: var(--fs-sm); }
+.credits a { color: var(--text-muted); }
+.brand { white-space: nowrap; }
+.currency-select { min-inline-size: 5rem; }
+@media (max-width: 440px) {
+  .header-inner { gap: var(--s-2); }
+  .header-actions { gap: var(--s-1); }
+  /* Keep the language name for screen readers; show only the icon on small phones. */
+  #langToggle { padding-inline: var(--s-2); }
+  #langToggle span { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  #accountLink { padding-inline: var(--s-3); }
+}
+@media (max-width: 440px) {
+  .brand { font-size: var(--fs-lg); }
+  .currency-select { min-inline-size: 4.5rem; max-inline-size: 5.5rem; padding-inline: var(--s-2) var(--s-5); }
+  #accountLink { padding-inline: var(--s-2); }
+}
+@media (max-width: 340px) {
+  #accountLink span { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+@media (max-width: 440px) {
+  .currency-select { inline-size: 5.5rem; min-inline-size: 0; max-inline-size: none; }
+  .header-actions { gap: 2px; }
+}
