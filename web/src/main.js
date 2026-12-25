@@ -3,7 +3,7 @@ import {
   createIcons, Wifi, Waves, Dumbbell, Sparkles, Car, Bus, Utensils, Umbrella, Baby, Snowflake, Wine, DoorOpen,
   Eye, CookingPot, Bath, Laptop, Coffee, Heart, Search, MapPin, Star, User, X, Check, Languages, ArrowLeft,
   ArrowRight, Calendar, Users, LogOut, Scale, CircleAlert, ExternalLink, BedDouble, Ruler, Hotel, Trash2,
-  CircleCheck, Info,
+  CircleCheck, Info, Sun, CloudSun, Cloud, CloudFog, CloudDrizzle, CloudRain, CloudSnow, CloudLightning, Droplets,
 } from 'lucide';
 import { db } from './supabase.js';
 import { t, getLang, setLang, errorText, CITY_ALIASES } from './i18n.js';
@@ -12,6 +12,7 @@ const ICONS = {
   Wifi, Waves, Dumbbell, Sparkles, Car, Bus, Utensils, Umbrella, Baby, Snowflake, Wine, DoorOpen, Eye, CookingPot,
   Bath, Laptop, Coffee, Heart, Search, MapPin, Star, User, X, Check, Languages, ArrowLeft, ArrowRight, Calendar,
   Users, LogOut, Scale, CircleAlert, ExternalLink, BedDouble, Ruler, Hotel, Trash2, CircleCheck, Info,
+  Sun, CloudSun, Cloud, CloudFog, CloudDrizzle, CloudRain, CloudSnow, CloudLightning, Droplets,
 };
 // The icon is chosen from the amenity code, so the app doesn't depend on what's stored in amenities.icon.
 const AMENITY_ICONS = {
@@ -62,7 +63,8 @@ const state = {
   bookingsStatus: 'idle',
   cancelConfirmId: null,
   reviewOpenId: null,
-  ta: { key: null, status: 'idle', data: null }, // live Tripadvisor block for the open hotel page (never stored)
+  ta: { key: null, status: 'idle', data: null },
+  weather: { key: null, status: 'idle', days: [], partial: false }, // Open-Meteo forecast for the open hotel page // live Tripadvisor block for the open hotel page (never stored)
 };
 
 const app = document.getElementById('main');
@@ -214,6 +216,97 @@ function taSection(h) {
         <span class="ta-attrib muted small">Tripadvisor</span>
       </p>
     </section>`;
+}
+
+// ─── Weather (Open-Meteo, free, no key) ──────────────────────────────────────
+// The browser asks Open-Meteo directly. It forecasts about 16 days ahead, so we only ask for the nights of the
+// stay that fall inside that window. Open-Meteo's licence (CC BY 4.0) asks for the credit link under the forecast.
+const FORECAST_DAYS = 16;
+// WMO weather codes grouped into the few kinds we show.
+function weatherKind(code) {
+  if (code === 0) return ['clear', 'sun'];
+  if (code <= 2) return ['partly', 'cloud-sun'];
+  if (code === 3) return ['cloudy', 'cloud'];
+  if (code === 45 || code === 48) return ['fog', 'cloud-fog'];
+  if (code >= 51 && code <= 57) return ['drizzle', 'cloud-drizzle'];
+  if ((code >= 61 && code <= 67) || (code >= 80 && code <= 82)) return ['rain', 'cloud-rain'];
+  if ((code >= 71 && code <= 77) || code === 85 || code === 86) return ['snow', 'cloud-snow'];
+  if (code >= 95) return ['storm', 'cloud-lightning'];
+  return ['cloudy', 'cloud'];
+}
+
+function weatherWindow() {
+  const s = state.search;
+  if (validateSearch(s)) return null;
+  const lastNight = addDays(s.checkOut, -1);
+  const start = s.checkIn < todayISO() ? todayISO() : s.checkIn;
+  const limit = addDays(todayISO(), FORECAST_DAYS - 1);
+  const end = lastNight < limit ? lastNight : limit;
+  return { start, end, far: start > end, partial: lastNight > limit };
+}
+
+async function ensureWeather(h) {
+  if (!hasCoords(h)) return;
+  const win = weatherWindow();
+  if (!win) return;
+  const key = `${h.id}:${win.start}:${win.end}`;
+  if (state.weather.key === key) return;
+  if (win.far) {
+    state.weather = { key, status: 'far', days: [], partial: false };
+    queueMicrotask(render); // we're inside render(); draw the note right after it finishes
+    return;
+  }
+  state.weather = { key, status: 'loading', days: [], partial: win.partial };
+  let next;
+  try {
+    const url = new URL('https://api.open-meteo.com/v1/forecast');
+    url.search = new URLSearchParams({
+      latitude: h.latitude, longitude: h.longitude, timezone: 'auto', start_date: win.start, end_date: win.end,
+      daily: 'weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max',
+    });
+    const res = await fetch(url);
+    const body = await res.json();
+    if (!res.ok || body.error || !body.daily?.time) throw new Error(body.reason || `HTTP ${res.status}`);
+    const d = body.daily;
+    const days = d.time.map((date, i) => ({
+      date, code: d.weather_code[i], hi: d.temperature_2m_max[i], lo: d.temperature_2m_min[i], rain: d.precipitation_probability_max?.[i],
+    })).filter((x) => x.hi != null && x.lo != null);
+    next = days.length ? { status: 'ready', days } : { status: 'hidden', days: [] };
+  } catch (e) {
+    console.info('Weather hidden:', e.message);
+    next = { status: 'hidden', days: [] };
+  }
+  if (state.weather.key !== key) return; // dates or page changed meanwhile
+  state.weather = { ...state.weather, ...next };
+  if (currentRoute().name === 'hotel') render();
+}
+
+function weatherSection(h) {
+  if (!hasCoords(h) || !weatherWindow()) return '';
+  const w = state.weather;
+  let body;
+  if (w.status === 'far') body = `<p class="muted">${icon('info')}${t('weatherFar')}</p>`;
+  else if (w.status === 'loading') body = `<p class="muted small" role="status">${t('weatherLoading')}</p><div class="sk-line w60"></div>`;
+  else if (w.status === 'ready') {
+    const dayName = (iso) => new Intl.DateTimeFormat(locale(), { weekday: 'short', day: 'numeric', month: 'short' }).format(new Date(`${iso}T12:00:00`));
+    body = `
+      <ul class="wx-days">${w.days.map((d) => {
+        const [kind, ic] = weatherKind(d.code);
+        const num = (n) => new Intl.NumberFormat(locale()).format(Math.round(n));
+        const hi = num(d.hi), lo = num(d.lo);
+        const rain = d.rain != null ? new Intl.NumberFormat(locale(), { style: 'percent' }).format(d.rain / 100) : null;
+        return `<li class="wx-day">
+          <span class="small">${dayName(d.date)}</span>
+          ${icon(ic, 'wx-icon')}
+          <span class="small">${t('wx')[kind]}</span>
+          <span><strong aria-hidden="true">${hi}°</strong> <span class="muted" aria-hidden="true">${lo}°</span><span class="sr-only">${t('weatherTemps', hi, lo)}</span></span>
+          ${rain ? `<span class="muted small with-icon" title="${esc(t('weatherRain', rain))}">${icon('droplets')}<span aria-hidden="true">${rain}</span><span class="sr-only">${t('weatherRain', rain)}</span></span>` : ''}
+        </li>`;
+      }).join('')}</ul>
+      ${w.partial ? `<p class="muted small">${t('weatherPartial')}</p>` : ''}
+      <p class="muted small"><a href="https://open-meteo.com/" target="_blank" rel="noopener">${t('weatherSource')}</a></p>`;
+  } else return '';
+  return `<section class="wx" aria-labelledby="wx-h"><h2 id="wx-h">${t('weatherHeading')}</h2>${body}</section>`;
 }
 
 // ─── Data ─────────────────────────────────────────────────────────────────────
@@ -630,6 +723,7 @@ function viewHotel(slug) {
             ? `<p class="muted small with-icon">${icon('info')}${t('approxArea')}</p>`
             : `<a class="with-icon small" href="https://www.openstreetmap.org/?mlat=${Number(h.latitude)}&amp;mlon=${Number(h.longitude)}#map=17/${Number(h.latitude)}/${Number(h.longitude)}" target="_blank" rel="noopener">${t('openBigMap')}${icon('external-link')}</a>`}
         </section>` : ''}
+        ${weatherSection(h)}
         ${infoOnly ? `
         <section class="info-only" aria-labelledby="rooms-h">
           <h2 id="rooms-h">${t('infoOnlyTitle')}</h2>
@@ -870,7 +964,7 @@ function render() {
   mountHotelMap();
   if (route.name === 'hotel') {
     const h = state.hotels.find((x) => x.slug === route.slug);
-    if (h) ensureTripadvisor(h);
+    if (h) { ensureTripadvisor(h); ensureWeather(h); }
   }
   createIcons({ icons: ICONS, attrs: { 'stroke-width': 1.75 } });
   document.title = `Yalla Now${route.name === 'hotel' ? ` · ${state.hotels.find((h) => h.slug === route.slug)?.name || ''}` : ''}`;

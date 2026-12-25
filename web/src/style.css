@@ -399,3 +399,9 @@ body:has(.compare-bar:not([hidden])) .toast { inset-block-end: calc(var(--s-9) +
 .hotel-map { block-size: 320px; border-radius: var(--r-md); border: 1px solid var(--border); background: var(--surface-muted); margin-block-end: var(--s-2); z-index: 0; }
 @media (max-width: 480px) { .hotel-map { block-size: 240px; } }
 .hotel-map .leaflet-control-attribution { font-size: var(--fs-xs); }
+
+/* ── Weather forecast ── */
+.wx-days { display: grid; gap: var(--s-2); grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); }
+.wx-day { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s-1); padding: var(--s-3); border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface-raised); }
+.wx-icon { inline-size: 28px; block-size: 28px; color: var(--accent); }
+.wx .muted > .icon { vertical-align: -3px; margin-inline-end: var(--s-1); }

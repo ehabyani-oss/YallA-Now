@@ -27,6 +27,9 @@ Read it before writing UI code and run its "Before you finish" checklist before 
   can't be booked. The real hotels in `supabase/seed_real_hotels.sql` are info only until real rates are added.
 - Hotel pages show a Leaflet map (`web/src/map.js`, loaded only when needed) with OpenStreetMap tiles; keep the
   OpenStreetMap attribution. Sample hotels (`hotels.is_sample`) are fictional, so their map shows an approximate area, not a pin.
+- Hotel pages show the weather for the stay from Open-Meteo (free, no key, called from the browser). It forecasts about
+  16 days ahead, so only nights inside that window are shown; keep the Open-Meteo credit link (CC BY 4.0).
+  Open-Meteo's free plan is for non-commercial use: switch to their paid plan before the app makes money.
 - Amenity icons are picked in the app from `amenities.code` (`AMENITY_ICONS` in `web/src/main.js`); `amenities.icon` is ignored.
 
 ## Tripadvisor
