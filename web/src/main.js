@@ -50,7 +50,11 @@ const state = {
   profile: null,
   favorites: new Set(),
   hotels: [],
-  catalogStatus: 'loading', // loading | ready | error
+  catalogStatus: 'loading', // city list for Destinations: loading | ready | error
+  cities: [], // [{ city, country, hotels }] from the hotel_city_counts view, most hotels first
+  hotelCache: new Map(), // id -> full hotel row; only the hotels we have shown are loaded
+  missingSlugs: new Set(), // slugs that don't match a published hotel
+  results: { status: 'idle', items: [], total: 0 }, // server search: items are { id, best }
   availability: [], // rows from search_available_rooms
   availabilityStatus: 'loading',
   availabilityError: null,
@@ -336,12 +340,11 @@ async function loadCityPhotos() {
   if (currentRoute().name === 'home') render();
 }
 
+const DESTINATION_COUNT = 10;
 const cityName = (c) => t('cityNames')[c] || c;
 function destinationsHtml() {
   if (state.catalogStatus !== 'ready') return '';
-  const counts = new Map();
-  state.hotels.forEach((h) => counts.set(h.city, (counts.get(h.city) || 0) + 1));
-  const cities = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const cities = state.cities.slice(0, DESTINATION_COUNT).map((c) => [c.city, c.hotels]);
   if (cities.length < 2) return '';
   return `
     <section class="destinations" aria-labelledby="dest-h">
@@ -375,19 +378,98 @@ const HOTEL_SELECT = `
     rate_plans ( id, name, price_per_night, breakfast_included, is_refundable, free_cancellation_hours, source, external_booking_url, is_active )
   )`;
 
+const PAGE_SIZE = 20;
+const hotelBySlug = (slug) => [...state.hotelCache.values()].find((h) => h.slug === slug);
+
+// Cities with hotels (for Destinations and the destination suggestions). Small: one row per city.
 async function loadCatalog() {
   state.catalogStatus = 'loading';
-  render();
-  const { data, error } = await db.from('hotels').select(HOTEL_SELECT).eq('is_published', true).order('name');
+  const { data, error } = await db.from('hotel_city_counts').select('city, country, hotels')
+    .order('hotels', { ascending: false }).order('city').limit(300);
   if (error) {
     console.error(error);
     state.catalogStatus = 'error';
   } else {
-    state.hotels = data || [];
+    state.cities = data || [];
     state.catalogStatus = 'ready';
-    state.compare = state.compare.filter((id) => state.hotels.some((h) => h.id === id));
   }
   render();
+}
+
+// Loads full rows for hotels we are about to show and haven't loaded yet.
+const pendingIds = new Set();
+async function ensureHotels(ids) {
+  const missing = [...new Set(ids)].filter((id) => id && !state.hotelCache.has(id) && !pendingIds.has(id));
+  if (!missing.length) return false;
+  missing.forEach((id) => pendingIds.add(id));
+  const { data, error } = await db.from('hotels').select(HOTEL_SELECT).in('id', missing).eq('is_published', true);
+  missing.forEach((id) => pendingIds.delete(id));
+  if (error) { console.error(error); return false; }
+  (data || []).forEach((h) => state.hotelCache.set(h.id, h));
+  return true;
+}
+
+// The hotel page can be opened straight from a link, before any search has loaded that hotel.
+const pendingSlugs = new Set();
+async function ensureHotelBySlug(slug) {
+  if (hotelBySlug(slug) || state.missingSlugs.has(slug) || pendingSlugs.has(slug)) return;
+  pendingSlugs.add(slug);
+  const { data, error } = await db.from('hotels').select(HOTEL_SELECT).eq('slug', slug).eq('is_published', true).maybeSingle();
+  pendingSlugs.delete(slug);
+  if (error) console.error(error);
+  if (data) state.hotelCache.set(data.id, data);
+  else if (!error) state.missingSlugs.add(slug);
+  render();
+}
+
+// Server-side search: the database filters, sorts and pages, and sends back PAGE_SIZE hotels at a time.
+let searchRequest = 0;
+async function runSearch({ append = false } = {}) {
+  const s = state.search;
+  if (validateSearch(s)) return;
+  const requestId = ++searchRequest;
+  const keep = append ? state.results.items : [];
+  state.results = { ...state.results, status: 'loading', items: keep, total: append ? state.results.total : 0 };
+  updateResults();
+  const q = (s.q || '').trim();
+  const { data, error } = await db.rpc('search_hotels', {
+    p_check_in: s.checkIn,
+    p_check_out: s.checkOut,
+    p_adults: s.adults,
+    p_children: s.children,
+    p_rooms: s.rooms,
+    p_terms: q ? [q, CITY_ALIASES[q]].filter(Boolean) : null,
+    p_filter: state.filter,
+    p_sort: state.sort,
+    p_limit: PAGE_SIZE,
+    p_offset: keep.length,
+  });
+  if (requestId !== searchRequest) return; // a newer search replaced this one
+  if (error) {
+    console.error(error);
+    state.results = { ...state.results, status: 'error' };
+    updateResults();
+    return;
+  }
+  await ensureHotels(data.map((r) => r.hotel_id));
+  if (requestId !== searchRequest) return;
+  const items = keep.concat(data.filter((r) => state.hotelCache.has(r.hotel_id)).map((r) => ({ id: r.hotel_id, best: r.best_offer })));
+  state.results = { status: 'ready', items, total: data.length ? Number(data[0].total_count) : (append ? state.results.total : 0) };
+  updateResults();
+}
+
+// Redraws only the results list, so typing in the destination box keeps its focus.
+function updateResults() {
+  const el = document.getElementById('results');
+  if (!el) return;
+  el.innerHTML = resultsHtml();
+  createIcons({ icons: ICONS, attrs: { 'stroke-width': 1.75 } });
+}
+
+let typingTimer;
+function searchSoon() {
+  clearTimeout(typingTimer);
+  typingTimer = setTimeout(() => runSearch(), 300);
 }
 
 let availabilityRequest = 0;
@@ -401,6 +483,7 @@ async function loadAvailability() {
     return;
   }
   const requestId = ++availabilityRequest;
+  runSearch();
   state.availabilityStatus = 'loading';
   state.availabilityError = null;
   render();
@@ -502,7 +585,7 @@ function searchForm({ compact = false } = {}) {
       <div class="field field-grow">
         <label for="f-q">${t('destination')}</label>
         <input id="f-q" name="q" type="search" value="${esc(s.q)}" placeholder="${t('destinationPlaceholder')}" list="cityList" autocomplete="off">
-        <datalist id="cityList">${[...new Set(state.hotels.map((h) => h.city))].map((c) => `<option value="${esc(c)}">`).join('')}</datalist>
+        <datalist id="cityList">${state.cities.map((c) => c.city).filter((c, i, a) => a.indexOf(c) === i).map((c) => `<option value="${esc(c)}">`).join('')}</datalist>
       </div>`}
       <div class="field">
         <label for="f-in">${t('checkIn')}</label>
@@ -526,31 +609,6 @@ function matchesQuery(h, q) {
   const alias = CITY_ALIASES[q.trim()] || null;
   const hay = [h.name, h.city, h.country, h.address].join(' ').toLocaleLowerCase();
   return hay.includes(needle) || (alias && hay.includes(alias));
-}
-
-function filteredHotels() {
-  const q = state.search.q;
-  const list = state.hotels
-    .map((h) => ({ h, offers: offersFor(h.id) }))
-    .filter(({ h, offers }) => (offers.length || isInfoOnly(h)) && matchesQuery(h, q))
-    .filter(({ h, offers }) => {
-      const codes = allAmenityCodes(h);
-      switch (state.filter) {
-        case 'pool': return codes.has('pool');
-        case 'beach': return codes.has('beach') || codes.has('sea_view');
-        case 'breakfast': return offers.some((o) => o.breakfast_included) || codes.has('breakfast');
-        case 'free-cancel': return offers.some((o) => o.is_refundable);
-        case 'stars': return (h.star_rating || 0) >= 4;
-        default: return true;
-      }
-    })
-    .map((x) => ({ ...x, best: cheapest(x.offers) }));
-  // Info-only hotels have no price, so they go after the priced ones.
-  const byPrice = (a, b) => (!a.best || !b.best ? !a.best - !b.best : Number(a.best.nightly_price) - Number(b.best.nightly_price));
-  if (state.sort === 'price-asc') list.sort(byPrice);
-  if (state.sort === 'price-desc') list.sort((a, b) => -byPrice(a, b));
-  if (state.sort === 'stars') list.sort((a, b) => (b.h.star_rating || 0) - (a.h.star_rating || 0) || byPrice(a, b));
-  return list;
 }
 
 function hotelCard({ h, best }) {
@@ -606,17 +664,25 @@ const FILTERS = [
 ];
 
 function resultsHtml() {
-  const loading = state.catalogStatus === 'loading' || state.availabilityStatus === 'loading';
-  if (state.catalogStatus === 'error' || state.availabilityStatus === 'error') {
+  const r = state.results;
+  if (r.status === 'error' || state.availabilityStatus === 'error') {
     return emptyState('circle-alert', t('loadErrorTitle'), state.availabilityError || t('loadErrorText'),
       `<button class="btn btn-secondary" type="button" data-action="retry">${t('retry')}</button>`);
   }
-  if (loading) return `<p class="sr-only" role="status">${t('loadingHotels')}</p><div class="grid">${skeletonCards()}</div>`;
   if (state.availabilityStatus === 'invalid') return '';
-  const list = filteredHotels();
+  if ((r.status === 'loading' || r.status === 'idle') && !r.items.length) {
+    return `<p class="sr-only" role="status">${t('loadingHotels')}</p><div class="grid">${skeletonCards()}</div>`;
+  }
+  const list = r.items.map(({ id, best }) => ({ h: state.hotelCache.get(id), best })).filter((x) => x.h);
+  const more = r.total - list.length;
   return list.length
-    ? `<p class="results-count" role="status">${t('resultsCount', list.length)} · ${t('nights', nightsBetween(state.search.checkIn, state.search.checkOut))}</p>
-       <div class="grid">${list.map(hotelCard).join('')}</div>`
+    ? `<p class="results-count" role="status">${t('resultsCount', r.total)} · ${t('nights', nightsBetween(state.search.checkIn, state.search.checkOut))}</p>
+       <div class="grid">${list.map(hotelCard).join('')}</div>
+       ${more > 0 ? `<div class="load-more">
+         <p class="muted small">${t('shownOf', list.length, r.total)}</p>
+         <button class="btn btn-secondary" type="button" data-action="more-results" ${r.status === 'loading' ? 'disabled aria-busy="true"' : ''}>
+           ${r.status === 'loading' ? t('working') : t('showMore', Math.min(more, PAGE_SIZE))}</button>
+       </div>` : ''}`
     : emptyState('search', t('noResultsTitle'), t('noResultsText'),
         `<button class="btn btn-secondary" type="button" data-action="clear-filters">${t('clearFilters')}</button>`);
 }
@@ -742,11 +808,11 @@ function roomCard(h, room) {
 }
 
 function viewHotel(slug) {
-  if (state.catalogStatus === 'loading') return `<div class="detail-skeleton">${skeletonCards(1)}</div>`;
-  if (state.catalogStatus === 'error') {
-    return emptyState('circle-alert', t('loadErrorTitle'), t('loadErrorText'), `<button class="btn btn-secondary" type="button" data-action="retry">${t('retry')}</button>`);
+  const h = hotelBySlug(slug);
+  if (!h && !state.missingSlugs.has(slug)) {
+    ensureHotelBySlug(slug);
+    return `<div class="detail-skeleton">${skeletonCards(1)}</div>`;
   }
-  const h = state.hotels.find((x) => x.slug === slug);
   if (!h) return emptyState('hotel', t('hotelNotFound'), t('hotelNotFoundText'), `<a class="btn btn-secondary" href="#/">${t('backHome')}</a>`);
   const imgs = hotelImages(h);
   const rating = ratingOf(h);
@@ -888,7 +954,9 @@ function viewAccount() {
     return '';
   }
   const p = state.profile || {};
-  const favHotels = state.hotels.filter((h) => state.favorites.has(h.id));
+  const favIds = [...state.favorites];
+  ensureHotels(favIds).then((loaded) => loaded && render());
+  const favHotels = favIds.map((id) => state.hotelCache.get(id)).filter(Boolean);
   let bookings;
   if (state.bookingsStatus === 'loading' || state.bookingsStatus === 'idle') bookings = `<div class="card skeleton sk-room"></div>`;
   else if (state.bookingsStatus === 'error') bookings = emptyState('circle-alert', t('loadErrorTitle'), t('loadErrorText'), `<button class="btn btn-secondary" type="button" data-action="reload-bookings">${t('retry')}</button>`);
@@ -926,8 +994,11 @@ function viewAccount() {
 }
 
 function viewCompare() {
-  const hotels = state.compare.map((id) => state.hotels.find((h) => h.id === id)).filter(Boolean);
-  if (state.catalogStatus === 'loading') return skeletonCards(1);
+  const hotels = state.compare.map((id) => state.hotelCache.get(id)).filter(Boolean);
+  if (hotels.length < state.compare.length) {
+    ensureHotels(state.compare).then((loaded) => loaded && render());
+    if (state.compare.some((id) => pendingIds.has(id))) return skeletonCards(1);
+  }
   if (hotels.length < 1) {
     return `<a class="back-link" href="#/">${icon('arrow-left', 'flip-rtl')}${t('back')}</a>` +
       emptyState('scale', t('compareTitle'), t('compareEmpty'), `<a class="btn btn-secondary" href="#/">${t('findHotel')}</a>`);
@@ -1045,11 +1116,11 @@ function render() {
   mountHotelMap();
   if (route.name === 'home') loadCityPhotos();
   if (route.name === 'hotel') {
-    const h = state.hotels.find((x) => x.slug === route.slug);
+    const h = hotelBySlug(route.slug);
     if (h) { ensureTripadvisor(h); ensureWeather(h); }
   }
   createIcons({ icons: ICONS, attrs: { 'stroke-width': 1.75 } });
-  document.title = `Yalla Now${route.name === 'hotel' ? ` · ${state.hotels.find((h) => h.slug === route.slug)?.name || ''}` : ''}`;
+  document.title = `Yalla Now${route.name === 'hotel' ? ` · ${hotelBySlug(route.slug)?.name || ''}` : ''}`;
 
   const routeKey = location.hash;
   if (routeKey !== lastRouteKey) {
@@ -1117,19 +1188,22 @@ app.addEventListener('click', async (e) => {
   switch (action) {
     case 'toggle-fav': return toggleFavorite(id);
     case 'toggle-compare': return toggleCompare(id);
-    case 'filter': state.filter = el.dataset.filter; return render();
+    case 'filter': state.filter = el.dataset.filter; render(); return runSearch();
+    case 'more-results': return runSearch({ append: true });
     case 'retry': loadCatalog(); return loadAvailability();
     case 'clear-filters':
       skipDraftRestore = true;
       state.filter = 'all';
       state.search.q = '';
       localStorage.setItem('yalla.search', JSON.stringify(state.search));
-      return render();
+      render();
+      return runSearch();
     case 'pick-city':
       skipDraftRestore = true;
       state.search.q = state.search.q === el.dataset.city ? '' : el.dataset.city;
       localStorage.setItem('yalla.search', JSON.stringify(state.search));
       render();
+      runSearch();
       document.getElementById('results')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
       return;
     case 'clear-compare': state.compare = []; saveCompare(); return render();
@@ -1190,6 +1264,7 @@ app.addEventListener('change', (e) => {
   if (e.target.matches('[data-action="sort"]')) {
     state.sort = e.target.value;
     render();
+    runSearch();
   }
   // Keep the check-out minimum one day after check-in while the person picks dates.
   if (e.target.name === 'checkIn') {
@@ -1204,11 +1279,7 @@ app.addEventListener('input', (e) => {
   if (e.target.name === 'q' && e.target.form?.dataset.form === 'search') {
     state.search.q = e.target.value;
     localStorage.setItem('yalla.search', JSON.stringify(state.search));
-    const results = document.getElementById('results');
-    if (results) {
-      results.innerHTML = resultsHtml();
-      createIcons({ icons: ICONS, attrs: { 'stroke-width': 1.75 } });
-    }
+    searchSoon();
   }
 });
 
@@ -1345,7 +1416,9 @@ app.addEventListener('submit', async (e) => {
     }
     state.reviewOpenId = null;
     toast(t('reviewSaved'));
-    await Promise.all([loadBookings(), loadCatalog()]);
+    state.hotelCache.delete(form.dataset.hotel);
+    await loadBookings();
+    runSearch();
   }
 });
 

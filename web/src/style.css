@@ -457,3 +457,6 @@ body:has(.compare-bar:not([hidden])) .toast { inset-block-end: calc(var(--s-9) +
 .dest-btn img, .dest-fallback { block-size: auto; }
 .dest-fallback { place-items: start; padding: var(--s-3); background: linear-gradient(135deg, var(--accent), var(--accent-hover)); }
 .dest-fallback .icon { color: var(--accent-contrast); opacity: 0.85; }
+
+/* ── Load more ── */
+.load-more { display: flex; flex-direction: column; align-items: center; gap: var(--s-2); margin-block-start: var(--s-6); }

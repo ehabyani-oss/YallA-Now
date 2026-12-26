@@ -1,6 +1,6 @@
 // One Unsplash photo per city we have hotels in, for the home page "Destinations" section.
 // GET /functions/v1/city-photos  ->  { photos: { Cairo: {...}, Dubai: {...} } }
-// The Unsplash Access Key stays here (secret UNSPLASH_ACCESS_KEY). Only cities that have published hotels are looked up,
+// The Unsplash Access Key stays here (secret UNSPLASH_ACCESS_KEY). Only the 10 cities with the most published hotels are looked up,
 // so callers can't use this to run their own searches. Results are kept in memory and the response may be cached for a
 // day, which keeps us inside Unsplash's 50 requests an hour demo limit.
 // Unsplash guidelines followed: images are hotlinked from the returned URLs, every photo credits the photographer and
@@ -52,7 +52,8 @@ Deno.serve(async (req) => {
   if (req.method !== 'GET') return json({ error: 'method_not_allowed' }, 405);
   if (!KEY) return json({ error: 'not_configured' }, 503, 'public, max-age=300');
 
-  const rows = await fetch(`${SUPABASE_URL}/rest/v1/hotels?select=city&is_published=eq.true`, {
+  // Only the cities the Destinations section shows (most hotels first), to stay inside Unsplash's hourly limit.
+  const rows = await fetch(`${SUPABASE_URL}/rest/v1/hotel_city_counts?select=city&order=hotels.desc,city.asc&limit=10`, {
     headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}` },
   }).then((r) => (r.ok ? r.json() : []));
   const cities = [...new Set(rows.map((r: { city: string }) => r.city))].sort() as string[];
