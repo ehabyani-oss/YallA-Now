@@ -62,6 +62,7 @@ Run in the Supabase SQL editor, in this order:
 2. `supabase/seed.sql`: amenities and 7 sample hotels
 3. `supabase/seed_extra_hotels.sql`: 3 more sample hotels
 4. `supabase/seed_real_hotels.sql`: 8 real hotels, info only
+5. `supabase/seed_osm_hotels.sql`: 12 real hotels from OpenStreetMap (name, stars, address, coordinates), info only
 
 Edge Functions live in `supabase/functions/`. Secrets (`TRIPADVISOR_API_KEY`) and the admin token are never in the repo.
 
