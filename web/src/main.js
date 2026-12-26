@@ -357,7 +357,7 @@ function destinationsHtml() {
             ${img}
             <span class="dest-label"><strong>${esc(cityName(city))}</strong><span class="small">${t('hotelsInCity', n)}</span></span>
           </button>
-          ${p && safeUrl(p.by_url) ? `<p class="dest-credit">${esc(t('photoBy', p.by))} <a href="${esc(p.by_url)}" target="_blank" rel="noopener">${esc(p.by)}</a> · <a href="${esc(p.unsplash_url)}" target="_blank" rel="noopener">Unsplash</a></p>` : ''}
+          ${p && safeUrl(p.by_url) ? `<p class="dest-credit">${t('photoBy')} <a href="${esc(p.by_url)}" target="_blank" rel="noopener">${esc(p.by)}</a> ${t('photoOn')} <a href="${esc(p.unsplash_url)}" target="_blank" rel="noopener">Unsplash</a></p>` : ''}
         </li>`;
       }).join('')}</ul>
     </section>`;

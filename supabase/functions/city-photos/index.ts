@@ -22,10 +22,15 @@ const cache = new Map<string, { at: number; photo: Photo | null }>();
 async function photoFor(city: string): Promise<Photo | null> {
   const hit = cache.get(city);
   if (hit && Date.now() - hit.at < DAY) return hit.photo;
-  const q = new URLSearchParams({ query: `${city} city skyline`, orientation: 'landscape', per_page: '1', content_filter: 'high' });
-  const res = await fetch(`https://api.unsplash.com/search/photos?${q}`, { headers: { Authorization: `Client-ID ${KEY}`, 'Accept-Version': 'v1' } });
-  if (!res.ok) throw Object.assign(new Error(`unsplash ${res.status}`), { status: res.status });
-  const r = (await res.json()).results?.[0];
+  // Try a specific search first, then simpler ones when it finds nothing (e.g. "Aswan city skyline").
+  let r = null;
+  for (const query of [`${city} city skyline`, city, city.replace(/^(North|South|East|West)\s+/i, '')]) {
+    const q = new URLSearchParams({ query, orientation: 'landscape', per_page: '1', content_filter: 'high' });
+    const res = await fetch(`https://api.unsplash.com/search/photos?${q}`, { headers: { Authorization: `Client-ID ${KEY}`, 'Accept-Version': 'v1' } });
+    if (!res.ok) throw Object.assign(new Error(`unsplash ${res.status}`), { status: res.status });
+    r = (await res.json()).results?.[0] ?? null;
+    if (r) break;
+  }
   const photo: Photo | null = r ? {
     id: r.id,
     url: `${r.urls.raw}&w=800&h=533&fit=crop&auto=format&q=70`,
