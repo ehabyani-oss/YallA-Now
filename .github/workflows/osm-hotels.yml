@@ -1,0 +1,62 @@
+# Downloads a country's OpenStreetMap file from Geofabrik, keeps only the hotels (scripts/osm_hotels.py)
+# and saves them as JSON on the "data/osm-hotels" branch, where the database import reads them.
+# Run it from the Actions tab ("Run workflow"), or it runs by itself when this file or the script changes.
+name: OSM hotels
+
+on:
+  workflow_dispatch:
+    inputs:
+      region:
+        description: Geofabrik region path, e.g. africa/egypt or asia/jordan
+        default: africa/egypt
+  push:
+    paths:
+      - .github/workflows/osm-hotels.yml
+      - scripts/osm_hotels.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: osm-hotels
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      REGION: ${{ inputs.region || 'africa/egypt' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install osmium==4.*
+      - name: Download from Geofabrik
+        run: |
+          case "$REGION" in *[!a-z0-9/-]*|'') echo "bad region: $REGION"; exit 1;; esac
+          curl -fsSL --retry 3 -o region.osm.pbf "https://download.geofabrik.de/${REGION}-latest.osm.pbf"
+          ls -lh region.osm.pbf
+      - name: Extract hotels
+        run: |
+          NAME=$(basename "$REGION")
+          mkdir -p out
+          python scripts/osm_hotels.py region.osm.pbf "out/${NAME}-hotels.json"
+          echo "NAME=$NAME" >> "$GITHUB_ENV"
+      - name: Save to the data/osm-hotels branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin data/osm-hotels || true
+          if git rev-parse --verify -q origin/data/osm-hotels >/dev/null; then
+            git switch -c data/osm-hotels origin/data/osm-hotels
+          else
+            git switch --orphan data/osm-hotels
+            git rm -rf --quiet . || true
+          fi
+          mkdir -p osm
+          cp "out/${NAME}-hotels.json" osm/
+          git add osm
+          git commit -m "OSM hotels: ${REGION}" || echo "no changes"
+          git push origin data/osm-hotels
