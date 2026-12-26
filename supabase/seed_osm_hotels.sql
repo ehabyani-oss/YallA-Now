@@ -15,7 +15,24 @@ with data(slug, name, city, country, address, star_rating, currency, osm, lat, l
   ('conrad-istanbul-bosphorus-istanbul', 'Conrad Istanbul Bosphorus', 'Istanbul', 'Türkiye', 'Saray Caddesi, Cihannüma Mahallesi, Beşiktaş', 5, 'TRY', 'way/324067247', 41.0471343, 29.0094576),
   ('royal-mirage-deluxe-hotel-marrakech', 'Royal Mirage Deluxe Hôtel', 'Marrakech', 'Morocco', 'Rue du Temple, Gueliz, Marrakech', 5, 'MAD', 'node/3213651404', 31.6261792, -8.0025597),
   ('hivernage-hotel-spa-marrakech', 'Hivernage Hotel & SPA', 'Marrakech', 'Morocco', 'Rue du Temple, Gueliz, Marrakech', 5, 'MAD', 'way/577202734', 31.6223578, -8.0012422),
-  ('hotel-ryads-barriere-le-naoura-marrakech', 'Hôtel & Ryads Barrière Le Naoura', 'Marrakech', 'Morocco', 'Rue El Adala, Medina, Marrakech', 5, 'MAD', 'way/373747008', 31.6286722, -7.9970769)
+  ('hotel-ryads-barriere-le-naoura-marrakech', 'Hôtel & Ryads Barrière Le Naoura', 'Marrakech', 'Morocco', 'Rue El Adala, Medina, Marrakech', 5, 'MAD', 'way/373747008', 31.6286722, -7.9970769),
+  ('sofitel-cairo', 'Sofitel Cairo', 'Cairo', 'Egypt', 'Kornish Al Nil Street, Al-Sabtiyya, Cairo', 5, 'EGP', 'way/97937694', 30.0654238, 31.2281920),
+  ('belle-vue-hotel-amman', 'Belle Vue Hotel', 'Amman', 'Jordan', 'Al-Kulliyah Al-Ilmyah Al-Islamiyah Street, Amman', 4, 'JOD', 'way/179095757', 31.9510208, 35.9160701),
+  ('regency-palace-hotel-amman', 'Regency Palace Hotel', 'Amman', 'Jordan', 'Tarsheeha Street, Amman', 4, 'JOD', 'node/474976842', 31.9757627, 35.9066233),
+  ('geneva-hotel-amman', 'Geneva Hotel', 'Amman', 'Jordan', 'Abdullah Ghosheh Street, Al-Rawabi, Amman', 4, 'JOD', 'node/535400294', 31.9634010, 35.8568498),
+  ('sheraton-al-nabil-amman', 'Sheraton Al Nabil', 'Amman', 'Jordan', 'Muhammad Ali Jinnah Street, Amman', 5, 'JOD', 'way/200129432', 31.9603313, 35.8801397),
+  ('grand-hyatt-amman', 'Grand Hyatt Amman', 'Amman', 'Jordan', 'Al-Sharif Al-Hussein Bin Ali Street, Amman', 5, 'JOD', 'way/200945992', 31.9558457, 35.9095394),
+  ('signia-by-hilton-amman', 'Signia by Hilton Amman', 'Amman', 'Jordan', 'Al-Qadhi Ayyadh Street, Amman', 5, 'JOD', 'node/10235618509', 31.9684555, 35.8973019),
+  ('sea-star-beau-rivage-hotel-hurghada', 'Sea Star Beau Rivage Hotel', 'Hurghada', 'Egypt', 'Hassn Mohamed Ismail Street, Al Dahar, Hurghada', 4, 'EGP', 'way/99870856', 27.2662138, 33.8054246),
+  ('steigenberger-al-dau-beach-hurghada', 'Steigenberger Al Dau Beach', 'Hurghada', 'Egypt', 'Youssef Afifi Street, New Town, Hurghada', 5, 'EGP', 'way/99756110', 27.1638459, 33.8257462),
+  ('sunrise-crystal-bay-resort-hurghada', 'Sunrise Crystal Bay Resort', 'Hurghada', 'Egypt', 'Sahl Hashish Road, Hurghada', 5, 'EGP', 'way/99750702', 27.1015605, 33.8279638),
+  ('ali-baba-palace-hurghada', 'Ali Baba Palace', 'Hurghada', 'Egypt', 'Al Nasr Street, Hurghada', 4, 'EGP', 'way/99750726', 27.1047047, 33.8292306),
+  ('siva-grand-beach-hurghada', 'Siva Grand Beach', 'Hurghada', 'Egypt', 'Youssef Afifi Street, Touristic Villages, Hurghada', 4, 'EGP', 'way/99771315', 27.1854078, 33.8309970),
+  ('moreno-horizon-spa-resort-hurghada', 'Moreno Horizon Spa & Resort', 'Hurghada', 'Egypt', 'Al Bahr Street, Arabia, Hurghada', 4, 'EGP', 'way/99872508', 27.2364456, 33.8475154),
+  ('titanic-royal-hurghada', 'Titanic Royal', 'Hurghada', 'Egypt', 'Al Nasr Street, Sakkala, Hurghada', 5, 'EGP', 'way/171496463', 27.1101133, 33.8269117),
+  ('sphinx-resort-hurghada', 'Sphinx Resort', 'Hurghada', 'Egypt', 'Al Bahr Street, Arabia, Hurghada', 4, 'EGP', 'way/171487256', 27.2544516, 33.8350822),
+  ('the-grand-marina-hurghada', 'The Grand Marina', 'Hurghada', 'Egypt', 'Youssef Afifi Street, New Town, Hurghada', 4, 'EGP', 'way/171494887', 27.1762914, 33.8260394),
+  ('meraki-resort-hurghada', 'Meraki Resort', 'Hurghada', 'Egypt', 'Al Bahr Street, Al Dahar, Hurghada', 4, 'EGP', 'way/99870832', 27.2614502, 33.8146502)
 )
 insert into public.hotels (slug, name, city, country, address, star_rating, currency, description, latitude, longitude, is_published)
 select slug, name, city, country, nullif(address, ''), star_rating, currency,
