@@ -646,6 +646,18 @@ function viewHome() {
     </section>`;
 }
 
+// Hotels imported from OpenStreetMap (supabase/seed_osm_hotels.sql) carry a fixed English description naming their OSM
+// element. Show a translated line with a link to that element instead.
+const OSM_DESC = /^Listed from OpenStreetMap \((node|way|relation)\/(\d+)\)/;
+function aboutSection(h) {
+  if (!h.description) return '';
+  const m = OSM_DESC.exec(h.description);
+  const body = m
+    ? `${esc(t('osmListed'))} <a href="https://www.openstreetmap.org/${m[1]}/${m[2]}" target="_blank" rel="noopener">${esc(t('osmView'))}</a>`
+    : esc(h.description);
+  return `<section><h2>${t('aboutHotel')}</h2><p class="readable" dir="auto">${body}</p></section>`;
+}
+
 function planBadges(plan) {
   return `
     <ul class="badge-list">
@@ -765,12 +777,12 @@ function viewHotel(slug) {
     ${imgs.length ? `<div class="gallery">${imgs.slice(0, 3).map((i, n) => `<img src="${esc(i.url)}" alt="${n === 0 ? esc(h.name) : ''}" ${n ? 'loading="lazy"' : ''} width="800" height="533">`).join('')}</div>` : ''}
     <div class="detail-layout">
       <div class="detail-main">
-        ${h.description ? `<section><h2>${t('aboutHotel')}</h2><p class="readable" dir="auto">${esc(h.description)}</p></section>` : ''}
-        <section>
+        ${aboutSection(h)}
+        ${hotelAmenities(h).length || !infoOnly ? `<section>
           <h2>${t('amenities')}</h2>
-          <ul class="chip-list">${hotelAmenities(h).map(amenityChip).join('')}</ul>
+          ${hotelAmenities(h).length ? `<ul class="chip-list">${hotelAmenities(h).map(amenityChip).join('')}</ul>` : ''}
           ${infoOnly ? '' : `<ul class="facts"><li>${icon('calendar')}${t('checkInFrom', fmtTime(h.check_in_time))}</li><li>${icon('calendar')}${t('checkOutUntil', fmtTime(h.check_out_time))}</li></ul>`}
-        </section>
+        </section>` : ''}
         ${hasCoords(h) ? `
         <section aria-labelledby="map-h">
           <h2 id="map-h">${t('location')}</h2>
