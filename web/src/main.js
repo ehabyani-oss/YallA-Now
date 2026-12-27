@@ -342,15 +342,19 @@ async function loadCityPhotos() {
 
 const DESTINATION_COUNT = 10;
 const cityName = (c) => t('cityNames')[c] || c;
+// City and country in the interface language: Arabic names come from the database (city_ar, country_ar).
+const placeCity = (x) => (getLang() === 'ar' && x.city_ar) || cityName(x.city);
+const placeCountry = (x) => (getLang() === 'ar' && x.country_ar) || x.country;
+const placeLine = (x, ...extra) => [...extra, placeCity(x), placeCountry(x)].filter(Boolean).join(getLang() === 'ar' ? '، ' : ', ');
 function destinationsHtml() {
   if (state.catalogStatus !== 'ready') return '';
-  const cities = state.cities.slice(0, DESTINATION_COUNT).map((c) => [c.city, c.hotels]);
+  const cities = state.cities.slice(0, DESTINATION_COUNT).map((c) => [c.city, c.hotels, c]);
   if (cities.length < 2) return '';
   return `
     <section class="destinations" aria-labelledby="dest-h">
       <h2 id="dest-h">${t('destinations')}</h2>
       <p class="muted">${t('destinationsText')}</p>
-      <ul class="dest-grid">${cities.map(([city, n]) => {
+      <ul class="dest-grid">${cities.map(([city, n, row]) => {
         const p = state.cityPhotos.photos[city];
         const img = p && safeUrl(p.url)
           ? `<img src="${esc(p.url)}" alt="${esc(p.alt)}" loading="lazy" width="800" height="533" style="background:${esc(/^#[0-9a-f]{6}$/i.test(p.color) ? p.color : '#ccc')}">`
@@ -358,7 +362,7 @@ function destinationsHtml() {
         return `<li class="dest-card">
           <button type="button" class="dest-btn" data-action="pick-city" data-city="${esc(city)}" aria-pressed="${state.search.q === city}">
             ${img}
-            <span class="dest-label"><strong>${esc(cityName(city))}</strong><span class="small">${t('hotelsInCity', n)}</span></span>
+            <span class="dest-label"><strong>${esc(placeCity(row))}</strong><span class="small">${t('hotelsInCity', n)}</span></span>
           </button>
           ${p && safeUrl(p.by_url) ? `<p class="dest-credit">${t('photoBy')} <a href="${esc(p.by_url)}" target="_blank" rel="noopener">${esc(p.by)}</a> ${t('photoOn')} <a href="${esc(p.unsplash_url)}" target="_blank" rel="noopener">Unsplash</a></p>` : ''}
         </li>`;
@@ -368,7 +372,7 @@ function destinationsHtml() {
 
 // ─── Data ─────────────────────────────────────────────────────────────────────
 const HOTEL_SELECT = `
-  id, slug, name, description, address, city, country, star_rating, check_in_time, check_out_time, currency, tripadvisor_location_id, latitude, longitude, is_sample,
+  id, slug, name, description, address, city, city_ar, country, country_ar, star_rating, check_in_time, check_out_time, currency, tripadvisor_location_id, latitude, longitude, is_sample,
   hotel_images ( url, caption, sort_order, room_type_id ),
   hotel_amenities ( amenities ( code, name ) ),
   reviews ( id, rating, title, body, created_at ),
@@ -384,7 +388,7 @@ const hotelBySlug = (slug) => [...state.hotelCache.values()].find((h) => h.slug 
 // Cities with hotels (for Destinations and the destination suggestions). Small: one row per city.
 async function loadCatalog() {
   state.catalogStatus = 'loading';
-  const { data, error } = await db.from('hotel_city_counts').select('city, country, hotels')
+  const { data, error } = await db.from('hotel_city_counts').select('city, city_ar, country, country_ar, hotels')
     .order('hotels', { ascending: false }).order('city').limit(300);
   if (error) {
     console.error(error);
@@ -585,7 +589,7 @@ function searchForm({ compact = false } = {}) {
       <div class="field field-grow">
         <label for="f-q">${t('destination')}</label>
         <input id="f-q" name="q" type="search" value="${esc(s.q)}" placeholder="${t('destinationPlaceholder')}" list="cityList" autocomplete="off">
-        <datalist id="cityList">${state.cities.map((c) => c.city).filter((c, i, a) => a.indexOf(c) === i).map((c) => `<option value="${esc(c)}">`).join('')}</datalist>
+        <datalist id="cityList">${state.cities.map(placeCity).filter((c, i, a) => a.indexOf(c) === i).map((c) => `<option value="${esc(c)}">`).join('')}</datalist>
       </div>`}
       <div class="field">
         <label for="f-in">${t('checkIn')}</label>
@@ -601,14 +605,6 @@ function searchForm({ compact = false } = {}) {
       <button class="btn btn-primary btn-search" type="submit">${icon('search')}<span>${compact ? t('updateDates') : t('search')}</span></button>
       ${state.availabilityStatus === 'invalid' ? `<p class="form-error" role="alert">${icon('circle-alert')}${esc(state.availabilityError)}</p>` : ''}
     </form>`;
-}
-
-function matchesQuery(h, q) {
-  if (!q) return true;
-  const needle = q.trim().toLocaleLowerCase();
-  const alias = CITY_ALIASES[q.trim()] || null;
-  const hay = [h.name, h.city, h.country, h.address].join(' ').toLocaleLowerCase();
-  return hay.includes(needle) || (alias && hay.includes(alias));
 }
 
 function hotelCard({ h, best }) {
@@ -627,7 +623,7 @@ function hotelCard({ h, best }) {
       <div class="card-body">
         <div class="card-meta">${stars(h.star_rating)}${rating ? `<span class="muted">${rating.avg.toFixed(1)} · ${t('reviewCount', rating.count)}</span>` : ''}</div>
         <h3 class="card-title"><a href="#/hotel/${encodeURIComponent(h.slug)}">${esc(h.name)}</a></h3>
-        <p class="muted with-icon">${icon('map-pin')}<span dir="auto">${esc([h.city, h.country].filter(Boolean).join(', '))}</span></p>
+        <p class="muted with-icon">${icon('map-pin')}<span dir="auto">${esc(placeLine(h))}</span></p>
         <ul class="chip-list">${hotelAmenities(h).slice(0, 3).map(amenityChip).join('')}</ul>
         <div class="card-foot">
           ${best ? `<div class="price">
@@ -835,7 +831,7 @@ function viewHotel(slug) {
       <div>
         <div class="card-meta">${stars(h.star_rating)}${rating ? `<span class="muted">${rating.avg.toFixed(1)} · ${t('reviewCount', rating.count)}</span>` : ''}</div>
         <h1>${esc(h.name)}</h1>
-        <p class="muted with-icon">${icon('map-pin')}<span dir="auto">${esc([h.address, h.city, h.country].filter(Boolean).join(', '))}</span></p>
+        <p class="muted with-icon">${icon('map-pin')}<span dir="auto">${esc(placeLine(h, h.address))}</span></p>
       </div>
       <button class="btn btn-secondary ${fav ? 'is-on' : ''}" type="button" data-action="toggle-fav" data-id="${h.id}" aria-pressed="${fav}">
         ${icon('heart', fav ? 'filled' : '')}<span>${fav ? t('removeFavorite') : t('saveFavorite')}</span></button>
@@ -976,7 +972,7 @@ function viewAccount() {
         ${favHotels.length ? `<ul class="fav-list">${favHotels.map((h) => `
           <li class="card fav-item">
             ${hotelImages(h)[0] ? `<img src="${esc(hotelImages(h)[0].url)}" alt="" width="96" height="64" loading="lazy">` : ''}
-            <div><a href="#/hotel/${encodeURIComponent(h.slug)}"><strong>${esc(h.name)}</strong></a><p class="muted small">${esc(h.city)}</p></div>
+            <div><a href="#/hotel/${encodeURIComponent(h.slug)}"><strong>${esc(h.name)}</strong></a><p class="muted small">${esc(placeCity(h))}</p></div>
             <button class="icon-btn is-on" type="button" data-action="toggle-fav" data-id="${h.id}" aria-label="${t('removeFavorite')}">${icon('heart')}</button>
           </li>`).join('')}</ul>` : `<p class="muted">${t('noFavorites')}</p>`}
       </section>
@@ -1031,7 +1027,7 @@ function viewCompare() {
           ${row(t('stayTotal'), data.map(({ best }) => (best ? money(best.total_price, best.currency) : '—')))}
           ${row(t('stars'), data.map(({ h }) => stars(h.star_rating) || '—'))}
           ${row(t('guestRating'), data.map(({ rating }) => (rating ? `${rating.avg.toFixed(1)} · ${t('reviewCount', rating.count)}` : '—')))}
-          ${row(t('location'), data.map(({ h }) => esc([h.city, h.country].filter(Boolean).join('، '))))}
+          ${row(t('location'), data.map(({ h }) => esc(placeLine(h))))}
           ${row(t('hasFreeCancel'), data.map(({ offers }) => yesNo(offers.some((o) => o.is_refundable))))}
           ${row(t('hasBreakfast'), data.map(({ offers, codes }) => yesNo(offers.some((o) => o.breakfast_included) || codes.has('breakfast'))))}
           ${[...amenityNames].map(([code, name]) => row(`<span class="with-icon">${icon(AMENITY_ICONS[code] || 'check')}${esc(name)}</span>`, data.map(({ codes }) => yesNo(codes.has(code))))).join('')}

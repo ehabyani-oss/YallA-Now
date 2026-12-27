@@ -34,6 +34,10 @@ Read it before writing UI code and run its "Before you finish" checklist before 
   it downloads the Geofabrik file, keeps hotels/motels/hostels/guest houses (`scripts/osm_hotels.py`) and saves JSON on the
   `data/osm-hotels` branch. `supabase/seed_osm_egypt.sql` was made from that (rows matched on `hotels.osm_ref`).
   Stars come from OSM's `stars` tag and are missing for most hotels; leave them empty rather than guessing.
+  `supabase/seed_osm_arab.sql` covers the other Arab countries (regions in `scripts/osm_regions.txt`): country from Natural
+  Earth borders, city = nearest Natural Earth populated place, with Arabic names in `hotels.city_ar` / `country_ar`.
+- The Arabic interface shows `city_ar` / `country_ar` when set (`placeCity`, `placeLine` in `web/src/main.js`); search
+  matches both languages through `hotels.search_text`.
 - Hotel pages show a Leaflet map (`web/src/map.js`, loaded only when needed) with OpenStreetMap tiles; keep the
   OpenStreetMap attribution. Sample hotels (`hotels.is_sample`) are fictional, so their map shows an approximate area, not a pin.
 - Hotel pages show the weather for the stay from Open-Meteo (free, no key, called from the browser). It forecasts about
