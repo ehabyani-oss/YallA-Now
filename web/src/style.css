@@ -433,7 +433,7 @@ body:has(.compare-bar:not([hidden])) .toast { inset-block-end: calc(var(--s-9) +
   .currency-select { min-inline-size: 4.5rem; max-inline-size: 5.5rem; padding-inline: var(--s-2) var(--s-5); }
   #accountLink { padding-inline: var(--s-2); }
 }
-@media (max-width: 340px) {
+@media (max-width: 400px) {
   #accountLink span { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
 @media (max-width: 440px) {
@@ -474,3 +474,9 @@ body:has(.compare-bar:not([hidden])) .toast { inset-block-end: calc(var(--s-9) +
 .gallery-credits a { color: inherit; }
 .card-media { overflow: hidden; }
 .card-media > img { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; }
+
+/* ── Logo ── */
+.brand { display: inline-flex; align-items: center; flex-shrink: 0; }
+.brand-logo { display: block; block-size: 40px; inline-size: auto; }
+@media (max-width: 440px) { .brand-logo { block-size: 32px; } }
+@media (max-width: 340px) { .brand-logo { block-size: 28px; } }

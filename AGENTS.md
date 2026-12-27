@@ -53,6 +53,9 @@ Read it before writing UI code and run its "Before you finish" checklist before 
   (`scripts/wikimedia_photos.py`, imported from `supabase/seed_wikimedia_photos.sql`). Their licenses require credit:
   always show author, license and the Commons link next to them (`imageCredit` in `web/src/main.js`).
   Never add hotel photos copied from search engines or hotel websites: they are copyrighted.
+- Brand files are in `web/public/brand/`: the header wordmark (`yalla-now-wordmark.png`, transparent, and a `-dark` copy
+  with white letters for dark mode), app icons (`icon-192/512.png`, `apple-touch-icon.png`, in `manifest.webmanifest`),
+  the browser tab icon (`favicon-32/64.png`, the green pin) and the link preview image (`og-image.png`, 1200x630).
 - Amenity icons are picked in the app from `amenities.code` (`AMENITY_ICONS` in `web/src/main.js`); `amenities.icon` is ignored.
 
 ## Tripadvisor

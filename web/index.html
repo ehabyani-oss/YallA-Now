@@ -6,7 +6,20 @@
     <meta name="color-scheme" content="light dark" />
     <meta name="description" content="Yalla Now: search hotels, compare rooms and prices, and book your stay." />
     <title>Yalla Now</title>
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/brand/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/brand/favicon-64.png" sizes="64x64" type="image/png" />
+    <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#0b1220" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Yalla Now" />
+    <meta property="og:title" content="Yalla Now: hotels in one place" />
+    <meta property="og:description" content="Search hotels, compare rooms and prices, and book your stay." />
+    <meta property="og:url" content="https://yalla-now.vercel.app/" />
+    <meta property="og:image" content="https://yalla-now.vercel.app/brand/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -18,7 +31,12 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="brand" href="#/" data-i18n-aria="home">Yalla <span>Now</span></a>
+        <a class="brand" href="#/" data-i18n-aria="home">
+          <picture>
+            <source srcset="/brand/yalla-now-wordmark-dark.png" media="(prefers-color-scheme: dark)" />
+            <img class="brand-logo" src="/brand/yalla-now-wordmark.png" alt="Yalla Now" width="720" height="207" />
+          </picture>
+        </a>
         <nav class="header-actions" aria-label="Account">
           <select id="currencySelect" class="currency-select"></select>
           <button class="btn btn-ghost" type="button" data-action="toggle-lang" id="langToggle"></button>
