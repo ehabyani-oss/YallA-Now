@@ -15,6 +15,7 @@ on:
       - .github/workflows/osm-hotels.yml
       - scripts/osm_hotels.py
       - scripts/osm_regions.txt
+      - scripts/wikimedia_photos.py
 
 permissions:
   contents: write
@@ -53,6 +54,8 @@ jobs:
             echo "::endgroup::"
           done
           ls -lh out
+      - name: Find Wikimedia Commons photos
+        run: python scripts/wikimedia_photos.py out/*-hotels.json out/wikimedia-photos.json || echo "::warning::photo lookup failed"
       - name: Save to the data/osm-hotels branch
         run: |
           git config user.name "github-actions[bot]"
@@ -65,7 +68,7 @@ jobs:
             git rm -rf --quiet . || true
           fi
           mkdir -p osm
-          cp out/*-hotels.json osm/
+          cp out/*.json osm/
           git add osm
-          git commit -m "OSM hotels: $(ls out | sed 's/-hotels.json//' | xargs)" || echo "no changes"
+          git commit -m "OSM hotels: $(ls out | sed 's/\.json//; s/-hotels//' | xargs)" || echo "no changes"
           git push origin data/osm-hotels
