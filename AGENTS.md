@@ -30,6 +30,10 @@ Read it before writing UI code and run its "Before you finish" checklist before 
 - A hotel with no room types is "info only" (`isInfoOnly` in `web/src/main.js`): it is listed and searchable but shows no price and
   can't be booked. The real hotels in `supabase/seed_real_hotels.sql` and `supabase/seed_osm_hotels.sql` (imported from
   OpenStreetMap, ODbL: keep the OpenStreetMap credit) are info only until real rates are added.
+- Whole countries come from OpenStreetMap through the "OSM hotels" GitHub Action (`.github/workflows/osm-hotels.yml`):
+  it downloads the Geofabrik file, keeps hotels/motels/hostels/guest houses (`scripts/osm_hotels.py`) and saves JSON on the
+  `data/osm-hotels` branch. `supabase/seed_osm_egypt.sql` was made from that (rows matched on `hotels.osm_ref`).
+  Stars come from OSM's `stars` tag and are missing for most hotels; leave them empty rather than guessing.
 - Hotel pages show a Leaflet map (`web/src/map.js`, loaded only when needed) with OpenStreetMap tiles; keep the
   OpenStreetMap attribution. Sample hotels (`hotels.is_sample`) are fictional, so their map shows an approximate area, not a pin.
 - Hotel pages show the weather for the stay from Open-Meteo (free, no key, called from the browser). It forecasts about

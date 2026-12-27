@@ -62,7 +62,17 @@ const strings = {
     hotelsInCity: (n) => (n === 1 ? 'فندق واحد' : n === 2 ? 'فندقين' : n <= 10 ? `${n} فنادق` : `${n} فندق`),
     photoBy: 'تصوير',
     photoOn: 'على',
-    cityNames: { Cairo: 'القاهرة', Giza: 'الجيزة', Aswan: 'أسوان', Dubai: 'دبي', Istanbul: 'إسطنبول', Marrakech: 'مراكش', Amman: 'عمّان', Hurghada: 'الغردقة', 'South Sinai': 'جنوب سيناء' },
+    cityNames: {
+      Cairo: 'القاهرة', Giza: 'الجيزة', Aswan: 'أسوان', Dubai: 'دبي', Istanbul: 'إسطنبول', Marrakech: 'مراكش', Amman: 'عمّان',
+      Hurghada: 'الغردقة', 'South Sinai': 'جنوب سيناء', Alexandria: 'الإسكندرية', 'El Gouna': 'الجونة', 'Sharm El Sheikh': 'شرم الشيخ',
+      Dahab: 'دهب', Nuweiba: 'نويبع', Taba: 'طابا', 'Saint Catherine': 'سانت كاترين', 'Ras Sudr': 'رأس سدر', Luxor: 'الأقصر',
+      'Abu Simbel': 'أبو سمبل', Edfu: 'إدفو', 'Kom Ombo': 'كوم أمبو', 'Marsa Alam': 'مرسى علم', 'El Quseir': 'القصير', Safaga: 'سفاجا',
+      'Ain Sokhna': 'العين السخنة', Suez: 'السويس', Ismailia: 'الإسماعيلية', 'Port Said': 'بورسعيد', Damietta: 'دمياط',
+      'Marsa Matruh': 'مرسى مطروح', 'El Alamein': 'العلمين', Siwa: 'سيوة', Bahariya: 'الواحات البحرية', Farafra: 'الفرافرة',
+      Dakhla: 'الداخلة', Kharga: 'الخارجة', Fayoum: 'الفيوم', Minya: 'المنيا', Asyut: 'أسيوط', Sohag: 'سوهاج', Qena: 'قنا',
+      'Beni Suef': 'بني سويف', Mansoura: 'المنصورة', Tanta: 'طنطا', Zagazig: 'الزقازيق', Banha: 'بنها', Damanhur: 'دمنهور',
+      'Kafr El Sheikh': 'كفر الشيخ', 'El Arish': 'العريش', Berenice: 'برنيس',
+    },
     currencyLabel: 'عرض الأسعار التقريبية بعملة',
     currencyOriginal: 'عملة الفندق',
     approxNote: 'السعر التقريبي بالعملة اللي اخترتها. الدفع بيكون بعملة الفندق.',
@@ -436,8 +446,13 @@ export function errorText(error) {
 export const CITY_ALIASES = {
   'القاهرة': 'cairo', 'القاهره': 'cairo', 'دبي': 'dubai', 'دبى': 'dubai', 'عمان': 'amman', 'عمّان': 'amman',
   'اسطنبول': 'istanbul', 'إسطنبول': 'istanbul', 'مراكش': 'marrakech', 'الغردقة': 'hurghada', 'الغردقه': 'hurghada',
-  'الجونة': 'hurghada', 'دهب': 'sinai', 'سيناء': 'sinai', 'جنوب سيناء': 'south sinai', 'شرم الشيخ': 'sinai',
+  'سيناء': 'sinai', 'جنوب سيناء': 'south sinai',
   'الجيزة': 'giza', 'الجيزه': 'giza', 'أسوان': 'aswan', 'اسوان': 'aswan', 'مصر': 'egypt', 'الإمارات': 'emirates', 'الاردن': 'jordan', 'الأردن': 'jordan', 'تركيا': 'türkiye', 'المغرب': 'morocco',
 };
+// Every Arabic city name above also searches its English name, with common spelling variants (ة/ه, أ/إ/ا).
+for (const [en, ar] of Object.entries(strings.ar.cityNames)) {
+  const plain = ar.replace(/[أإآ]/g, 'ا');
+  for (const v of new Set([ar, plain, ar.replace(/ة$/, 'ه'), plain.replace(/ة$/, 'ه')])) CITY_ALIASES[v] ??= en.toLowerCase();
+}
 
 setLang(lang);
