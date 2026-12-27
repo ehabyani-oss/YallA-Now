@@ -64,6 +64,7 @@ Run in the Supabase SQL editor, in this order:
 4. `supabase/seed_real_hotels.sql`: 8 real hotels, info only
 5. `supabase/seed_osm_hotels.sql`: 29 real hotels from OpenStreetMap (name, stars, address, coordinates), info only
 6. `supabase/seed_osm_egypt.sql`: 1,634 hotels in Egypt from OpenStreetMap (via the OSM hotels GitHub Action), info only
+7. `supabase/seed_osm_arab.sql`: 17,357 hotels in 20 other Arab countries from OpenStreetMap, info only
 
 Edge Functions live in `supabase/functions/`. Secrets (`TRIPADVISOR_API_KEY`) and the admin token are never in the repo.
 
