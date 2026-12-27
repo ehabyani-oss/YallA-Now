@@ -49,6 +49,10 @@ Read it before writing UI code and run its "Before you finish" checklist before 
 - The home page "Destinations" section gets one Unsplash photo per city from the `city-photos` Edge Function
   (`/api/photos`). The key is the Edge Function secret `UNSPLASH_ACCESS_KEY`; without it the cards show an icon instead.
   Keep the photographer and Unsplash credit links (with the utm parameters) under each photo.
+- Hotel photos with `hotel_images.source = 'wikimedia_commons'` are free-licensed photos found by the OSM hotels workflow
+  (`scripts/wikimedia_photos.py`, imported from `supabase/seed_wikimedia_photos.sql`). Their licenses require credit:
+  always show author, license and the Commons link next to them (`imageCredit` in `web/src/main.js`).
+  Never add hotel photos copied from search engines or hotel websites: they are copyrighted.
 - Amenity icons are picked in the app from `amenities.code` (`AMENITY_ICONS` in `web/src/main.js`); `amenities.icon` is ignored.
 
 ## Tripadvisor

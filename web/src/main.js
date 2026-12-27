@@ -116,6 +116,19 @@ function toast(text) {
   toastTimer = setTimeout(() => el.classList.remove('show'), 3200);
 }
 
+// Photos from Wikimedia Commons carry a free license that requires credit: author, license and a link to the file.
+function imageCredit(img, { short = false } = {}) {
+  if (!img?.source) return '';
+  const author = img.author ? esc(img.author.length > 40 && short ? `${img.author.slice(0, 38)}…` : img.author) : t('unknownAuthor');
+  const license = img.license
+    ? (safeUrl(img.license_url) ? `<a href="${esc(img.license_url)}" target="_blank" rel="noopener license">${esc(img.license)}</a>` : esc(img.license))
+    : '';
+  const file = safeUrl(img.source_url) ? `<a href="${esc(img.source_url)}" target="_blank" rel="noopener">Wikimedia Commons</a>` : 'Wikimedia Commons';
+  return short
+    ? `<p class="img-credit" dir="auto">${t('photoCredit')} ${author}${license ? ` · ${license}` : ''} · ${file}</p>`
+    : `<li dir="auto">${t('photoCredit')} ${author}${license ? ` · ${license}` : ''} · ${file}</li>`;
+}
+
 function hotelImages(h) {
   return (h.hotel_images || []).filter((i) => !i.room_type_id && safeUrl(i.url)).sort((a, b) => a.sort_order - b.sort_order);
 }
@@ -345,7 +358,12 @@ const cityName = (c) => t('cityNames')[c] || c;
 // City and country in the interface language: Arabic names come from the database (city_ar, country_ar).
 const placeCity = (x) => (getLang() === 'ar' && x.city_ar) || cityName(x.city);
 const placeCountry = (x) => (getLang() === 'ar' && x.country_ar) || x.country;
-const placeLine = (x, ...extra) => [...extra, placeCity(x), placeCountry(x)].filter(Boolean).join(getLang() === 'ar' ? '، ' : ', ');
+const placeLine = (x, address) => {
+  // Imported addresses end with the English city name; drop it so the city isn't shown twice.
+  const city = (x.city || '').toLowerCase();
+  const addr = (address || '').split(',').map((p) => p.trim()).filter((p) => p && p.toLowerCase() !== city).join(', ');
+  return [addr, placeCity(x), placeCountry(x)].filter(Boolean).join(getLang() === 'ar' ? '، ' : ', ');
+};
 function destinationsHtml() {
   if (state.catalogStatus !== 'ready') return '';
   const cities = state.cities.slice(0, DESTINATION_COUNT).map((c) => [c.city, c.hotels, c]);
@@ -373,7 +391,7 @@ function destinationsHtml() {
 // ─── Data ─────────────────────────────────────────────────────────────────────
 const HOTEL_SELECT = `
   id, slug, name, description, address, city, city_ar, country, country_ar, star_rating, check_in_time, check_out_time, currency, tripadvisor_location_id, latitude, longitude, is_sample,
-  hotel_images ( url, caption, sort_order, room_type_id ),
+  hotel_images ( url, caption, sort_order, room_type_id, author, license, license_url, source_url, source ),
   hotel_amenities ( amenities ( code, name ) ),
   reviews ( id, rating, title, body, created_at ),
   room_types (
@@ -616,7 +634,7 @@ function hotelCard({ h, best }) {
   return `
     <article class="card hotel-card">
       <div class="card-media">
-        ${img ? `<img src="${esc(img.url)}" alt="${esc(h.name)}" loading="lazy" width="600" height="400">` : `<div class="media-fallback">${icon('hotel')}</div>`}
+        ${img ? `<img src="${esc(img.url)}" alt="${esc(h.name)}" loading="lazy" width="600" height="400">${imageCredit(img, { short: true })}` : `<div class="media-fallback">${icon('hotel')}</div>`}
         <button class="icon-btn fav-btn ${fav ? 'is-on' : ''}" type="button" data-action="toggle-fav" data-id="${h.id}"
           aria-pressed="${fav}" aria-label="${fav ? t('removeFavorite') : t('saveFavorite')}">${icon('heart')}</button>
       </div>
@@ -836,7 +854,8 @@ function viewHotel(slug) {
       <button class="btn btn-secondary ${fav ? 'is-on' : ''}" type="button" data-action="toggle-fav" data-id="${h.id}" aria-pressed="${fav}">
         ${icon('heart', fav ? 'filled' : '')}<span>${fav ? t('removeFavorite') : t('saveFavorite')}</span></button>
     </section>
-    ${imgs.length ? `<div class="gallery">${imgs.slice(0, 3).map((i, n) => `<img src="${esc(i.url)}" alt="${n === 0 ? esc(h.name) : ''}" ${n ? 'loading="lazy"' : ''} width="800" height="533">`).join('')}</div>` : ''}
+    ${imgs.length ? `<div class="gallery ${imgs.length === 1 ? 'gallery-single' : ''}">${imgs.slice(0, 3).map((i, n) => `<img src="${esc(i.url)}" alt="${n === 0 ? esc(h.name) : ''}" ${n ? 'loading="lazy"' : ''} width="800" height="533">`).join('')}</div>
+      ${imgs.slice(0, 3).some((i) => i.source) ? `<ul class="gallery-credits muted small">${imgs.slice(0, 3).map((i) => imageCredit(i)).join('')}</ul>` : ''}` : ''}
     <div class="detail-layout">
       <div class="detail-main">
         ${aboutSection(h)}
