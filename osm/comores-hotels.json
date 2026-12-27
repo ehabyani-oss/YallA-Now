@@ -1,0 +1,562 @@
+{
+"source": "© OpenStreetMap contributors (ODbL), via Geofabrik",
+"hotels": [
+{
+"osm": "node/11773939670",
+"lat": -11.682434,
+"lon": 43.2567676,
+"tags": {
+"name:en": "Zara Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12803590860",
+"lat": -12.308311,
+"lon": 44.4343184,
+"tags": {
+"name": "Le Sultan",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12803602301",
+"lat": -12.2681667,
+"lon": 44.5272089,
+"tags": {
+"name": "Les 3 as",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1771199368",
+"lat": -11.6959921,
+"lon": 43.2519956,
+"tags": {
+"name": "Hôtel Les Arcades فندق ليه الممرات",
+"name:en": "Hotel Les Arcades",
+"name:ar": "فندق ليه الممرات",
+"tourism": "hotel",
+"phone": "+2697732847",
+"addr:street": "Rue de la Corniche",
+"addr:housenumber": "1",
+"addr:city": "موروني"
+}
+},
+{
+"osm": "node/2659638183",
+"lat": -11.6957872,
+"lon": 43.2523354,
+"tags": {
+"name": "Jardin de la Paix حديقة السلام",
+"name:en": "Jardin de la Paix",
+"name:ar": "حديقة السلام",
+"tourism": "hotel",
+"website": "https://www.comores-jardindelapaix.com/",
+"phone": "+2617732800",
+"addr:street": "Rue Ahmed Djoumoi",
+"addr:city": "موروني"
+}
+},
+{
+"osm": "node/2716272543",
+"lat": -12.1638943,
+"lon": 44.3993086,
+"tags": {
+"name": "Hôtel de ville",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2716272944",
+"lat": -12.1584942,
+"lon": 44.4035794,
+"tags": {
+"name": "Le Papillon",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2716272961",
+"lat": -12.1575673,
+"lon": 44.4033308,
+"tags": {
+"name": "Al Amal",
+"tourism": "hotel",
+"phone": "+2697711010"
+}
+},
+{
+"osm": "node/2716274526",
+"lat": -11.3792995,
+"lon": 43.302469,
+"tags": {
+"name": "Maludja Bungalows",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2962909155",
+"lat": -12.1632997,
+"lon": 44.4001754,
+"tags": {
+"name": "Mairie de Mutsamudu (Hotel de ville)",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3033158179",
+"lat": -11.3792431,
+"lon": 43.3150274,
+"tags": {
+"name": "Bungalow chez Micky",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3791962692",
+"lat": -12.1711462,
+"lon": 44.3922677,
+"tags": {
+"name": "Karama Hôtel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3791985064",
+"lat": -12.1618485,
+"lon": 44.4036403,
+"tags": {
+"name": "Le Johanna Livingstone",
+"tourism": "hotel",
+"addr:city": "Mutsamudu"
+}
+},
+{
+"osm": "node/4195354392",
+"lat": -11.3815481,
+"lon": 43.3012964,
+"tags": {
+"name": "Hotel le Paradis",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4195377990",
+"lat": -11.6897339,
+"lon": 43.2574073,
+"tags": {
+"name": "Auberge Palace / Restaurant",
+"tourism": "hotel",
+"phone": "+269 7738843;+269 3324409",
+"addr:street": "Rond-point Salimamoud",
+"addr:city": "Moroni"
+}
+},
+{
+"osm": "node/4195377993",
+"lat": -11.7170394,
+"lon": 43.2508318,
+"tags": {
+"name": "Hotel Moifaka",
+"tourism": "hotel",
+"phone": "+269 7731556;+269 7730333"
+}
+},
+{
+"osm": "node/4195378696",
+"lat": -11.6890607,
+"lon": 43.2553068,
+"tags": {
+"name": "Le Rapido",
+"tourism": "guest_house",
+"website": "https://www.lerapido.com",
+"phone": "+269 7737722",
+"addr:street": "Route de l'Alliance française",
+"addr:city": "Moroni"
+}
+},
+{
+"osm": "node/4195378699",
+"lat": -11.6933295,
+"lon": 43.2523276,
+"tags": {
+"name": "Hôtel La Grillade",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4200322793",
+"lat": -11.6894288,
+"lon": 43.2568284,
+"tags": {
+"name": "Gambussi Pension / Resto",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4230678070",
+"lat": -12.1680808,
+"lon": 44.3983976,
+"tags": {
+"name": "Maponge Palace Hotel",
+"tourism": "hotel",
+"addr:city": "Mutsamudu"
+}
+},
+{
+"osm": "node/4281402090",
+"lat": -11.7201712,
+"lon": 43.2506593,
+"tags": {
+"name": "Villa Jessica",
+"tourism": "guest_house",
+"website": "http://villajessica.com/accueilfr.php",
+"phone": "+269 7731602",
+"addr:street": "Buscail"
+}
+},
+{
+"osm": "node/4284013089",
+"lat": -11.7319245,
+"lon": 43.2760406,
+"tags": {
+"name": "Karthala قرطالة",
+"name:ar": "قرطالة",
+"tourism": "hotel",
+"phone": "7750183"
+}
+},
+{
+"osm": "node/4298585299",
+"lat": -11.7197567,
+"lon": 43.24796,
+"tags": {
+"name": "Hôtel restaurant Ravinala",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298585302",
+"lat": -11.7181077,
+"lon": 43.247271,
+"tags": {
+"name": "Hôtel Zilimadjou",
+"tourism": "motel",
+"website": "https://fr-fr.facebook.com/HotelRestaurantZilimadjou",
+"phone": "+269 7731696"
+}
+},
+{
+"osm": "node/4770786191",
+"lat": -11.6958293,
+"lon": 43.2523338,
+"tags": {
+"name": "Jardin de la Paix حديقة السلام",
+"name:ar": "حديقة السلام",
+"tourism": "hotel",
+"website": "https://www.comores-jardindelapaix.com/",
+"phone": "+2617732800",
+"addr:street": "شارع قصر السفراء",
+"addr:city": "موروني"
+}
+},
+{
+"osm": "node/4961334979",
+"lat": -11.5037541,
+"lon": 43.3977393,
+"tags": {
+"name": "Maecha",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5513364663",
+"lat": -11.6894941,
+"lon": 43.256604,
+"tags": {
+"name": "Pension Faida",
+"tourism": "guest_house",
+"addr:street": "Route de l'Alliance Française",
+"addr:city": "Moroni"
+}
+},
+{
+"osm": "node/5995380585",
+"lat": -11.689377,
+"lon": 43.2568933,
+"tags": {
+"name": "Pension Le Gambussi",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6024534986",
+"lat": -12.2853993,
+"lon": 43.7424515,
+"tags": {
+"name": "Pension des Iles Mayra",
+"tourism": "guest_house",
+"phone": "+2693278990"
+}
+},
+{
+"osm": "node/6042268587",
+"lat": -12.3572933,
+"lon": 43.715295,
+"tags": {
+"name": "Loge Vanille",
+"tourism": "hotel",
+"phone": "+2693563488"
+}
+},
+{
+"osm": "node/6052257585",
+"lat": -12.2578986,
+"lon": 44.526856,
+"tags": {
+"name": "Loulou Hotel",
+"tourism": "hotel",
+"phone": "+269 719235"
+}
+},
+{
+"osm": "node/6052633788",
+"lat": -12.2555166,
+"lon": 44.5284561,
+"tags": {
+"name": "Hôtel Djadid",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6061014785",
+"lat": -12.1614385,
+"lon": 44.4006298,
+"tags": {
+"name": "Le Papillote",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6109250488",
+"lat": -11.6829327,
+"lon": 43.2630331,
+"tags": {
+"name": "Hôtel Le Kalyptus",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6338273686",
+"lat": -12.2936115,
+"lon": 43.7577417,
+"tags": {
+"name": "Auberge les Abou",
+"tourism": "hotel",
+"website": "http://capcomores.com/file.php?rq=detailh&hotel=Auberge%20les%20abou%20-%20Bandarsalam&key=5203275"
+}
+},
+{
+"osm": "node/6339080985",
+"lat": -12.2730151,
+"lon": 43.7277764,
+"tags": {
+"name": "Mohéli La Plage",
+"tourism": "hotel",
+"website": "https://laplagemoheli.e-monsite.com/",
+"phone": "+2693697799"
+}
+},
+{
+"osm": "node/6349058285",
+"lat": -12.3720806,
+"lon": 43.8687384,
+"tags": {
+"name": "Chambre d'Hôtes Itsamia",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6579863761",
+"lat": -11.6930921,
+"lon": 43.2525722,
+"tags": {
+"name": "Farida Lodge",
+"tourism": "guest_house",
+"addr:street": "Rue de la Corniche",
+"addr:city": "Moroni"
+}
+},
+{
+"osm": "node/6771027489",
+"lat": -12.3696011,
+"lon": 43.7179772,
+"tags": {
+"name": "Chez Sharifa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6817457985",
+"lat": -11.7041056,
+"lon": 43.2520563,
+"tags": {
+"name": "Ville de Moroni",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8892535617",
+"lat": -11.4195057,
+"lon": 43.2709455,
+"tags": {
+"name": "Al Camar Lodge",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8894018817",
+"lat": -11.6261601,
+"lon": 43.2615682,
+"tags": {
+"name": "L'aquarium",
+"tourism": "hotel",
+"phone": "3336071"
+}
+},
+{
+"osm": "node/9837548820",
+"lat": -11.7194777,
+"lon": 43.2481498,
+"tags": {
+"name": "Auberge Rehema",
+"tourism": "motel",
+"website": "https://fr-fr.facebook.com/HotelRestaurantZilimadjou",
+"phone": "+269 7731696",
+"addr:street": "Avenue du Président Ali Soilihi"
+}
+},
+{
+"osm": "way/1030385075",
+"lat": -11.7188221,
+"lon": 43.2400879,
+"tags": {
+"name": "Hôtel Retaj Moroni فندق ريتاج موروني",
+"name:ar": "فندق ريتاج موروني",
+"tourism": "hotel",
+"website": "https://retajmoroniresort.com/",
+"addr:street": "Avenue du Président Ali Soilihi",
+"addr:housenumber": "1",
+"addr:city": "Moroni"
+}
+},
+{
+"osm": "way/1054203444",
+"lat": -11.6531976,
+"lon": 43.2624033,
+"tags": {
+"name": "Golden Tulip",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1054674280",
+"lat": -11.6560601,
+"lon": 43.2646247,
+"tags": {
+"name": "Hôtel Golden Tulip",
+"tourism": "hotel",
+"website": "http://www.itsandrahotel.com/"
+}
+},
+{
+"osm": "way/390009779",
+"lat": -11.6164158,
+"lon": 43.3603304,
+"tags": {
+"name": "Hopital",
+"tourism": "hotel",
+"addr:city": "Koimbani oichili"
+}
+},
+{
+"osm": "way/390009849",
+"lat": -11.6161992,
+"lon": 43.360224,
+"tags": {
+"name": "Hopital",
+"tourism": "hotel",
+"addr:city": "Koimbani oichili"
+}
+},
+{
+"osm": "way/419874061",
+"lat": -11.5337765,
+"lon": 43.2773896,
+"tags": {
+"name": "Hôtel Motelami",
+"tourism": "hotel",
+"phone": "+2697635639"
+}
+},
+{
+"osm": "way/436537173",
+"lat": -11.6810308,
+"lon": 43.2630688,
+"tags": {
+"name": "Hôtel Pension Amal",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/467390766",
+"lat": -11.7188057,
+"lon": 43.2411358,
+"tags": {
+"name": "Retaj",
+"tourism": "hotel",
+"addr:street": "Allée de l'hotel Retaj",
+"addr:housenumber": "1",
+"addr:city": "Moroni"
+}
+},
+{
+"osm": "way/469358617",
+"lat": -11.7064128,
+"lon": 43.2570295,
+"tags": {
+"name": "Villa Saifoudine",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/489345332",
+"lat": -12.1626486,
+"lon": 44.3985982,
+"tags": {
+"name": "Comptoir de L'Ile",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/501282447",
+"lat": -12.3721864,
+"lon": 43.8686025,
+"tags": {
+"name": "Suite Junior Mohéli",
+"name:ar": "جناح صغير موهيلي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/911249434",
+"lat": -12.366512,
+"lon": 43.7143002,
+"tags": {
+"name": "Laka Lodge",
+"tourism": "hotel"
+}
+}
+]
+}

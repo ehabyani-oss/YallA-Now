@@ -1,0 +1,2047 @@
+{
+"source": "© OpenStreetMap contributors (ODbL), via Geofabrik",
+"hotels": [
+{
+"osm": "node/10125321644",
+"lat": -0.3612011,
+"lon": 42.5524203,
+"tags": {
+"name": "Tawakal Hotel",
+"tourism": "hotel",
+"phone": "+252 619179990"
+}
+},
+{
+"osm": "node/10224650299",
+"lat": 2.0406454,
+"lon": 45.3380539,
+"tags": {
+"name": "Villa Rays Restaurant & Hotel",
+"name:en": "Villa Rays Restaurant & Hotel",
+"tourism": "hotel",
+"website": "https://villa-rays-restaurant-hotel.business.site/"
+}
+},
+{
+"osm": "node/10559714811",
+"lat": 3.8542907,
+"lon": 45.5674977,
+"tags": {
+"name": "Al TAQWA HOTEL",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/10726119305",
+"lat": 10.6200389,
+"lon": 47.3637072,
+"tags": {
+"name": "فندق شقق ومطعم",
+"name:en": "HOTEL AND RESTAURANT",
+"tourism": "motel",
+"phone": "00252634202321",
+"addr:street": "Tabca Road",
+"addr:housenumber": "27"
+}
+},
+{
+"osm": "node/10942474507",
+"lat": 9.6121934,
+"lon": 44.0270656,
+"tags": {
+"name": "wado Maxamuud Cumar",
+"name:en": "wado",
+"tourism": "guest_house",
+"phone": "0634086933",
+"addr:housenumber": "1"
+}
+},
+{
+"osm": "node/11003403205",
+"lat": 10.3214063,
+"lon": 42.8309604,
+"tags": {
+"name:en": "Xariirad hotel",
+"tourism": "hotel",
+"phone": "0637331564",
+"addr:street": "Xariirad"
+}
+},
+{
+"osm": "node/11014073905",
+"lat": 11.35399,
+"lon": 43.4754571,
+"tags": {
+"name:en": "Zeylac Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1104353811",
+"lat": 9.52229,
+"lon": 44.07288,
+"tags": {
+"name": "Ambassador Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11145625005",
+"lat": 3.7602391,
+"lon": 46.1994527,
+"tags": {
+"name:en": "Kaabah",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/1138799241",
+"lat": 9.5622953,
+"lon": 44.0679443,
+"tags": {
+"name": "Oriental Hotel فندق أورينتال",
+"name:en": "Oriental Hotel",
+"name:ar": "فندق أورينتال",
+"tourism": "hotel",
+"addr:city": "هرجيسا"
+}
+},
+{
+"osm": "node/1138799309",
+"lat": 9.5580442,
+"lon": 44.0509942,
+"tags": {
+"name": "Imperial Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11663044236",
+"lat": 9.5621628,
+"lon": 44.0605652,
+"tags": {
+"name": "Beder Hotel Hargeisa",
+"tourism": "hotel",
+"website": "https://www.bederhotelhargeisa.com/",
+"phone": "+252672177333",
+"addr:street": "Timo Cadde Road",
+"addr:city": "Hargeisa"
+}
+},
+{
+"osm": "node/11737263469",
+"lat": 11.2821668,
+"lon": 49.1778042,
+"tags": {
+"name:en": "Mareero",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11819542275",
+"lat": 2.022725,
+"lon": 45.3037701,
+"tags": {
+"name:en": "Green Paradise Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12533533101",
+"lat": 9.2256283,
+"lon": 45.0818156,
+"tags": {
+"name:en": "Ceelka Habasweyn - Al-Huda",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/12804476603",
+"lat": 10.4392768,
+"lon": 45.0087464,
+"tags": {
+"name:en": "Maka al mukatama",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12843212501",
+"lat": 10.6199785,
+"lon": 47.3637819,
+"tags": {
+"name:en": "Ugbad Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13291144896",
+"lat": 2.0194346,
+"lon": 45.3047636,
+"tags": {
+"name": "The Mirage Abad Hotel",
+"tourism": "hotel",
+"website": "https://www.miragehospitality.com/",
+"phone": "+252770749074",
+"addr:street": "Aden Adde Street",
+"addr:city": "Mogadishu"
+}
+},
+{
+"osm": "node/14082043836",
+"lat": 2.0310197,
+"lon": 45.303881,
+"tags": {
+"name": "Shamo Hotel",
+"tourism": "hotel",
+"website": "https://www.shaamohotel.com"
+}
+},
+{
+"osm": "node/14316954701",
+"lat": -0.3577993,
+"lon": 42.5484244,
+"tags": {
+"name": "Garcad Residential",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/2373721802",
+"lat": 9.5605233,
+"lon": 44.0717347,
+"tags": {
+"name": "Siraaj",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3134178763",
+"lat": 2.0224723,
+"lon": 45.3047119,
+"tags": {
+"name": "Jazeera Hotel فندق الجزيرة",
+"name:en": "Jazeera Hotel",
+"name:ar": "فندق الجزيرة",
+"tourism": "hotel",
+"addr:city": "مقديشو"
+}
+},
+{
+"osm": "node/313938756",
+"lat": 11.2872049,
+"lon": 49.1834244,
+"tags": {
+"name": "Kamaaludiin Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/313944730",
+"lat": 9.5128671,
+"lon": 45.561636,
+"tags": {
+"name": "Burao City Plaza Hotel ( ENG Shibiin )",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/313945257",
+"lat": 9.5493892,
+"lon": 45.5367469,
+"tags": {
+"name": "Titanic Hotel ( ENG;Shibiin )",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/318409775",
+"lat": 2.0499663,
+"lon": 45.3184546,
+"tags": {
+"name": "Hotel East Afrika فندق شرق أفريقيا",
+"name:en": "Hotel East Afrika",
+"name:ar": "فندق شرق أفريقيا",
+"tourism": "hotel",
+"addr:housenumber": "+252615202047",
+"addr:city": "مقديشو"
+}
+},
+{
+"osm": "node/3191277344",
+"lat": 10.4632119,
+"lon": 45.0305767,
+"tags": {
+"name": "Maan Soor Lodge",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3201169322",
+"lat": 9.5737949,
+"lon": 44.013163,
+"tags": {
+"name": "Mount Royel Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3201173249",
+"lat": 9.5750012,
+"lon": 44.0327808,
+"tags": {
+"name": "Maansoor Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3202885992",
+"lat": 9.563003,
+"lon": 44.0362318,
+"tags": {
+"name": "Safaari Hotel",
+"tourism": "hotel",
+"addr:street": "Jigjiga yar Road"
+}
+},
+{
+"osm": "node/3586340689",
+"lat": 9.5612275,
+"lon": 44.0883417,
+"tags": {
+"name": "Golden Tourist Hotel",
+"tourism": "hotel",
+"website": "www.goldentourist.com.so",
+"phone": "2 510788"
+}
+},
+{
+"osm": "node/3590162057",
+"lat": 9.5608587,
+"lon": 44.0694797,
+"tags": {
+"name": "City Centre مركز المدينة",
+"name:en": "City Centre",
+"name:ar": "مركز المدينة",
+"tourism": "hotel",
+"addr:city": "هرجيسا"
+}
+},
+{
+"osm": "node/3594055594",
+"lat": 9.5252111,
+"lon": 44.0751077,
+"tags": {
+"name": "Adam's Inn",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3624604956",
+"lat": 9.5336966,
+"lon": 44.0752051,
+"tags": {
+"name": "Ramaad Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3624604978",
+"lat": 9.529836,
+"lon": 44.0750269,
+"tags": {
+"name": "Scandinavian Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3645112768",
+"lat": 9.5395122,
+"lon": 44.1135795,
+"tags": {
+"name": "Xarunta Derbi-jiifka",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4236172289",
+"lat": 2.0359456,
+"lon": 45.3345203,
+"tags": {
+"name": "SYL Hotel",
+"tourism": "hotel",
+"addr:street": "W. Jamaal Cabdi-Naasir"
+}
+},
+{
+"osm": "node/4261812789",
+"lat": 9.928585,
+"lon": 47.2206931,
+"tags": {
+"name": "Ceel Afweyn الأفوين",
+"name:en": "Ceel Afweyn",
+"name:ar": "الأفوين",
+"tourism": "guest_house",
+"phone": "0633180008",
+"addr:housenumber": "454"
+}
+},
+{
+"osm": "node/4369342891",
+"lat": 2.036962,
+"lon": 45.3292589,
+"tags": {
+"name:en": "Sayid Hotel",
+"tourism": "hotel",
+"addr:street": "مكة المكرمة",
+"addr:city": "مقديشو"
+}
+},
+{
+"osm": "node/4376772196",
+"lat": 0.4097077,
+"lon": 41.0100781,
+"tags": {
+"name": "Elmusa Buildings",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4376812789",
+"lat": -0.379061,
+"lon": 42.5570961,
+"tags": {
+"name": "Jubaland Government Guest house",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4376812989",
+"lat": -0.3574752,
+"lon": 42.5515745,
+"tags": {
+"name": "Ministry of Justice Residential",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4380442290",
+"lat": 11.2885131,
+"lon": 51.0787163,
+"tags": {
+"name": "Makka Hotel Bargaal",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4463135024",
+"lat": 9.5617597,
+"lon": 44.0628293,
+"tags": {
+"name": "Surad Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4463207032",
+"lat": 9.5633827,
+"lon": 44.0609435,
+"tags": {
+"name": "Bilaal Hotel فندق بيلال",
+"name:en": "Bilaal Hotel",
+"name:ar": "فندق بيلال",
+"tourism": "hotel",
+"addr:city": "هرجيسا"
+}
+},
+{
+"osm": "node/4463794513",
+"lat": 9.56679,
+"lon": 44.0358222,
+"tags": {
+"name": "Shaybe Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4463838903",
+"lat": 9.5674042,
+"lon": 44.0357443,
+"tags": {
+"name": "Summertime Appartments",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4463844189",
+"lat": 9.5697844,
+"lon": 44.0354931,
+"tags": {
+"name": "Sun Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4463855555",
+"lat": 9.5726723,
+"lon": 44.0353037,
+"tags": {
+"name": "Golden Appartments",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4532702604",
+"lat": 2.0244509,
+"lon": 45.3010614,
+"tags": {
+"name": "بيت الضيافة يوسف",
+"name:en": "yuusuf's guest house",
+"name:ar": "بيت الضيافة يوسف",
+"tourism": "guest_house",
+"phone": "0025616770765",
+"addr:housenumber": "569",
+"addr:city": "مقديشو"
+}
+},
+{
+"osm": "node/4548944590",
+"lat": 6.7662781,
+"lon": 47.4266158,
+"tags": {
+"name": "KAAH HOTEL فندق كاه",
+"name:en": "KAAH HOTEL",
+"name:ar": "فندق كاه",
+"tourism": "hotel",
+"addr:city": "جالكعيو"
+}
+},
+{
+"osm": "node/4549486419",
+"lat": 6.2424247,
+"lon": 46.2230717,
+"tags": {
+"name": "Hotel Koofi",
+"name:en": "Hotel Koofi",
+"tourism": "hotel",
+"addr:street": "Police Station Street",
+"addr:housenumber": "123"
+}
+},
+{
+"osm": "node/4565247003",
+"lat": 9.5289059,
+"lon": 45.5354621,
+"tags": {
+"name": "ABCO hotel burco (ENG:Shibiin 0634220248 )",
+"tourism": "hostel",
+"phone": "002522712557"
+}
+},
+{
+"osm": "node/4565525689",
+"lat": 9.5269898,
+"lon": 45.5344986,
+"tags": {
+"name": "Liiban hotel burco ( ENG:Shibiin )",
+"name:en": "Liiban hotel burco",
+"name:ar": "Liiban hotel burco (Eng Bahnan)",
+"tourism": "hotel",
+"phone": "0634220248"
+}
+},
+{
+"osm": "node/4565619297",
+"lat": 9.5291126,
+"lon": 45.5360078,
+"tags": {
+"name": "Togdheer Hote burco (ENG:Shibiin 0634220248)",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4579465589",
+"lat": 6.7656392,
+"lon": 47.4277727,
+"tags": {
+"name": "Kulmiye كولمية",
+"name:ar": "كولمية",
+"tourism": "hotel",
+"addr:city": "جالكعيو"
+}
+},
+{
+"osm": "node/4590092118",
+"lat": 9.5685731,
+"lon": 44.03102,
+"tags": {
+"name": "Jijiga jar",
+"tourism": "guest_house",
+"addr:housenumber": "44"
+}
+},
+{
+"osm": "node/4598676337",
+"lat": 8.7214222,
+"lon": 47.3746384,
+"tags": {
+"name": "Bulsho",
+"name:en": "Bulsho",
+"name:ar": "Bulsho",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4607599540",
+"lat": 5.0828061,
+"lon": 45.1337302,
+"tags": {
+"name": "SCI",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4620040289",
+"lat": 2.0595975,
+"lon": 45.3400299,
+"tags": {
+"name": "JSS Villa",
+"name:ar": "JSS Villa",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4674823099",
+"lat": 2.3585997,
+"lon": 45.3866444,
+"tags": {
+"name:en": "Kolomeey",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4675975589",
+"lat": 9.5685957,
+"lon": 44.0392848,
+"tags": {
+"name": "Mnesta home",
+"name:ar": "Mnesta home",
+"tourism": "guest_house",
+"phone": "0634449937",
+"addr:street": "Jigjiga yar Road"
+}
+},
+{
+"osm": "node/4720214990",
+"lat": 8.4063844,
+"lon": 48.4860769,
+"tags": {
+"name": "Red Sea",
+"name:en": "Red Sea",
+"name:ar": "Red Sea",
+"tourism": "hotel",
+"website": "https://www.redseagtc.com/",
+"phone": "002525843058"
+}
+},
+{
+"osm": "node/4721820091",
+"lat": 10.1240692,
+"lon": 48.4266953,
+"tags": {
+"name": "Mindhicir",
+"name:en": "Mindhicir",
+"name:ar": "Mindhicir",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4728103489",
+"lat": 6.7789711,
+"lon": 47.4201683,
+"tags": {
+"name": "Golden Plaza",
+"name:en": "Golden Plaza",
+"name:ar": "Golden Plaza",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4738305321",
+"lat": 9.6202,
+"lon": 43.997475,
+"tags": {
+"name": "Jagada m x Xaddi",
+"name:ar": "Jagada m x Xaddi",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4738305323",
+"lat": 9.602325,
+"lon": 43.995625,
+"tags": {
+"name": "Jagada MX Xaddi",
+"name:ar": "Jagada MX Xaddi",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4796291121",
+"lat": 9.5691816,
+"lon": 44.0355062,
+"tags": {
+"name": "Sun Hotel Apartment",
+"name:ar": "Sun Hotel Apartment",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4797282321",
+"lat": 9.5745769,
+"lon": 44.0416355,
+"tags": {
+"name": "Mm Hassan",
+"name:ar": "Mm Hassan",
+"tourism": "guest_house",
+"phone": "0634449937",
+"addr:street": "Hero Awr Road",
+"addr:housenumber": "k15 315"
+}
+},
+{
+"osm": "node/4798593821",
+"lat": 9.569804,
+"lon": 44.0346622,
+"tags": {
+"name": "Mnesta House",
+"name:ar": "Mnesta House",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4806268822",
+"lat": 9.5616053,
+"lon": 44.0627491,
+"tags": {
+"name:en": "Gargaar",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4819855521",
+"lat": 8.4768299,
+"lon": 47.3589156,
+"tags": {
+"name:en": "Warsame Hotel mnesta",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4838290221",
+"lat": 11.2812721,
+"lon": 49.1749349,
+"tags": {
+"name:en": "SBC",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4844254921",
+"lat": 9.5408826,
+"lon": 44.0516559,
+"tags": {
+"name": "Nasiye hotel",
+"name:ar": "Nasiye hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4873326421",
+"lat": 2.0407176,
+"lon": 45.3399355,
+"tags": {
+"name": "X. House بيت إكس",
+"name:en": "X. House",
+"name:ar": "بيت إكس",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4878548321",
+"lat": 10.4408694,
+"lon": 45.0090209,
+"tags": {
+"name:en": "Esco Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4901758421",
+"lat": 9.5620952,
+"lon": 44.0647952,
+"tags": {
+"name:en": "Damal Hotel",
+"tourism": "hotel",
+"website": "http://www.damalhotelhargeisa.com",
+"phone": "+252633399000",
+"addr:street": "Road Nr. One"
+}
+},
+{
+"osm": "node/4923197321",
+"lat": 9.5249956,
+"lon": 45.5380619,
+"tags": {
+"name": "Deero Hotel",
+"name:en": "Deero International Hotel",
+"tourism": "hotel",
+"addr:city": "Burco"
+}
+},
+{
+"osm": "node/4926066421",
+"lat": 10.6285744,
+"lon": 47.3668615,
+"tags": {
+"name:en": "Rooble Guest House",
+"tourism": "guest_house",
+"phone": "0634204248"
+}
+},
+{
+"osm": "node/4928566321",
+"lat": 10.6220072,
+"lon": 47.3674001,
+"tags": {
+"name:en": "Sanaag Hotel",
+"tourism": "hotel",
+"phone": "+252634200484"
+}
+},
+{
+"osm": "node/4930642821",
+"lat": 9.6076996,
+"lon": 43.3356505,
+"tags": {
+"name:en": "Maka Mukarama Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4936506222",
+"lat": 8.4037058,
+"lon": 48.4829839,
+"tags": {
+"name:en": "Puntland hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4940311822",
+"lat": 7.9812665,
+"lon": 49.8160588,
+"tags": {
+"name": "فندق ايل دابي",
+"name:en": "Il dabey hotel",
+"name:ar": "فندق ايل دابي",
+"tourism": "hotel",
+"phone": "0907656133",
+"addr:street": "داود"
+}
+},
+{
+"osm": "node/4988915021",
+"lat": 9.5188641,
+"lon": 45.5394742,
+"tags": {
+"name": "Beder hotel",
+"name:en": "Beder hotel",
+"name:ar": "Beder hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4991051840",
+"lat": 9.5624148,
+"lon": 44.0532098,
+"tags": {
+"name": "Bacado Hotel and Restaurant",
+"name:ar": "Bacado Hotel and Restaurant",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5038402721",
+"lat": 8.4840669,
+"lon": 47.3772208,
+"tags": {
+"name:en": "Hamdi Hotel",
+"tourism": "hotel",
+"phone": "00252(0)634497939",
+"addr:street": "Garoowe - Laascaanood Highway"
+}
+},
+{
+"osm": "node/5066973922",
+"lat": 2.0283075,
+"lon": 45.2815751,
+"tags": {
+"name": "بيت مختار ادم",
+"name:en": "Mukhtar adan house",
+"name:ar": "بيت مختار ادم",
+"tourism": "guest_house",
+"website": "https://alljustbakarblog.wordpress.com/",
+"phone": "252615590154",
+"addr:street": "Jalle Siad Road",
+"addr:housenumber": "200"
+}
+},
+{
+"osm": "node/5101660323",
+"lat": 9.5674746,
+"lon": 44.1041907,
+"tags": {
+"name:en": "twin towers of hodon hills",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5162833728",
+"lat": 2.0348751,
+"lon": 45.3182304,
+"tags": {
+"name": "SHEIKH NUR MAXAADOW",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5183435916",
+"lat": 7.9803264,
+"lon": 49.8185427,
+"tags": {
+"name": "Amlin Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5395959821",
+"lat": 9.5602376,
+"lon": 44.0876993,
+"tags": {
+"name:en": "Maamuus",
+"tourism": "hotel",
+"website": "http://www.maamuushotelhargeisa.com",
+"addr:street": "Road Number 1 / طريق رقم ١"
+}
+},
+{
+"osm": "node/5454529521",
+"lat": 9.5290342,
+"lon": 45.5350073,
+"tags": {
+"name:en": "Gabay Xadi Hotel",
+"tourism": "hotel",
+"phone": "002522710527"
+}
+},
+{
+"osm": "node/5464877223",
+"lat": 10.4411321,
+"lon": 45.0127643,
+"tags": {
+"name:en": "Al Madina Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5471028122",
+"lat": 9.939068,
+"lon": 43.182815,
+"tags": {
+"name:en": "Oslo Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5478521191",
+"lat": 10.4315966,
+"lon": 45.008345,
+"tags": {
+"name": "Barwaaqo Hotel",
+"tourism": "hotel",
+"phone": "002522741161",
+"addr:street": "Suufi Hassan Road",
+"addr:city": "Berbera",
+"addr:country": "SO"
+}
+},
+{
+"osm": "node/5583080025",
+"lat": -0.3657512,
+"lon": 42.5429021,
+"tags": {
+"name": "فندق قييل مواي",
+"name:en": "Qiil mawaaye",
+"name:ar": "فندق قييل مواي",
+"tourism": "hotel",
+"phone": "00252616682888",
+"addr:street": "suuqwayne"
+}
+},
+{
+"osm": "node/5583100621",
+"lat": 6.7757659,
+"lon": 47.4270545,
+"tags": {
+"name": "فندق التوفيق",
+"name:en": "Towfiiq hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5584488922",
+"lat": 6.7710953,
+"lon": 47.4251018,
+"tags": {
+"name": "فندق الجزيرة",
+"name:en": "Al Jazeera hotel",
+"name:ar": "فندق الجزيرة",
+"tourism": "hotel",
+"phone": "002525854646",
+"addr:city": "جالكعيو"
+}
+},
+{
+"osm": "node/5612298421",
+"lat": 9.527771,
+"lon": 45.5238215,
+"tags": {
+"name:en": "Faysal burao",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5635815923",
+"lat": 9.575282,
+"lon": 44.0624796,
+"tags": {
+"name:en": "Sagal Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5676175921",
+"lat": 9.5621201,
+"lon": 44.0763851,
+"tags": {
+"name": "Garaad Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5676176121",
+"lat": 9.56238,
+"lon": 44.078532,
+"tags": {
+"name": "Barwaaqo2 Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5695730721",
+"lat": 10.7156234,
+"lon": 48.3388507,
+"tags": {
+"name": "Ally Hotel",
+"name:ar": "فندق اللي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5703271222",
+"lat": 8.4033257,
+"lon": 48.4816208,
+"tags": {
+"name:en": "xaramayn hotel",
+"tourism": "hotel",
+"phone": "00252907043701",
+"addr:street": "wadada targed"
+}
+},
+{
+"osm": "node/5750778322",
+"lat": 9.0068698,
+"lon": 44.0045593,
+"tags": {
+"name:en": "Alxayaad",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5807485253",
+"lat": 5.538477,
+"lon": 46.3852161,
+"tags": {
+"name": "City Hotel & restaurant",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/5857136185",
+"lat": 9.561839,
+"lon": 44.0867059,
+"tags": {
+"name": "فندق",
+"name:en": "Ramaas Hotel",
+"name:ar": "فندق",
+"tourism": "hotel",
+"phone": "00252634471657"
+}
+},
+{
+"osm": "node/5954768285",
+"lat": 2.035726,
+"lon": 45.3274229,
+"tags": {
+"name": "DAYAH HOTEL & RESTAURENT",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5956233485",
+"lat": 2.0518008,
+"lon": 45.3704618,
+"tags": {
+"name": "WRB House",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6079033085",
+"lat": 8.3997325,
+"lon": 48.4659579,
+"tags": {
+"name": "A.J.J PALACE HOTEL",
+"tourism": "hotel",
+"phone": "+252907797111",
+"addr:street": "Lamiga Konfureed Kasoo Horjedka UNHCR Compound Garowe Ama Wadada Madax toyada Qaybta sare JOWLE MAL"
+}
+},
+{
+"osm": "node/6149599785",
+"lat": 9.5552905,
+"lon": 44.0687721,
+"tags": {
+"name": "فندق بطان",
+"name:en": "Bidhaan hotel",
+"name:ar": "فندق بطان",
+"tourism": "hotel",
+"website": "https://bidhaan.com/",
+"phone": "0634471177",
+"addr:street": "Airport Road طريق المطار"
+}
+},
+{
+"osm": "node/6166824185",
+"lat": 9.5572647,
+"lon": 45.534083,
+"tags": {
+"name": "Muruqliqe",
+"tourism": "hotel",
+"addr:street": "berbera street"
+}
+},
+{
+"osm": "node/6166824285",
+"lat": 9.5568671,
+"lon": 45.5326907,
+"tags": {
+"name": "Egal",
+"tourism": "hotel",
+"addr:street": "Berbera street"
+}
+},
+{
+"osm": "node/6171102187",
+"lat": 9.5753679,
+"lon": 44.0314766,
+"tags": {
+"name": "Mansoor Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6180297385",
+"lat": 9.9468596,
+"lon": 43.1809275,
+"tags": {
+"name": "Rays Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6262098086",
+"lat": 9.5100759,
+"lon": 45.5701437,
+"tags": {
+"name": "Tuko-raq Guest house",
+"tourism": "guest_house",
+"phone": "634464836",
+"addr:street": "Laas Caanood - Burao Highway"
+}
+},
+{
+"osm": "node/6394785485",
+"lat": 6.7688177,
+"lon": 47.4289058,
+"tags": {
+"name": "Citycenter وسط المدينة",
+"name:en": "Citycenter",
+"name:ar": "وسط المدينة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6470191187",
+"lat": 2.1437152,
+"lon": 45.1160941,
+"tags": {
+"name": "Hotel Lafoole",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6584544085",
+"lat": 9.5785094,
+"lon": 44.0407829,
+"tags": {
+"name:en": "faahiye house",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6615966987",
+"lat": 9.5289379,
+"lon": 45.5352528,
+"tags": {
+"name:en": "ABCO HOTEL",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6645982611",
+"lat": 9.5642468,
+"lon": 44.0604011,
+"tags": {
+"name:en": "DHola-Yare Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6693547785",
+"lat": 9.5720465,
+"lon": 44.0456884,
+"tags": {
+"name:en": "Ahmed Yonis Guest House",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6726460886",
+"lat": 9.542194,
+"lon": 44.0642013,
+"tags": {
+"name": "حاج يوسف طاهر",
+"name:en": "Yuusuf Dahir's House",
+"name:ar": "بيت حاج يوسف طاهر",
+"tourism": "guest_house",
+"addr:street": "Siinay Road"
+}
+},
+{
+"osm": "node/6736114890",
+"lat": 9.4069419,
+"lon": 45.0648502,
+"tags": {
+"name": "فندق المدينه",
+"name:en": "Almadina Hotel",
+"name:ar": "فندق المدينه",
+"tourism": "hotel",
+"addr:street": "Shiffield Road"
+}
+},
+{
+"osm": "node/6806315487",
+"lat": 9.517145,
+"lon": 45.5600821,
+"tags": {
+"name": "Shaami Guest House",
+"tourism": "guest_house",
+"phone": "634996355"
+}
+},
+{
+"osm": "node/6828084585",
+"lat": 9.5293695,
+"lon": 45.5357448,
+"tags": {
+"name": "MIIR HOTEL &RESTAURANT",
+"name:ar": "MIIR HOTEL &RESTAURANT (shibiin)",
+"tourism": "hotel",
+"phone": "082522716297"
+}
+},
+{
+"osm": "node/6832135888",
+"lat": 9.5614761,
+"lon": 44.0628618,
+"tags": {
+"name": "TAWAKAL HOTEL",
+"name:en": "Somali",
+"tourism": "hotel",
+"phone": "0634988031",
+"addr:street": "Road Number 1 / طريق رقم 1"
+}
+},
+{
+"osm": "node/6834062696",
+"lat": 9.5614864,
+"lon": 44.0628625,
+"tags": {
+"name": "Tawakal Hotel",
+"tourism": "hotel",
+"phone": "0634988031",
+"addr:street": "Road Number 1 / طريق رقم 1"
+}
+},
+{
+"osm": "node/6859706785",
+"lat": 10.4474012,
+"lon": 45.0064594,
+"tags": {
+"name:en": "Berbera Beach Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6885204288",
+"lat": 9.529367,
+"lon": 45.5357624,
+"tags": {
+"name:en": "MIIR HOTEL (OMO)",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6942452085",
+"lat": 9.5227574,
+"lon": 44.0757934,
+"tags": {
+"name": "aloore guess house",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6997516987",
+"lat": 11.2820095,
+"lon": 49.1750917,
+"tags": {
+"name": "Hotel Daalo",
+"name:en": "Hotel Daalo",
+"tourism": "hotel",
+"phone": "+252907909312",
+"addr:street": "Aadan dollar",
+"addr:housenumber": "101"
+}
+},
+{
+"osm": "node/7118814000",
+"lat": 6.7793344,
+"lon": 47.420889,
+"tags": {
+"name": "Golis Hotel",
+"tourism": "hotel",
+"addr:city": "Galkaio"
+}
+},
+{
+"osm": "node/7156621585",
+"lat": 8.9512907,
+"lon": 44.9578255,
+"tags": {
+"name:en": "Cabane",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/7252873985",
+"lat": 9.5599736,
+"lon": 44.0620998,
+"tags": {
+"name": "Sugaal Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7259024485",
+"lat": 10.4400031,
+"lon": 45.0088766,
+"tags": {
+"name": "Gamal Hôtel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7321133485",
+"lat": 2.0624516,
+"lon": 45.3443865,
+"tags": {
+"name": "Capitol Palace Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7534035285",
+"lat": 9.7515447,
+"lon": 43.5455375,
+"tags": {
+"name": "Gobka Daarimo",
+"name:en": "GOBKA DAARIMO",
+"tourism": "guest_house",
+"phone": "634703363"
+}
+},
+{
+"osm": "node/7604344885",
+"lat": 8.4776414,
+"lon": 47.3518769,
+"tags": {
+"name": "Taleex Hotel",
+"tourism": "motel",
+"addr:street": "8.476941,47.350291"
+}
+},
+{
+"osm": "node/7605023486",
+"lat": 8.4785624,
+"lon": 47.3652945,
+"tags": {
+"name": "Peace",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7605066585",
+"lat": 8.4776641,
+"lon": 47.362207,
+"tags": {
+"name": "Nugaal Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7681448237",
+"lat": 2.0383051,
+"lon": 45.3608883,
+"tags": {
+"name": "Elite Hotel",
+"tourism": "hotel",
+"website": "https://elitehotel.so",
+"phone": "+252 613 611 111"
+}
+},
+{
+"osm": "node/7791086786",
+"lat": 10.4320607,
+"lon": 49.8149617,
+"tags": {
+"name:en": "Guriga martida dharoor",
+"tourism": "guest_house",
+"phone": "+252907608582"
+}
+},
+{
+"osm": "node/7968840490",
+"lat": 8.4851661,
+"lon": 47.3491422,
+"tags": {
+"name": "Casuura Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7973227588",
+"lat": 8.4778204,
+"lon": 47.3622054,
+"tags": {
+"name": "نجال",
+"name:en": "Nugaal",
+"name:ar": "نجال",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7973242288",
+"lat": 8.4798193,
+"lon": 47.3622829,
+"tags": {
+"name": "CCG",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/8175901119",
+"lat": 6.7990771,
+"lon": 47.4209484,
+"tags": {
+"name": "فندق سجلي",
+"name:en": "Sugulle Hotel",
+"name:ar": "فندق سجلي",
+"tourism": "hotel",
+"phone": "00252906248587",
+"addr:street": "Jidka Shiinaha طريق الصين"
+}
+},
+{
+"osm": "node/8209096517",
+"lat": 6.7882718,
+"lon": 47.4282458,
+"tags": {
+"name:en": "M karahaye",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/8277666890",
+"lat": 8.4031266,
+"lon": 48.4627815,
+"tags": {
+"name": "Martisoor Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8330025518",
+"lat": 9.5561639,
+"lon": 44.0533204,
+"tags": {
+"name": "Mango Garden",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8330176817",
+"lat": 9.5628076,
+"lon": 44.0468516,
+"tags": {
+"name": "ASSOD Hotel",
+"tourism": "hotel",
+"phone": "+252654099069",
+"addr:city": "Hargeisa"
+}
+},
+{
+"osm": "node/8349259116",
+"lat": 11.286835,
+"lon": 49.1755004,
+"tags": {
+"name": "Gacayte Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8447952317",
+"lat": 9.5378421,
+"lon": 44.0576058,
+"tags": {
+"name": "احمد ضاض فيلا",
+"name:en": "Ahmed Daad Villa",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/8447952318",
+"lat": 9.555326,
+"lon": 44.0686957,
+"tags": {
+"name": "East of Africa Hotel",
+"name:en": "Horn of Africa Hotel",
+"tourism": "hotel",
+"addr:street": "طريق المطار"
+}
+},
+{
+"osm": "node/8615053176",
+"lat": 11.2811188,
+"lon": 49.1744899,
+"tags": {
+"name": "Hotel Jabir",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/8667145123",
+"lat": 11.2855734,
+"lon": 49.1828645,
+"tags": {
+"name": "caalami hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8667168696",
+"lat": 11.2854825,
+"lon": 49.1821294,
+"tags": {
+"name": "Bosaso hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9280188761",
+"lat": 2.0195857,
+"lon": 45.3070101,
+"tags": {
+"name": "Aven  Premier International",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9604296717",
+"lat": 9.5505566,
+"lon": 44.0658994,
+"tags": {
+"name": "HOTEL AIDED",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9906773820",
+"lat": 9.4067312,
+"lon": 45.0638876,
+"tags": {
+"name:en": "M C libaax",
+"tourism": "guest_house",
+"phone": "0634445892",
+"addr:street": "Mujaahid Maxamed Cali Road"
+}
+},
+{
+"osm": "node/9915346217",
+"lat": 2.0329025,
+"lon": 45.3151577,
+"tags": {
+"name": "Istanbul Hotel Mogadishu",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9943167717",
+"lat": 4.7368671,
+"lon": 45.2044505,
+"tags": {
+"name": "Hotel Kaamil",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9943167718",
+"lat": 4.7368731,
+"lon": 45.2044419,
+"tags": {
+"name": "Hotel Kaamil",
+"tourism": "hotel",
+"phone": "617778803"
+}
+},
+{
+"osm": "node/9943167719",
+"lat": 4.7368828,
+"lon": 45.2044471,
+"tags": {
+"name": "Hotel Kaamil",
+"tourism": "hotel",
+"phone": "252617778803"
+}
+},
+{
+"osm": "way/1022205399",
+"lat": 2.0628693,
+"lon": 45.3414058,
+"tags": {
+"name": "Hotel Towfiq",
+"tourism": "hotel",
+"phone": "+252617962941",
+"addr:street": "Jidka Sodonka طريق سودونكا"
+}
+},
+{
+"osm": "way/1023320958",
+"lat": 2.0313047,
+"lon": 45.3094284,
+"tags": {
+"name": "Hotel Sahafi International",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1031511487",
+"lat": -0.3530378,
+"lon": 42.5531026,
+"tags": {
+"name": "Rotana Hotel",
+"tourism": "hotel",
+"phone": "+252 61 4174444"
+}
+},
+{
+"osm": "way/1108641374",
+"lat": 1.1121253,
+"lon": 44.0305398,
+"tags": {
+"name": "Hotel Balanbaalis",
+"tourism": "hotel",
+"phone": "+252 61 5571938"
+}
+},
+{
+"osm": "way/1206615709",
+"lat": 6.1335719,
+"lon": 46.6262268,
+"tags": {
+"name": "centaral hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1210985580",
+"lat": 5.3561844,
+"lon": 48.5223619,
+"tags": {
+"name": "Iftin Hotel Hobyo",
+"tourism": "hotel",
+"phone": "0611089380"
+}
+},
+{
+"osm": "way/125629776",
+"lat": 2.0338586,
+"lon": 45.3042385,
+"tags": {
+"name": "Amira Hotel فندق أميرة",
+"name:en": "Amira Hotel",
+"name:ar": "فندق أميرة",
+"tourism": "hotel",
+"addr:city": "مقديشو"
+}
+},
+{
+"osm": "way/1316475603",
+"lat": 8.2422757,
+"lon": 47.2259336,
+"tags": {
+"name": "Nasiye Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1316490029",
+"lat": 8.2388574,
+"lon": 47.2306959,
+"tags": {
+"name": "Bixi hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1316492053",
+"lat": 8.2368504,
+"lon": 47.2308474,
+"tags": {
+"name": "Zubeyr",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1375979143",
+"lat": 9.9502114,
+"lon": 43.1833607,
+"tags": {
+"name": "Safari Hotel & Resorts",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1375992804",
+"lat": 9.9171888,
+"lon": 43.1796856,
+"tags": {
+"name": "Saw Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1416900698",
+"lat": 8.9518105,
+"lon": 46.4017485,
+"tags": {
+"name": "Isha Caynabo",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1487243825",
+"lat": 10.4032197,
+"lon": 44.9642134,
+"tags": {
+"name": "Airport Inn Hotel & Resort",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1528458526",
+"lat": 8.4536414,
+"lon": 46.7035353,
+"tags": {
+"name": "Hotel Samatar",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1528458528",
+"lat": 8.4554601,
+"lon": 46.7062831,
+"tags": {
+"name": "GEYDH BUSINESS COMPLEX",
+"tourism": "motel"
+}
+},
+{
+"osm": "way/1528458537",
+"lat": 8.4532214,
+"lon": 46.7096288,
+"tags": {
+"name": "GOOX HOTEL",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1528458539",
+"lat": 8.4550676,
+"lon": 46.7117821,
+"tags": {
+"name": "home of mohamed m a",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1528459730",
+"lat": 8.4255785,
+"lon": 46.8867265,
+"tags": {
+"name": "Hotel Yuusuf",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1545263730",
+"lat": 9.528535,
+"lon": 44.0784687,
+"tags": {
+"name": "Serene Sarovar Premiere Hargeisa",
+"tourism": "hotel",
+"website": "https://www.sarovarhotels.com/serene-premiere-hargeisa/"
+}
+},
+{
+"osm": "way/1579313590",
+"lat": 10.3925233,
+"lon": 44.9738376,
+"tags": {
+"name": "Ambassador Hotel Berbera",
+"tourism": "hotel",
+"website": "https://www.ambassadorhotelberbera.com/"
+}
+},
+{
+"osm": "way/189257247",
+"lat": 1.7142887,
+"lon": 44.7669975,
+"tags": {
+"name": "Aaran Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/197160418",
+"lat": 7.9674393,
+"lon": 49.8513747,
+"tags": {
+"name": "Hotel Eyl",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/202439612",
+"lat": 9.5603951,
+"lon": 44.0624176,
+"tags": {
+"name": "Pradise Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/237630664",
+"lat": 9.9402379,
+"lon": 43.1836124,
+"tags": {
+"name": "Araweelo Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/305188214",
+"lat": 9.5755422,
+"lon": 44.031677,
+"tags": {
+"name": "Maan Soor Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/309604246",
+"lat": 2.0339116,
+"lon": 45.3031705,
+"tags": {
+"name": "Ramaada Hotel & Restaurant فندق ومطعم رمضان",
+"name:en": "Ramaada Hotel & Restaurant",
+"name:ar": "فندق ومطعم رمضان",
+"tourism": "hotel",
+"addr:city": "مقديشو"
+}
+},
+{
+"osm": "way/312190043",
+"lat": 8.3988331,
+"lon": 48.4757438,
+"tags": {
+"name": "Hotel Rayan",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/365346748",
+"lat": 9.5617644,
+"lon": 44.0973035,
+"tags": {
+"name": "Xamdi Hotel",
+"tourism": "hotel",
+"addr:housenumber": "Road Nr One",
+"addr:city": "Hargeisa"
+}
+},
+{
+"osm": "way/373402279",
+"lat": 8.3995874,
+"lon": 48.4711482,
+"tags": {
+"name": "Rugsan Square Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/431585829",
+"lat": -0.3644349,
+"lon": 42.5458834,
+"tags": {
+"name": "Kismayo Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/585727255",
+"lat": 4.7358513,
+"lon": 45.2037676,
+"tags": {
+"name": "Hotel Medina",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/596680062",
+"lat": 9.5039518,
+"lon": 49.0865203,
+"tags": {
+"name": "salaama hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/620226429",
+"lat": 9.5085411,
+"lon": 49.0848349,
+"tags": {
+"name": "Guffure Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/674458714",
+"lat": 2.7768327,
+"lon": 45.4988785,
+"tags": {
+"name": "Hotel Subiye",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/676898287",
+"lat": 1.7146582,
+"lon": 44.7670131,
+"tags": {
+"name": "Salsabiil Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/840543252",
+"lat": -0.3500172,
+"lon": 42.5619516,
+"tags": {
+"name": "Mecca Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/917149939",
+"lat": 10.4475313,
+"lon": 45.0066241,
+"tags": {
+"name": "Berbera Beach Hotel Restaurant",
+"tourism": "hotel",
+"addr:street": "Suufi Hassan Road",
+"addr:city": "Berbera"
+}
+},
+{
+"osm": "way/940420571",
+"lat": 2.022353,
+"lon": 45.3093407,
+"tags": {
+"name": "Hotel Imperial",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/997054245",
+"lat": 2.0628129,
+"lon": 45.3412653,
+"tags": {
+"name": "Hotel Towfiq",
+"tourism": "hotel",
+"phone": "+252617962941",
+"addr:street": "Jidka Sodonka طريق سودونكا"
+}
+}
+]
+}

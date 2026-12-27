@@ -143,7 +143,8 @@
 "tourism": "hotel",
 "website": "https://swisswellnessdive.ch/#",
 "addr:street": "Old Sheraton Rd Serafy Village",
-"addr:city": "Hurghada"
+"addr:city": "Hurghada",
+"addr:country": "EG"
 }
 },
 {
@@ -3289,19 +3290,6 @@
 }
 },
 {
-"osm": "node/14124621395",
-"lat": 29.9997425,
-"lon": 31.1743077,
-"tags": {
-"name": "Golden Tulip Narmer Pyramids Hotel",
-"name:en": "Golden Tulip Narmer Pyramids Hotel",
-"name:ar": "فندق جولدن توليب نارمر بيراميدز",
-"tourism": "hotel",
-"website": "https://www.goldentulip.com",
-"phone": "+20 2 3780 0022"
-}
-},
-{
 "osm": "node/14124652732",
 "lat": 30.0010068,
 "lon": 31.1774257,
@@ -3606,7 +3594,17 @@
 "addr:housenumber": "32",
 "addr:suburb": "Nazlet El-Semman",
 "addr:city": "Giza",
-"addr:district": "Al Haram"
+"addr:district": "Al Haram",
+"addr:country": "EG"
+}
+},
+{
+"osm": "node/14522743625",
+"lat": 27.3969274,
+"lon": 33.6831119,
+"tags": {
+"name": "The Chedi El Gouna",
+"tourism": "hotel"
 }
 },
 {
@@ -5044,7 +5042,8 @@
 "phone": "+20 3 453 0180",
 "addr:street": "Cairo - Borg El Arab Desert Road",
 "addr:housenumber": "10.5 km",
-"addr:city": "Alexandria"
+"addr:city": "Alexandria",
+"addr:country": "EG"
 }
 },
 {
@@ -8341,7 +8340,8 @@
 "addr:street": "شارع الشهيد عبد الوهاب القاضي",
 "addr:housenumber": "33",
 "addr:district": "اول مدينة نصر",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -8389,7 +8389,8 @@
 "addr:street": "شارع 13",
 "addr:housenumber": "63",
 "addr:district": "المعادى",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -8479,7 +8480,8 @@
 "addr:street": "شارع نوبار",
 "addr:housenumber": "53",
 "addr:district": "عابدين",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -8597,7 +8599,8 @@
 "addr:street": "شارع منير ابراهيم",
 "addr:housenumber": "13",
 "addr:district": "الاهرام",
-"addr:province": "الجيزه"
+"addr:province": "الجيزه",
+"addr:country": "EG"
 }
 },
 {
@@ -8621,7 +8624,8 @@
 "addr:street": "شارع اسلام حسين",
 "addr:housenumber": "5",
 "addr:district": "بولاق الدكرور",
-"addr:province": "الجيزه"
+"addr:province": "الجيزه",
+"addr:country": "EG"
 }
 },
 {
@@ -9187,7 +9191,8 @@
 "addr:street": "madares al nahda street",
 "addr:housenumber": "24",
 "addr:district": "مركز شبراخيت",
-"addr:province": "البحيرة"
+"addr:province": "البحيرة",
+"addr:country": "EG"
 }
 },
 {
@@ -9506,7 +9511,8 @@
 "addr:housenumber": "15",
 "addr:city": "Giza",
 "addr:district": "الاهرام",
-"addr:province": "الجيزه"
+"addr:province": "الجيزه",
+"addr:country": "EG"
 }
 },
 {
@@ -9539,7 +9545,8 @@
 "addr:housenumber": "23",
 "addr:city": "Giza",
 "addr:district": "الاهرام",
-"addr:province": "الجيزه"
+"addr:province": "الجيزه",
+"addr:country": "EG"
 }
 },
 {
@@ -9706,7 +9713,8 @@
 "addr:street": "شارع شريف نصر",
 "addr:housenumber": "10",
 "addr:district": "الاهرام",
-"addr:province": "الجيزه"
+"addr:province": "الجيزه",
+"addr:country": "EG"
 }
 },
 {
@@ -9719,7 +9727,8 @@
 "addr:street": "شارع الفرزدق",
 "addr:housenumber": "5",
 "addr:district": "الاهرام",
-"addr:province": "الجيزه"
+"addr:province": "الجيزه",
+"addr:country": "EG"
 }
 },
 {
@@ -9732,7 +9741,8 @@
 "addr:street": "شارع يحى عبد النبى",
 "addr:housenumber": "6",
 "addr:district": "الاهرام",
-"addr:province": "الجيزه"
+"addr:province": "الجيزه",
+"addr:country": "EG"
 }
 },
 {
@@ -9745,7 +9755,8 @@
 "addr:street": "شارع جمال عبد الناصر",
 "addr:housenumber": "25`",
 "addr:district": "الاهرام",
-"addr:province": "الجيزه"
+"addr:province": "الجيزه",
+"addr:country": "EG"
 }
 },
 {
@@ -9767,7 +9778,8 @@
 "addr:street": "شارع ابن طولون",
 "addr:housenumber": "12",
 "addr:district": "الاهرام",
-"addr:province": "الجيزه"
+"addr:province": "الجيزه",
+"addr:country": "EG"
 }
 },
 {
@@ -9977,7 +9989,8 @@
 "tourism": "hotel",
 "addr:housenumber": "46D",
 "addr:district": "اول شرم الشيخ",
-"addr:province": "جنوب سيناء"
+"addr:province": "جنوب سيناء",
+"addr:country": "EG"
 }
 },
 {
@@ -10264,7 +10277,8 @@
 "addr:street": "شارع امين فكري",
 "addr:housenumber": "21",
 "addr:district": "العطارين",
-"addr:province": "الاسكندرية"
+"addr:province": "الاسكندرية",
+"addr:country": "EG"
 }
 },
 {
@@ -10279,7 +10293,8 @@
 "addr:street": "طريق الجيش",
 "addr:housenumber": "44",
 "addr:district": "باب شرق",
-"addr:province": "الاسكندرية"
+"addr:province": "الاسكندرية",
+"addr:country": "EG"
 }
 },
 {
@@ -10625,7 +10640,8 @@
 "addr:street": "طريق الجيش",
 "addr:housenumber": "148",
 "addr:district": "المنشية",
-"addr:province": "الاسكندرية"
+"addr:province": "الاسكندرية",
+"addr:country": "EG"
 }
 },
 {
@@ -10658,7 +10674,8 @@
 "addr:street": "شارع 12",
 "addr:housenumber": "16",
 "addr:district": "المعادى",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -12254,7 +12271,8 @@
 "phone": "+201099916703",
 "addr:street": "Qunai Valley",
 "addr:city": "Dahab",
-"addr:province": "South Sinai Governorate"
+"addr:province": "South Sinai Governorate",
+"addr:country": "EG"
 }
 },
 {
@@ -12559,7 +12577,8 @@
 "addr:street": "شارع 18",
 "addr:housenumber": "11",
 "addr:district": "المعادى",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -12730,7 +12749,8 @@
 "addr:housenumber": "21",
 "addr:city": "Cairo",
 "addr:district": "الزمالك",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -13517,7 +13537,8 @@
 "addr:street": "شارع الطيران",
 "addr:housenumber": "3",
 "addr:district": "اول مدينة نصر",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -14204,7 +14225,8 @@
 "addr:street": "شارع المستشار محمود العطار;El-Moustashar Mahmoud El-Attar",
 "addr:housenumber": "35",
 "addr:district": "سيدى جابر",
-"addr:province": "الاسكندرية"
+"addr:province": "الاسكندرية",
+"addr:country": "EG"
 }
 },
 {
@@ -14292,7 +14314,8 @@
 "addr:housenumber": "9",
 "addr:city": "القاهرة",
 "addr:district": "الزمالك",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -14345,7 +14368,8 @@
 "addr:street": "شارع ابو الفدا",
 "addr:housenumber": "11",
 "addr:district": "الزمالك",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -14477,7 +14501,8 @@
 "addr:street": "شارع محمود فهمي النقراشى",
 "addr:housenumber": "32",
 "addr:district": "المنشية",
-"addr:province": "الاسكندرية"
+"addr:province": "الاسكندرية",
+"addr:country": "EG"
 }
 },
 {
@@ -14735,7 +14760,8 @@
 "addr:street": "شارع طلعت حرب",
 "addr:housenumber": "44",
 "addr:district": "الازبكيه",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -14760,7 +14786,8 @@
 "addr:street": "شارع عادل حسين رستم",
 "addr:housenumber": "18",
 "addr:district": "الدقى",
-"addr:province": "الجيزه"
+"addr:province": "الجيزه",
+"addr:country": "EG"
 }
 },
 {
@@ -14786,7 +14813,8 @@
 "addr:street": "شارع البستان السعيدي",
 "addr:housenumber": "1",
 "addr:district": "عابدين",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -14799,7 +14827,8 @@
 "addr:street": "شارع الفلكي",
 "addr:housenumber": "34",
 "addr:district": "عابدين",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -14812,7 +14841,8 @@
 "addr:street": "ممر بهلر",
 "addr:housenumber": "1",
 "addr:district": "عابدين",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -14825,7 +14855,8 @@
 "addr:street": "شارع طلعت حرب",
 "addr:housenumber": "21",
 "addr:district": "قصر النيل",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -14839,7 +14870,8 @@
 "addr:housenumber": "1",
 "addr:city": "القاهرة",
 "addr:district": "عابدين",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -14854,7 +14886,8 @@
 "addr:housenumber": "2",
 "addr:city": "القاهرة",
 "addr:district": "قصر النيل",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -14899,7 +14932,8 @@
 "addr:street": "شارع محمد بك الالفي",
 "addr:housenumber": "19",
 "addr:district": "الازبكيه",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -14913,7 +14947,8 @@
 "addr:street": "شارع عبد الخالق ثروت",
 "addr:housenumber": "27B",
 "addr:district": "عابدين",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -14926,7 +14961,8 @@
 "addr:street": "شارع التحرير",
 "addr:housenumber": "147",
 "addr:district": "الدقى",
-"addr:province": "الجيزه"
+"addr:province": "الجيزه",
+"addr:country": "EG"
 }
 },
 {
@@ -15257,7 +15293,8 @@
 "addr:street": "شارع محمد حسين بلال",
 "addr:housenumber": "6",
 "addr:district": "الاهرام",
-"addr:province": "الجيزه"
+"addr:province": "الجيزه",
+"addr:country": "EG"
 }
 },
 {
@@ -15336,7 +15373,8 @@
 "addr:street": "شارع مريت باشا",
 "addr:housenumber": "13A",
 "addr:district": "قصر النيل",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -15350,7 +15388,8 @@
 "addr:housenumber": "47",
 "addr:city": "القاهرة",
 "addr:district": "عابدين",
-"addr:province": "القاهرة"
+"addr:province": "القاهرة",
+"addr:country": "EG"
 }
 },
 {
@@ -16615,7 +16654,8 @@
 "contact:phone": "+2065442901",
 "addr:street": "Sheraton Road",
 "addr:housenumber": "76",
-"addr:city": "Hurghada"
+"addr:city": "Hurghada",
+"addr:country": "EG"
 }
 },
 {

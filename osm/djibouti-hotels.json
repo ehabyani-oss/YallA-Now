@@ -1,0 +1,509 @@
+{
+"source": "© OpenStreetMap contributors (ODbL), via Geofabrik",
+"hotels": [
+{
+"osm": "node/1150669028",
+"lat": 11.6010863,
+"lon": 43.1479948,
+"tags": {
+"name": "Auberge Sable نزل الرمال",
+"name:ar": "نزل الرمال",
+"tourism": "motel",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "node/1150669029",
+"lat": 11.5939374,
+"lon": 43.1458604,
+"tags": {
+"name": "Hôtel Ali Sabieh فندق علي صبية",
+"name:ar": "فندق علي صبية",
+"tourism": "motel",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "node/12566303873",
+"lat": 11.5875775,
+"lon": 43.1452612,
+"tags": {
+"name": "Hôtel Dar Al Salam فندق دار السلام",
+"name:en": "Dar es Salam Hotel",
+"name:ar": "فندق دار السلام",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12580298329",
+"lat": 11.106975,
+"lon": 42.3741764,
+"tags": {
+"name": "Palmaire",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12634050148",
+"lat": 11.610178,
+"lon": 43.1459549,
+"tags": {
+"name": "Djibguesthouse",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12634050152",
+"lat": 11.5890449,
+"lon": 43.1494635,
+"tags": {
+"name": "Rahma Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12650598730",
+"lat": 11.7862064,
+"lon": 42.8811333,
+"tags": {
+"name": "Auberge La Palmier",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1309210899",
+"lat": 11.5949849,
+"lon": 43.1455897,
+"tags": {
+"name": "Plein ciel Hôtel كامل السماء فندق",
+"name:ar": "كامل السماء فندق",
+"tourism": "hotel",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "node/13310415201",
+"lat": 11.5958046,
+"lon": 43.1470641,
+"tags": {
+"name": "Best Western Premier DJ Hotel",
+"tourism": "hotel",
+"addr:street": "Place La Garde Dijbouti"
+}
+},
+{
+"osm": "node/1916343933",
+"lat": 11.6021613,
+"lon": 43.1529036,
+"tags": {
+"name": "Hôtel La Siesta فندق السيستا",
+"name:ar": "فندق السيستا",
+"tourism": "hotel",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "node/3594394354",
+"lat": 11.5962331,
+"lon": 43.1491505,
+"tags": {
+"name": "Hôtel de France فندق فرنسا",
+"name:ar": "فندق فرنسا",
+"tourism": "hotel",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "node/4247811490",
+"lat": 11.5883517,
+"lon": 43.1457237,
+"tags": {
+"name": "Hôtel de Djibouti فندق جيبوتي",
+"name:ar": "فندق جيبوتي",
+"tourism": "hotel",
+"phone": "+25321356415",
+"addr:street": "شارع الشيخ حميد",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "node/4280297303",
+"lat": 11.5636505,
+"lon": 43.1617182,
+"tags": {
+"name": "Oceania أوسيانيا",
+"name:ar": "أوسيانيا",
+"tourism": "hotel",
+"phone": "21352218",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "node/4631687689",
+"lat": 11.5931764,
+"lon": 43.1486216,
+"tags": {
+"name": "Hôtel Médina فندق المدينة",
+"name:en": "Hôtel Médina",
+"name:ar": "فندق المدينة",
+"tourism": "hotel",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "node/4894628621",
+"lat": 11.7866108,
+"lon": 42.872581,
+"tags": {
+"name": "Le Golfe الخليج",
+"name:en": "Le Golfe",
+"name:ar": "الخليج",
+"tourism": "hotel",
+"addr:city": "تجرة"
+}
+},
+{
+"osm": "node/4903618521",
+"lat": 11.5728009,
+"lon": 43.1561369,
+"tags": {
+"name": "Auberge Bimiulaos نزل بيميولاوس",
+"name:en": "Auberge Bimiulaos",
+"name:ar": "نزل بيميولاوس",
+"tourism": "hotel",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "node/4912358822",
+"lat": 11.5580697,
+"lon": 43.1464056,
+"tags": {
+"name": "African Village قرية أفريقية",
+"name:en": "African Village",
+"name:ar": "قرية أفريقية",
+"tourism": "hotel",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "node/4913281923",
+"lat": 11.6028475,
+"lon": 43.1528478,
+"tags": {
+"name": "Alia علياء",
+"name:en": "Alia",
+"name:ar": "علياء",
+"tourism": "hotel",
+"addr:street": "شارع محمد دلتا شيشم",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "node/4951224421",
+"lat": 11.610342,
+"lon": 43.151665,
+"tags": {
+"name": "Auberge",
+"name:ar": "نزل",
+"tourism": "hotel",
+"addr:city": "Djibouti"
+}
+},
+{
+"osm": "node/5214585410",
+"lat": 11.1537921,
+"lon": 42.7137872,
+"tags": {
+"name": "Hôtel de la Palmeraie فندق لو بالماراي",
+"name:ar": "فندق لو بالماراي",
+"tourism": "hotel",
+"addr:city": "Ali Sabieh علي صبيح"
+}
+},
+{
+"osm": "node/5335173420",
+"lat": 11.5576722,
+"lon": 43.1403292,
+"tags": {
+"name": "L'Aube فَجر",
+"name:ar": "فَجر",
+"tourism": "hotel",
+"addr:street": "Rue Nelson Mandela",
+"addr:city": "Djibouti"
+}
+},
+{
+"osm": "node/5345093774",
+"lat": 11.5671631,
+"lon": 43.1488672,
+"tags": {
+"name": "Sharaf Hotel فندق شرف",
+"name:ar": "فندق شرف",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5345274807",
+"lat": 11.5951747,
+"lon": 43.1477702,
+"tags": {
+"name": "Hôtel Atlantic",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5597821821",
+"lat": 11.6096114,
+"lon": 43.1507087,
+"tags": {
+"name": "Herberge Le Héron أوبيرج لو هيرون",
+"name:ar": "أوبيرج لو هيرون",
+"tourism": "hostel",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "node/5746483192",
+"lat": 11.779501,
+"lon": 42.9248503,
+"tags": {
+"name": "Sables Blancs الرمال البيضاء",
+"name:en": "Sables Blancs",
+"name:ar": "الرمال البيضاء",
+"tourism": "hotel",
+"addr:city": "الرمال البيضاء"
+}
+},
+{
+"osm": "node/6037088385",
+"lat": 11.6120937,
+"lon": 43.1479116,
+"tags": {
+"name": "Hôtel Samo فندق سامو",
+"name:en": "Hôtel Samo",
+"name:ar": "فندق سامو",
+"tourism": "hotel",
+"addr:city": "Djibouti جيبوتي"
+}
+},
+{
+"osm": "node/6424374385",
+"lat": 11.5907282,
+"lon": 43.1457066,
+"tags": {
+"name": "Hôtel Comfort فندق كامفورت",
+"name:en": "Hotel Comfort",
+"name:ar": "كامفورت هوتيل",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6917122886",
+"lat": 11.5890684,
+"lon": 43.150076,
+"tags": {
+"name": "Hôtel Al Rahma فندق الرحمة",
+"name:en": "rahma hotel",
+"name:ar": "فندق الرحمة",
+"tourism": "hotel",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "node/7093685737",
+"lat": 11.5342682,
+"lon": 42.8611259,
+"tags": {
+"name": "La Maison des Randonneurs منزل التنزه عرتا",
+"name:ar": "منزل التنزه عرتا",
+"tourism": "hostel",
+"phone": "+253 77 69 36 78",
+"addr:city": "عرتا"
+}
+},
+{
+"osm": "node/7093685766",
+"lat": 11.5215739,
+"lon": 42.8423905,
+"tags": {
+"name": "Hôtel de la Paix فندق السلام",
+"name:ar": "فندق السلام",
+"tourism": "hotel",
+"phone": "+253 77 06 85 25",
+"addr:street": "الطريق الوطني رقم 4",
+"addr:housenumber": "12",
+"addr:city": "عرتا"
+}
+},
+{
+"osm": "node/7093685775",
+"lat": 11.524127,
+"lon": 42.8383788,
+"tags": {
+"name": "Sunny Hill Center سَنِي هِل سِنْتَر",
+"name:ar": "سَنِي هِل سِنْتَر",
+"tourism": "hotel",
+"website": "https://www.sunnyhillcenterarta.com/",
+"phone": "+253 27 42 21 30",
+"addr:street": "الطريق الوطني رقم 4",
+"addr:city": "عرتا"
+}
+},
+{
+"osm": "node/7259024585",
+"lat": 11.5896186,
+"lon": 43.1513826,
+"tags": {
+"name": "Auberge Avenue 13",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7731173247",
+"lat": 11.8487235,
+"lon": 42.6588351,
+"tags": {
+"name": "Campement touristique À la brise",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/225078603",
+"lat": 11.5965912,
+"lon": 43.1456681,
+"tags": {
+"name": "Résidence Hôtel Bellevue الإقامة فندق بلفيو",
+"name:ar": "الإقامة فندق بلفيو",
+"tourism": "hotel",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "way/228050089",
+"lat": 11.6202221,
+"lon": 43.1506364,
+"tags": {
+"name": "Hôtel Bavaria Les Acacias فندق بافاريا ليس أكاسياس",
+"name:ar": "فندق بافاريا ليس أكاسياس",
+"tourism": "hotel",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "way/334073405",
+"lat": 11.6026465,
+"lon": 43.1581092,
+"tags": {
+"name": "Hôtel Sheraton",
+"name:en": "Sheraton Hotel",
+"name:ar": "فنادق شيراتون",
+"tourism": "hotel",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "way/353244008",
+"lat": 11.5944259,
+"lon": 43.1468568,
+"tags": {
+"name": "Hôtel Résidence de l'Europe فندق الإقامة من أوروبا",
+"name:ar": "فندق الإقامة من أوروبا",
+"tourism": "hotel",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "way/353244011",
+"lat": 11.5944995,
+"lon": 43.1467008,
+"tags": {
+"name": "Hôtel Menelik فندق منليك",
+"name:ar": "فندق منليك",
+"tourism": "hotel",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "way/549877023",
+"lat": 11.5566632,
+"lon": 43.1133864,
+"tags": {
+"name": "Hôtel City Holl فندق ستي هل",
+"name:ar": "فندق ستي هل",
+"tourism": "hotel",
+"stars": "2"
+}
+},
+{
+"osm": "way/643189851",
+"lat": 11.9615098,
+"lon": 43.2761055,
+"tags": {
+"name": "Village de la Mer Rouge",
+"tourism": "hotel",
+"website": "https://www.villagemerrouge.com/fr/home-3/",
+"phone": "+253 21 35 45 20 / +253 77 86 28 12"
+}
+},
+{
+"osm": "way/70107437",
+"lat": 11.61836,
+"lon": 43.1459531,
+"tags": {
+"name": "Palace Kempinski فندق كامبنسكي",
+"name:en": "Kempinski Palace",
+"name:ar": "فندق كامبنسكي",
+"tourism": "hotel",
+"stars": "5",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "way/755361475",
+"lat": 11.5941299,
+"lon": 43.145918,
+"tags": {
+"name": "Le Laurier",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/760076271",
+"lat": 11.6188617,
+"lon": 43.1458966,
+"tags": {
+"name": "Hôtel Kempinski فندق كامبنسكي",
+"name:en": "Kempinski Hotel",
+"name:ar": "فندق كامبنسكي",
+"tourism": "hotel",
+"stars": "5",
+"addr:city": "جيبوتي"
+}
+},
+{
+"osm": "way/786970967",
+"lat": 11.5547492,
+"lon": 43.0054423,
+"tags": {
+"name": "Hôtel Djibouti International",
+"name:ar": "أوتيل جيبوتي الدولي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/810566304",
+"lat": 11.7851835,
+"lon": 42.8704739,
+"tags": {
+"name": "Hôtel-Restaurant Corto Maltese كورتو المالطية",
+"name:ar": "كورتو المالطية",
+"tourism": "motel",
+"phone": "77 85 95 74",
+"addr:street": "Nationale 9",
+"addr:housenumber": "PK2",
+"addr:city": "Tadjourah تاجورة"
+}
+}
+]
+}

@@ -1,0 +1,11116 @@
+{
+"source": "© OpenStreetMap contributors (ODbL), via Geofabrik",
+"hotels": [
+{
+"osm": "node/10009502417",
+"lat": 36.848957,
+"lon": 10.2773052,
+"tags": {
+"name": "New Home in Tunis",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10130322469",
+"lat": 34.7448266,
+"lon": 10.762788,
+"tags": {
+"name": "Business Hotel Sfax",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10202448550",
+"lat": 33.7804941,
+"lon": 10.7441527,
+"tags": {
+"name": "Dar Chich Yahia",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10204325737",
+"lat": 33.2512044,
+"lon": 10.258419,
+"tags": {
+"name": "قصر الجؤامع",
+"name:en": "Ksar Jouamaa",
+"name:ar": "قصر الجؤامع",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10209062934",
+"lat": 33.9143116,
+"lon": 8.1273953,
+"tags": {
+"name": "Hôtel El Arich",
+"tourism": "hotel",
+"website": "https://elarichtozeur.com",
+"phone": "+216 76462644",
+"addr:city": "Tozeur"
+}
+},
+{
+"osm": "node/10212522286",
+"lat": 35.9261492,
+"lon": 10.4833642,
+"tags": {
+"name": "Dar Zitouna",
+"tourism": "hotel",
+"website": "https://ecolodge-darzitouna.com/",
+"phone": "+216 23 087 408",
+"addr:street": "route Tunisie lait Sousse Sidi Bou Ali, 4040"
+}
+},
+{
+"osm": "node/10213837654",
+"lat": 33.8785858,
+"lon": 10.8612847,
+"tags": {
+"name": "Les palmes d'or",
+"tourism": "hotel",
+"website": "https://www.hotelpalmesdor.com/",
+"phone": "+216 75 653 369"
+}
+},
+{
+"osm": "node/10253103109",
+"lat": 34.7360144,
+"lon": 10.7614644,
+"tags": {
+"name:en": "Hotel El Jemiaa",
+"tourism": "hotel",
+"addr:street": "89 Rue Mongi Slim"
+}
+},
+{
+"osm": "node/10276064109",
+"lat": 33.8871497,
+"lon": 10.0930674,
+"tags": {
+"name:en": "Hotel Zaitouna",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10281980809",
+"lat": 33.4581643,
+"lon": 9.0226515,
+"tags": {
+"name:en": "Louage station Douz",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10285690609",
+"lat": 33.5373256,
+"lon": 9.8636321,
+"tags": {
+"name": "Auberge de Tamezret",
+"tourism": "guest_house",
+"website": "https://www.tamezret.com/"
+}
+},
+{
+"osm": "node/10289830009",
+"lat": 33.9207636,
+"lon": 8.1361496,
+"tags": {
+"name:en": "Hotel Essada",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10291567609",
+"lat": 33.9206825,
+"lon": 8.1359337,
+"tags": {
+"name:en": "Hotel Essada correct location",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10294985809",
+"lat": 34.4161653,
+"lon": 8.7892347,
+"tags": {
+"name:en": "Hotel Oasis",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10295157709",
+"lat": 34.4167498,
+"lon": 8.7894015,
+"tags": {
+"name:en": "Hotel De La Republique",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10298298810",
+"lat": 36.1796453,
+"lon": 8.7099067,
+"tags": {
+"name": "Hôtel Sicca Veneria",
+"tourism": "hotel",
+"addr:city": "Le Kef"
+}
+},
+{
+"osm": "node/10304093010",
+"lat": 36.7786136,
+"lon": 8.689426,
+"tags": {
+"name": "Hôtel Les Pins",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10304633709",
+"lat": 36.9563496,
+"lon": 8.7561327,
+"tags": {
+"name": "Hôtel Les Aiguilles",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10304633710",
+"lat": 36.9562123,
+"lon": 8.7561973,
+"tags": {
+"name": "Hôtel de France",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10306667010",
+"lat": 36.9564839,
+"lon": 8.7577956,
+"tags": {
+"name": "Hôtel de la Plage",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10308810609",
+"lat": 36.726247,
+"lon": 9.1836909,
+"tags": {
+"name:en": "Hotel Sidi Bou Teffaha",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1036979121",
+"lat": 36.7995628,
+"lon": 10.1772188,
+"tags": {
+"name": "Hôtel Tunisia Palace",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1036986785",
+"lat": 36.798475,
+"lon": 10.1762754,
+"tags": {
+"name": "فندق جراند دي فرانس",
+"name:ar": "فندق جراند دي فرانس",
+"tourism": "hotel",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "node/1036992041",
+"lat": 36.8191596,
+"lon": 10.1792159,
+"tags": {
+"name": "نزل أريحا",
+"name:ar": "نزل أريحا",
+"tourism": "hotel",
+"addr:street": "نهج فلسطين",
+"addr:housenumber": "110",
+"addr:city": "تونس",
+"addr:district": "La Fayette"
+}
+},
+{
+"osm": "node/10580757505",
+"lat": 34.6941182,
+"lon": 11.1364775,
+"tags": {
+"name": "نهج الهادي نويرة",
+"name:ar": "نهج الهادي نويرة",
+"tourism": "hotel",
+"stars": "2",
+"website": "https://www.facebook.com/residenceclubkerkenah"
+}
+},
+{
+"osm": "node/10585449993",
+"lat": 37.2187483,
+"lon": 9.2222931,
+"tags": {
+"name": "Auberge Le Pirate",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/10608406447",
+"lat": 33.9822219,
+"lon": 8.1718647,
+"tags": {
+"name": "Dar Horcheni",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/10616457006",
+"lat": 36.7985997,
+"lon": 10.1827274,
+"tags": {
+"name": "Hôtel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10648288513",
+"lat": 33.8944945,
+"lon": 10.0887799,
+"tags": {
+"name": "Q",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/10648447805",
+"lat": 33.833192,
+"lon": 11.0060748,
+"tags": {
+"name": "Djerba Aqua Resort",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/10753200305",
+"lat": 33.9155023,
+"lon": 8.1156729,
+"tags": {
+"name:en": "Hotel Ksar Rouge",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10779949877",
+"lat": 36.3630327,
+"lon": 10.5334267,
+"tags": {
+"name": "Hôtel",
+"tourism": "hotel",
+"addr:housenumber": "4"
+}
+},
+{
+"osm": "node/10779962642",
+"lat": 36.3632372,
+"lon": 10.5332242,
+"tags": {
+"name": "Hôtel",
+"tourism": "hotel",
+"addr:housenumber": "4"
+}
+},
+{
+"osm": "node/10780364359",
+"lat": 36.3629739,
+"lon": 10.533566,
+"tags": {
+"name": "A",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10780367558",
+"lat": 36.3630327,
+"lon": 10.5333825,
+"tags": {
+"name": "Hôtel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10780370709",
+"lat": 36.3630977,
+"lon": 10.5336209,
+"tags": {
+"name": "Hôte",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1080367985",
+"lat": 36.799448,
+"lon": 10.1699601,
+"tags": {
+"name": "Auberge de Jeunesse",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/10828664181",
+"lat": 33.8775458,
+"lon": 10.8593663,
+"tags": {
+"name": "Hotel Marhala",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10828664182",
+"lat": 33.8773043,
+"lon": 10.8593253,
+"tags": {
+"name": "Auberge de la Jeunesse",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10828664183",
+"lat": 33.8768121,
+"lon": 10.8588834,
+"tags": {
+"name": "Hôtel Erriadh",
+"tourism": "hotel",
+"addr:street": "Rue Mohamed El Ferjani",
+"addr:city": "Houmt Souk"
+}
+},
+{
+"osm": "node/10859682849",
+"lat": 33.2930786,
+"lon": 10.1530333,
+"tags": {
+"name": "Dar Sana (maison D'hotes)",
+"tourism": "guest_house",
+"website": "https://www.facebook.com/darsanamaisondhotes",
+"phone": "+216 27 648 013",
+"addr:street": "Ksar Hallouf",
+"addr:city": "Beni Khadech"
+}
+},
+{
+"osm": "node/10918397605",
+"lat": 37.2738928,
+"lon": 9.8770742,
+"tags": {
+"name:en": "Hotel de la plage bizerte",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11068240005",
+"lat": 36.8868587,
+"lon": 11.1177024,
+"tags": {
+"name": "إقامة حبيبة",
+"name:en": "residence Hbiba",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/11120886905",
+"lat": 36.8756582,
+"lon": 10.3294441,
+"tags": {
+"name:en": "Dar Ennassim",
+"tourism": "hotel",
+"phone": "+216 50 815 920",
+"addr:street": "Rue du Bigaradier",
+"addr:housenumber": "4"
+}
+},
+{
+"osm": "node/11141704609",
+"lat": 36.7954633,
+"lon": 10.1782756,
+"tags": {
+"name:en": "cirta hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11141704805",
+"lat": 33.8743995,
+"lon": 10.8595446,
+"tags": {
+"name:en": "essalem hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11141704905",
+"lat": 33.8744553,
+"lon": 10.8593272,
+"tags": {
+"name:en": "essalem hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11141704906",
+"lat": 35.8255327,
+"lon": 10.6398663,
+"tags": {
+"name:en": "emira hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11150009805",
+"lat": 36.7948512,
+"lon": 10.176707,
+"tags": {
+"name:en": "Russie hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11238281808",
+"lat": 35.6800296,
+"lon": 10.0992197,
+"tags": {
+"name": "Hotel La Kasbah",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11238315493",
+"lat": 36.3600446,
+"lon": 10.5317339,
+"tags": {
+"name": "Hotel Royal Tulip Taj Sultan",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11238318038",
+"lat": 34.7306709,
+"lon": 10.7655957,
+"tags": {
+"name": "Les Oliviers Palace",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1123865146",
+"lat": 33.7630102,
+"lon": 11.0201735,
+"tags": {
+"name": "Hôtel Palm Azur",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1123865151",
+"lat": 33.8706074,
+"lon": 10.959163,
+"tags": {
+"name": "Radisson Blu Palace Resort & Thalasso",
+"name:en": "Hotel Radisson Blu",
+"name:ar": "فندق راديسون بلو",
+"tourism": "hotel",
+"addr:city": "حومة السوق"
+}
+},
+{
+"osm": "node/11381888069",
+"lat": 33.9213681,
+"lon": 8.1358246,
+"tags": {
+"name:en": "Recidence Ahlem Tozeur",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11465095669",
+"lat": 36.8355187,
+"lon": 10.1946775,
+"tags": {
+"name:en": "Nomads Hostel",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/11476256493",
+"lat": 35.247236,
+"lon": 9.1111251,
+"tags": {
+"name": "Hotel Byzacene",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11486387669",
+"lat": 36.8834263,
+"lon": 10.3372093,
+"tags": {
+"name": "فندق الكرنيش",
+"name:en": "La corniche hostel",
+"name:ar": "فندق الكرنيش",
+"tourism": "hostel",
+"addr:housenumber": "18"
+}
+},
+{
+"osm": "node/1157612216",
+"lat": 37.2737838,
+"lon": 9.8773717,
+"tags": {
+"name": "Hôtel de la Plage",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11587053069",
+"lat": 35.7773247,
+"lon": 10.789898,
+"tags": {
+"name:en": "Beautiful Apartment with Sea View",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/11587074569",
+"lat": 33.8218375,
+"lon": 10.8526511,
+"tags": {
+"name": "وستل جربة",
+"name:en": "Wostel Djerba",
+"name:ar": "وستل جربة",
+"tourism": "hostel",
+"addr:street": "نهج بشير سفار",
+"addr:housenumber": "5",
+"addr:city": "الرياض"
+}
+},
+{
+"osm": "node/11587078869",
+"lat": 36.8355094,
+"lon": 10.1946824,
+"tags": {
+"name:en": "Nomads Hostel",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/11806677169",
+"lat": 36.2505179,
+"lon": 10.4391809,
+"tags": {
+"name": "Le village kèn",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11860316982",
+"lat": 36.795901,
+"lon": 10.1768579,
+"tags": {
+"name": "نزل جرجيس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11862616394",
+"lat": 36.7973353,
+"lon": 10.1804601,
+"tags": {
+"name": "Grand hôtel Victoria",
+"name:ar": "نزل فيكتوريا",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/11915129898",
+"lat": 33.8270009,
+"lon": 11.0237028,
+"tags": {
+"name": "Djerba Golf Resort & Spa",
+"tourism": "hotel",
+"addr:street": "Route Touristique Midoun Djerba",
+"addr:city": "Midoun - Djerba"
+}
+},
+{
+"osm": "node/11965351798",
+"lat": 35.8307152,
+"lon": 10.6398371,
+"tags": {
+"name": "Hotel Residence Momia",
+"tourism": "hotel",
+"addr:street": "نهج الرمادة",
+"addr:city": "Sousse"
+}
+},
+{
+"osm": "node/11982288973",
+"lat": 33.7926793,
+"lon": 11.0470215,
+"tags": {
+"name": "Dar Lagune",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/12106577618",
+"lat": 36.3933886,
+"lon": 10.6131506,
+"tags": {
+"name": "Dar Hammamet Guest House",
+"tourism": "hotel",
+"phone": "+216 55 788 966"
+}
+},
+{
+"osm": "node/12111663404",
+"lat": 35.6458916,
+"lon": 10.8720979,
+"tags": {
+"name": "Villa Olympus",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/12120476488",
+"lat": 36.4982311,
+"lon": 10.828896,
+"tags": {
+"name": "Villa Dharoufa",
+"tourism": "hotel",
+"phone": "+216 22 201 071"
+}
+},
+{
+"osm": "node/12120476489",
+"lat": 36.496201,
+"lon": 10.8280644,
+"tags": {
+"name": "Villa Elfel",
+"tourism": "hotel",
+"phone": "+216 55 650 650"
+}
+},
+{
+"osm": "node/12245917701",
+"lat": 36.4521068,
+"lon": 9.2575996,
+"tags": {
+"name": "Airbnb",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/12247712639",
+"lat": 33.1649874,
+"lon": 10.3624546,
+"tags": {
+"name": "Domaine Oued El Khil",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/12261070101",
+"lat": 35.8236875,
+"lon": 10.6393256,
+"tags": {
+"name": "Dar Antonia",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1228056587",
+"lat": 35.8510603,
+"lon": 10.6206219,
+"tags": {
+"name": "lti El Ksar Resort & Thalasso",
+"tourism": "hotel",
+"stars": "4",
+"phone": "+216 73 240 460",
+"addr:city": "سوسة"
+}
+},
+{
+"osm": "node/12289455301",
+"lat": 33.9189954,
+"lon": 8.1361826,
+"tags": {
+"name": "Dar Saida Beya",
+"tourism": "hotel",
+"addr:street": "Rue Ahmed Ayech"
+}
+},
+{
+"osm": "node/12289464601",
+"lat": 33.8984888,
+"lon": 8.0798825,
+"tags": {
+"name": "Anantara Sahara-Tozeur Resort & Villas",
+"tourism": "hotel",
+"addr:street": "Mrah Lahwar"
+}
+},
+{
+"osm": "node/12355172803",
+"lat": 36.4479654,
+"lon": 8.4385875,
+"tags": {
+"name": "HOTEL Tabernaq",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12431453501",
+"lat": 33.9213985,
+"lon": 8.1309013,
+"tags": {
+"name": "Résidence Le Ruisseau",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12438543191",
+"lat": 36.8418542,
+"lon": 10.1992598,
+"tags": {
+"name": "Royal ASBU",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12496670601",
+"lat": 36.8148763,
+"lon": 10.1793395,
+"tags": {
+"name:en": "Résidence Le Consul",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12603569958",
+"lat": 36.7935267,
+"lon": 10.165849,
+"tags": {
+"name": "Dar Ella Essaïda",
+"tourism": "guest_house",
+"addr:street": "rue du reservoir place Maakel Ezzaim",
+"addr:housenumber": "7",
+"addr:city": "Tunis"
+}
+},
+{
+"osm": "node/1262139089",
+"lat": 36.8135807,
+"lon": 10.1740796,
+"tags": {
+"name": "GOLDEN TULIP EL MECHTEL HOTEL",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12650992451",
+"lat": 33.2619013,
+"lon": 10.1813428,
+"tags": {
+"name": "دار النعيم",
+"name:en": "Dar Ennaim",
+"name:ar": "دار النعيم",
+"tourism": "guest_house",
+"phone": "+216 27 846 644",
+"addr:city": "زمور"
+}
+},
+{
+"osm": "node/12651003221",
+"lat": 33.2654783,
+"lon": 10.1627493,
+"tags": {
+"name": "دار حياة",
+"name:en": "Dar Hayet",
+"name:ar": "دار حياة",
+"tourism": "guest_house",
+"phone": "+216 22 183 382",
+"addr:city": "زمور"
+}
+},
+{
+"osm": "node/12658246293",
+"lat": 35.670165,
+"lon": 10.087072,
+"tags": {
+"name": "Dar HAJRI",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/12662108701",
+"lat": 33.8742433,
+"lon": 10.8592734,
+"tags": {
+"name": "Hôtel Essalem",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12670827501",
+"lat": 36.7865268,
+"lon": 10.171561,
+"tags": {
+"name": "NOMADS HOSTEL TUNISIA",
+"tourism": "hostel",
+"phone": "+21692023033",
+"addr:street": "Ali al ghurab",
+"addr:housenumber": "10"
+}
+},
+{
+"osm": "node/12673001801",
+"lat": 35.6724398,
+"lon": 10.1017224,
+"tags": {
+"name": "Tunisia Hôtel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12684089201",
+"lat": 36.7981215,
+"lon": 10.1774286,
+"tags": {
+"name": "كومودور",
+"name:ar": "كومودور",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12687830301",
+"lat": 36.7989103,
+"lon": 10.1751901,
+"tags": {
+"name": "Hôtel Marhaba",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12696782401",
+"lat": 36.8831825,
+"lon": 10.3372369,
+"tags": {
+"name": "ذا 18 غستهوس",
+"name:en": "The 18 Guest House",
+"name:ar": "ذا 18 غستهوس",
+"tourism": "guest_house",
+"addr:housenumber": "18"
+}
+},
+{
+"osm": "node/12705779901",
+"lat": 33.8228013,
+"lon": 10.8532772,
+"tags": {
+"name": "Dar Naël",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/12709999227",
+"lat": 33.5325043,
+"lon": 9.8621898,
+"tags": {
+"name": "Dar Ayed",
+"tourism": "guest_house",
+"addr:street": "C104"
+}
+},
+{
+"osm": "node/12718715701",
+"lat": 37.2867803,
+"lon": 9.8734153,
+"tags": {
+"name": "Hôtel Nour Congress & Resort",
+"tourism": "hotel",
+"addr:street": "Zone touristique Sidi Salem, Bizerte"
+}
+},
+{
+"osm": "node/1272108676",
+"lat": 33.8655195,
+"lon": 10.9619377,
+"tags": {
+"name": "orient djerba",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12768796001",
+"lat": 36.8015628,
+"lon": 10.1676529,
+"tags": {
+"name": "Atelier D",
+"tourism": "hotel",
+"addr:street": "Rue du Pacha"
+}
+},
+{
+"osm": "node/12998187921",
+"lat": 33.347758,
+"lon": 10.4936478,
+"tags": {
+"name": "Gsm Du Sud",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/13104093528",
+"lat": 36.8000972,
+"lon": 10.1673868,
+"tags": {
+"name": "Dar Ya",
+"tourism": "hostel",
+"addr:street": "Rue de la Carriere",
+"addr:housenumber": "6",
+"addr:city": "Tunis"
+}
+},
+{
+"osm": "node/13140138694",
+"lat": 36.8473621,
+"lon": 10.2011795,
+"tags": {
+"name": "MARRIOTT",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13264468501",
+"lat": 35.6796037,
+"lon": 10.1024162,
+"tags": {
+"name": "Dar Hassine Allani",
+"tourism": "hotel",
+"addr:street": "Rue El Khadraouine",
+"addr:housenumber": "37"
+}
+},
+{
+"osm": "node/13265746301",
+"lat": 36.3967401,
+"lon": 10.144412,
+"tags": {
+"name": "Dar Aida Zaghouan",
+"tourism": "hostel",
+"addr:street": "نهج الشواشية",
+"addr:housenumber": "9"
+}
+},
+{
+"osm": "node/13355972101",
+"lat": 33.822354,
+"lon": 10.8547272,
+"tags": {
+"name": "Les Anartistes",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/13378204304",
+"lat": 35.5051491,
+"lon": 11.0740843,
+"tags": {
+"name": "Dar Evelyne",
+"tourism": "guest_house",
+"website": "https://www.booking.com/Share-YtTaB26"
+}
+},
+{
+"osm": "node/13382839312",
+"lat": 33.9102969,
+"lon": 8.1453028,
+"tags": {
+"name": "Diar Abou Habibi",
+"tourism": "hotel",
+"website": "https://www.diarhabibi.com/",
+"phone": "+216 76 460 270"
+}
+},
+{
+"osm": "node/13452431354",
+"lat": 33.4551587,
+"lon": 9.0257527,
+"tags": {
+"name": "Hotel Residence Bel Habib",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13527119001",
+"lat": 33.9221885,
+"lon": 8.1342022,
+"tags": {
+"name": "Soltane",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13537136301",
+"lat": 34.7281505,
+"lon": 10.7541266,
+"tags": {
+"name": "Youth hostel",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/13619281601",
+"lat": 36.7050734,
+"lon": 10.156368,
+"tags": {
+"name": "ديار الشانطي",
+"tourism": "guest_house",
+"addr:street": "نهج آمنة بنت وهيب"
+}
+},
+{
+"osm": "node/1363139371",
+"lat": 36.3752267,
+"lon": 10.5403359,
+"tags": {
+"name": "Hôtel Appartement Corail",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1363139373",
+"lat": 36.3673723,
+"lon": 10.5333275,
+"tags": {
+"name": "Hôtel Diar Lemdina",
+"tourism": "hotel",
+"website": "https://www.medina.com.tn/",
+"phone": "+216 72 241 000"
+}
+},
+{
+"osm": "node/13699886684",
+"lat": 36.7973457,
+"lon": 10.1732853,
+"tags": {
+"name": "Dar Ben Turkia",
+"tourism": "hotel",
+"website": "https://www.darbenturkia.com/",
+"addr:street": "Rue Sidi Ali Azzouz",
+"addr:housenumber": "19",
+"addr:city": "Tunis"
+}
+},
+{
+"osm": "node/13704593206",
+"lat": 36.8364207,
+"lon": 10.3207536,
+"tags": {
+"name": "Larcuss 21",
+"tourism": "motel",
+"phone": "0021650776621",
+"addr:street": "نهج 20 مارس 1956",
+"addr:housenumber": "21",
+"addr:city": "الكرم"
+}
+},
+{
+"osm": "node/13708919198",
+"lat": 33.8406632,
+"lon": 10.9994199,
+"tags": {
+"name": "Iberostar Selection Eolia Djerba",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/13708941261",
+"lat": 36.8173849,
+"lon": 10.1767394,
+"tags": {
+"name": "Hôtel Les Ambassadeurs",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/13713967467",
+"lat": 33.463802,
+"lon": 10.1360379,
+"tags": {
+"name": "Diar Toujane",
+"tourism": "guest_house",
+"phone": "+21627078990",
+"addr:street": "Route de Toujane"
+}
+},
+{
+"osm": "node/13718093703",
+"lat": 36.8880906,
+"lon": 11.1166338,
+"tags": {
+"name": "Dar Oğuz",
+"tourism": "hotel",
+"website": "https://www.daroguz.com/",
+"phone": "+21655115555",
+"addr:street": "Plage Hammam Al Ghazzaz"
+}
+},
+{
+"osm": "node/13757364001",
+"lat": 35.7800083,
+"lon": 10.809723,
+"tags": {
+"name": "دار ام المهندسة",
+"tourism": "hotel",
+"addr:street": "طريق الجرف"
+}
+},
+{
+"osm": "node/13828565068",
+"lat": 33.9223944,
+"lon": 8.1383988,
+"tags": {
+"name": "Dar Tozeur",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13956201058",
+"lat": 36.882444,
+"lon": 10.3396757,
+"tags": {
+"name": "Dar Corniche La Marsa",
+"tourism": "hotel",
+"addr:street": "rue Abou Tammam",
+"addr:housenumber": "3"
+}
+},
+{
+"osm": "node/14054534201",
+"lat": 34.7378306,
+"lon": 10.7416804,
+"tags": {
+"name": "Z Hôtel",
+"tourism": "hotel",
+"addr:street": "نهج أبو بكر الصديق"
+}
+},
+{
+"osm": "node/14057174360",
+"lat": 35.8671494,
+"lon": 10.4359055,
+"tags": {
+"name": "Villa Sofia",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14122198101",
+"lat": 36.8124364,
+"lon": 10.1783637,
+"tags": {
+"name": "La Fayette  rue de cologne",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1412842123",
+"lat": 34.7945461,
+"lon": 10.7211371,
+"tags": {
+"name": "Maison Drira Ahmed",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14339611256",
+"lat": 36.1821393,
+"lon": 8.7098765,
+"tags": {
+"name": "Residence Venus",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/14384939901",
+"lat": 36.8204561,
+"lon": 10.1798855,
+"tags": {
+"name": "DownTown Tunis Hotel",
+"tourism": "hotel",
+"website": "https://downtowntunisia.com/",
+"phone": "+21671790216",
+"addr:street": "Rue de Medine",
+"addr:housenumber": "13"
+}
+},
+{
+"osm": "node/14395751681",
+"lat": 35.6796706,
+"lon": 10.0990717,
+"tags": {
+"name": "فندق القصبة",
+"name:ar": "فندق القصبة",
+"tourism": "hotel",
+"addr:street": "شارع ابن الجزار",
+"addr:city": "القيروان"
+}
+},
+{
+"osm": "node/14407226958",
+"lat": 33.9165155,
+"lon": 8.1140876,
+"tags": {
+"name": "BDar Stay",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1446283502",
+"lat": 36.8131107,
+"lon": 10.1805504,
+"tags": {
+"name": "نزل ابن خلدون",
+"name:ar": "نزل ابن خلدون",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/14476734103",
+"lat": 36.5027141,
+"lon": 8.7862589,
+"tags": {
+"name": "Jendouba, Auberge de jeunesse",
+"tourism": "hostel",
+"phone": "+216 78 603 652"
+}
+},
+{
+"osm": "node/1447753561",
+"lat": 36.7988129,
+"lon": 10.1839536,
+"tags": {
+"name": "فندق غولف رويال",
+"name:en": "Golf Royal Hotel",
+"name:ar": "فندق غولف رويال",
+"tourism": "hotel",
+"website": "www.golfroyalhotel.com.tn",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "node/1456161588",
+"lat": 36.8415872,
+"lon": 10.1565176,
+"tags": {
+"name": "Princesse",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1457151352",
+"lat": 36.798016,
+"lon": 10.1846741,
+"tags": {
+"name": "Salammbo",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1505116618",
+"lat": 36.8522792,
+"lon": 10.3252258,
+"tags": {
+"name": "فيلا ديدون",
+"name:en": "Villa Didon",
+"name:ar": "فيلا ديدون",
+"tourism": "hotel",
+"website": "https://villadidoncarthage.com/",
+"phone": "+216 71 733 433",
+"addr:city": "قرطاج بيرصة"
+}
+},
+{
+"osm": "node/1628631461",
+"lat": 33.434149,
+"lon": 9.0162554,
+"tags": {
+"name": "Hôtel El Mouradi Douz",
+"name:en": "Hotel El Mouradi Douz",
+"tourism": "hotel",
+"stars": "4",
+"website": "http://www.elmouradi.com/",
+"phone": "+216 75 470 303"
+}
+},
+{
+"osm": "node/1673670281",
+"lat": 32.869735,
+"lon": 10.3818859,
+"tags": {
+"name": "قصر أولاد دباب",
+"name:en": "Qasr Awlad Dabbab",
+"name:ar": "قصر أولاد دباب",
+"tourism": "hotel",
+"addr:city": "قصر أولاد دباب"
+}
+},
+{
+"osm": "node/1684610632",
+"lat": 36.8134613,
+"lon": 10.1772547,
+"tags": {
+"name": "Le Diplomat",
+"tourism": "hotel",
+"stars": "4"
+}
+},
+{
+"osm": "node/1742031291",
+"lat": 33.8216317,
+"lon": 10.8547945,
+"tags": {
+"name": "دار الضيافة",
+"name:ar": "دار الضيافة",
+"tourism": "hotel",
+"addr:city": "الرياض"
+}
+},
+{
+"osm": "node/1756692079",
+"lat": 33.7799401,
+"lon": 11.0557091,
+"tags": {
+"name": "El Mouradi Djerba Menzel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1761714728",
+"lat": 36.2459195,
+"lon": 9.9269468,
+"tags": {
+"name": "Dar Hammamet / Ksar Ezzit",
+"tourism": "guest_house",
+"website": "https://www.ksar-ezzit.com/",
+"phone": "+216 72 317 314"
+}
+},
+{
+"osm": "node/1788353192",
+"lat": 36.1811143,
+"lon": 8.7130988,
+"tags": {
+"name": "Maison d'hôtes: Dar Boumakhlouf",
+"tourism": "guest_house",
+"phone": "+216 20 447 116",
+"addr:street": "Rue Kheireddine",
+"addr:housenumber": "13"
+}
+},
+{
+"osm": "node/1789878125",
+"lat": 35.6736466,
+"lon": 10.1010115,
+"tags": {
+"name": "Hôtel Sabra",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1789888437",
+"lat": 35.6716028,
+"lon": 10.1007486,
+"tags": {
+"name": "Hôtel Splendid",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1850186444",
+"lat": 36.399656,
+"lon": 10.6089544,
+"tags": {
+"name": "Dar Hayet",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1859402414",
+"lat": 36.4487564,
+"lon": 10.7574696,
+"tags": {
+"name": "Lido hôtel & spa nabeul",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1878432215",
+"lat": 36.7232265,
+"lon": 10.4486683,
+"tags": {
+"name": "فندق الأندلس",
+"name:ar": "فندق الأندلس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1905335401",
+"lat": 33.8253576,
+"lon": 11.0405567,
+"tags": {
+"name": "Sidi Mansour",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1950715960",
+"lat": 33.4352269,
+"lon": 9.0201099,
+"tags": {
+"name": "Hôtel Sahara Douz",
+"name:en": "Hotel Sahara Douz",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.saharadouz.com/",
+"phone": "+216 75 470 864;+216 75 470 865"
+}
+},
+{
+"osm": "node/1950716334",
+"lat": 33.4342371,
+"lon": 9.0203978,
+"tags": {
+"name": "Hôtel Méhari Douz",
+"name:en": "Hotel Mehari Douz",
+"tourism": "hotel",
+"stars": "3",
+"website": "https://www.goldenyasmin.com/mehari-douz/",
+"phone": "+216 75 471 088"
+}
+},
+{
+"osm": "node/1962053844",
+"lat": 36.4231503,
+"lon": 10.6730833,
+"tags": {
+"name": "Le President",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1968153760",
+"lat": 33.4402026,
+"lon": 9.0155906,
+"tags": {
+"name": "Hôtel Touareg",
+"tourism": "hotel",
+"stars": "3",
+"phone": "+216 75 470 245"
+}
+},
+{
+"osm": "node/1968153869",
+"lat": 33.4358069,
+"lon": 9.0163269,
+"tags": {
+"name": "Hôtel Sun Palm Douz",
+"name:en": "Hotel Sun Palm Douz",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.goldenyasmin.com/sun-palm/",
+"phone": "+216 75 470 123"
+}
+},
+{
+"osm": "node/1968304817",
+"lat": 36.8703382,
+"lon": 10.3370658,
+"tags": {
+"name": "37",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/1974432385",
+"lat": 33.5464016,
+"lon": 9.9547949,
+"tags": {
+"name": "Hôtel Ksar",
+"name:en": "Hotel Ksar",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1991059255",
+"lat": 35.6924059,
+"lon": 10.103677,
+"tags": {
+"name": "Hôtel Amina",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1993454516",
+"lat": 33.8282879,
+"lon": 11.0153654,
+"tags": {
+"name": "Hôtel Yadis Djerba Golf Thalasso & Spa",
+"tourism": "hotel",
+"contact:website": "http://www.yadis.com/"
+}
+},
+{
+"osm": "node/2085826035",
+"lat": 33.8616132,
+"lon": 10.9729847,
+"tags": {
+"name": "Djerba Holiday Beach",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2085849950",
+"lat": 33.8554633,
+"lon": 10.9854538,
+"tags": {
+"name": "Carribean World Thalasso Djerba",
+"tourism": "hotel",
+"stars": "4",
+"contact:website": "http://www.caribbeanworld.com.tn/"
+}
+},
+{
+"osm": "node/2086134981",
+"lat": 33.8253543,
+"lon": 11.0265657,
+"tags": {
+"name": "فندق النخلة الخضراء",
+"name:ar": "فندق النخلة الخضراء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2127708745",
+"lat": 33.876451,
+"lon": 10.8579943,
+"tags": {
+"name": "السندباد",
+"name:en": "Sindbad",
+"name:ar": "السندباد",
+"tourism": "hotel",
+"addr:city": "حومة السوق"
+}
+},
+{
+"osm": "node/2141207325",
+"lat": 36.1794053,
+"lon": 8.7131196,
+"tags": {
+"name": "Dar El Kous",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/2141332981",
+"lat": 36.182007,
+"lon": 8.7137414,
+"tags": {
+"name": "سيدي بو مخلوف",
+"name:en": "Sayyidi Bu Makhluf",
+"name:ar": "سيدي بو مخلوف",
+"tourism": "guest_house",
+"addr:city": "الكاف"
+}
+},
+{
+"osm": "node/2141522380",
+"lat": 36.1819066,
+"lon": 8.7070081,
+"tags": {
+"name": "Sidi Ali Salah",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/2141881780",
+"lat": 33.8698725,
+"lon": 10.9624052,
+"tags": {
+"name": "Ulysse Djerba Thalasso & Spa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2142598527",
+"lat": 36.1816894,
+"lon": 8.7133551,
+"tags": {
+"name": "بازيليكا",
+"name:ar": "بازيليكا",
+"tourism": "guest_house",
+"addr:city": "الكاف"
+}
+},
+{
+"osm": "node/2143191527",
+"lat": 33.842568,
+"lon": 10.9907931,
+"tags": {
+"name": "Isis Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2159463671",
+"lat": 36.8550301,
+"lon": 10.1623096,
+"tags": {
+"name": "تونس نزل الكبير",
+"name:ar": "تونس نزل الكبير",
+"tourism": "hotel",
+"stars": "5",
+"website": "https://www.tunis-grandhotel.com/",
+"phone": "+216 71 235 700"
+}
+},
+{
+"osm": "node/2190983551",
+"lat": 35.5240735,
+"lon": 11.0350166,
+"tags": {
+"name": "Appart Hotel l'Olivier",
+"tourism": "hostel",
+"addr:city": "Mahdia"
+}
+},
+{
+"osm": "node/2190983552",
+"lat": 35.5399227,
+"lon": 11.0281292,
+"tags": {
+"name": "ديار البحر",
+"name:ar": "ديار البحر",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/2190983553",
+"lat": 35.5277515,
+"lon": 11.0357911,
+"tags": {
+"name": "One Resort El Mansour",
+"tourism": "hotel",
+"contact:website": "https://oneelmansour.tn",
+"phone": "+216 73 696 614",
+"addr:city": "Mahdia"
+}
+},
+{
+"osm": "node/2190983554",
+"lat": 35.5250488,
+"lon": 11.0385097,
+"tags": {
+"name": "El Borj Hotel",
+"tourism": "hotel",
+"stars": "3",
+"website": "http://www.ttshotels.com.tn/elborj/",
+"phone": "+216 73 68 37 00",
+"addr:street": "Route de la Corniche",
+"addr:city": "Mahdia",
+"addr:country": "TN"
+}
+},
+{
+"osm": "node/2306384968",
+"lat": 35.9267184,
+"lon": 10.5664995,
+"tags": {
+"name": "نزل مريم",
+"name:ar": "نزل مريم",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2306828210",
+"lat": 35.7707378,
+"lon": 10.838156,
+"tags": {
+"name": "Hôtel Monastir Centre",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2364422815",
+"lat": 36.399346,
+"lon": 10.6123103,
+"tags": {
+"name": "إقامة الحمامات",
+"name:ar": "إقامة الحمامات",
+"tourism": "hotel",
+"addr:street": "شارع الحبيب بورقيبة"
+}
+},
+{
+"osm": "node/2375803822",
+"lat": 33.8331316,
+"lon": 11.0059517,
+"tags": {
+"name": "SunConnect Aqua Resort",
+"tourism": "hotel",
+"stars": "4"
+}
+},
+{
+"osm": "node/2375803823",
+"lat": 33.8346935,
+"lon": 11.0037161,
+"tags": {
+"name": "Palais des Iles",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2375803825",
+"lat": 33.8367615,
+"lon": 11.0027482,
+"tags": {
+"name": "Hotel Riad Meninx",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2375803826",
+"lat": 33.8382381,
+"lon": 11.0043172,
+"tags": {
+"name": "Hôtel Club Meninx",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2376504479",
+"lat": 33.8269919,
+"lon": 11.0180043,
+"tags": {
+"name": "Hôtel Riu Palace Royal Garden Djerba",
+"tourism": "hotel",
+"contact:website": "http://www.riu.com/de/Paises/tunesien/insel-djerba/hotel-riu-palace-royal-garden/index.jsp"
+}
+},
+{
+"osm": "node/2403477054",
+"lat": 36.8352974,
+"lon": 11.1169914,
+"tags": {
+"name": "دار الشباب",
+"name:ar": "دار الشباب",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/2498961164",
+"lat": 34.7047114,
+"lon": 11.2008211,
+"tags": {
+"name": "Auberge Raed",
+"tourism": "hotel",
+"stars": "1",
+"phone": "+216 98 587 889"
+}
+},
+{
+"osm": "node/2500113037",
+"lat": 34.6906868,
+"lon": 11.1361697,
+"tags": {
+"name": "فندق ومطعم قشتالة",
+"name:ar": "فندق ومطعم قشتالة",
+"tourism": "hotel",
+"phone": "+216 74 489 884",
+"addr:street": "الطريق السياحية",
+"addr:city": "سيدي فرج"
+}
+},
+{
+"osm": "node/2510597551",
+"lat": 35.8264234,
+"lon": 10.6394085,
+"tags": {
+"name": "فندق المدينة",
+"name:en": "Hotel Medina",
+"name:ar": "فندق المدينة",
+"tourism": "hotel",
+"website": "hotel-Medina.com",
+"phone": "+216 73 221 722",
+"addr:street": "نهج عثمان عثمان",
+"addr:housenumber": "15",
+"addr:city": "سوسة"
+}
+},
+{
+"osm": "node/2522286149",
+"lat": 33.7005951,
+"lon": 8.9839637,
+"tags": {
+"name": "Yadis Oasis Kebili",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2522286150",
+"lat": 33.7019797,
+"lon": 8.984241,
+"tags": {
+"name": "Hôtel du Autruches",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2533964102",
+"lat": 32.9892051,
+"lon": 9.6401897,
+"tags": {
+"name": "ديار غيلان",
+"name:ar": "ديار غيلان",
+"tourism": "guest_house",
+"phone": "+216 25 369 626",
+"addr:city": "قصر غيلان"
+}
+},
+{
+"osm": "node/2535273242",
+"lat": 33.4608889,
+"lon": 9.0248998,
+"tags": {
+"name": "Murmure de Civilisations",
+"tourism": "guest_house",
+"website": "http://www.mille-et-une-tunisie.com/hebergements/maisons-dhotes/3226-murmure-de-civilisations-douz.html",
+"phone": "+216 75 475 444",
+"addr:street": "Rue des Combattants",
+"addr:housenumber": "17",
+"addr:city": "Douz"
+}
+},
+{
+"osm": "node/2587787100",
+"lat": 35.8405893,
+"lon": 10.6257748,
+"tags": {
+"name": "Hôtel Tej Marhaba",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.marhabahotels.tn/",
+"phone": "+216 73 229 800"
+}
+},
+{
+"osm": "node/2605286810",
+"lat": 32.9888013,
+"lon": 9.6408666,
+"tags": {
+"name": "إقامة النبع",
+"name:ar": "إقامة النبع",
+"tourism": "hotel",
+"website": "http://www.residencelasource.com/",
+"phone": "+216 26 684 764",
+"addr:city": "قصر غيلان"
+}
+},
+{
+"osm": "node/2623405657",
+"lat": 37.3173846,
+"lon": 9.8685971,
+"tags": {
+"name": "الطحلب الصغير",
+"name:ar": "الطحلب الصغير",
+"tourism": "hotel",
+"addr:street": "الكرنيش",
+"addr:city": "بنزرت"
+}
+},
+{
+"osm": "node/2773247186",
+"lat": 33.8682606,
+"lon": 10.9613716,
+"tags": {
+"name": "فندق دار علي",
+"name:en": "Hotel Dar Ali",
+"name:ar": "فندق دار علي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2773247190",
+"lat": 33.8670986,
+"lon": 10.9674435,
+"tags": {
+"name": "Hôtel Flamingo",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2773681437",
+"lat": 33.8772537,
+"lon": 10.8750787,
+"tags": {
+"name": "الأزرق الكبير",
+"name:ar": "الأزرق الكبير",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2857688301",
+"lat": 36.812573,
+"lon": 10.17832,
+"tags": {
+"name": "Hôtel Lafayette",
+"tourism": "hotel",
+"addr:street": "نهج كولونيا",
+"addr:housenumber": "30",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "node/2871474056",
+"lat": 37.1564484,
+"lon": 9.7913187,
+"tags": {
+"name": "Hotel des Finances",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/287503624",
+"lat": 36.4432577,
+"lon": 10.7151172,
+"tags": {
+"name": "Les Jasmins",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/288532257",
+"lat": 36.8523767,
+"lon": 10.3250922,
+"tags": {
+"name": "فيلا ديدون",
+"name:en": "Villa Didon Carthage",
+"name:ar": "فيلا ديدون",
+"tourism": "hotel",
+"stars": "5",
+"website": "https://villadidoncarthage.com/",
+"phone": "+216 71 733 433",
+"addr:city": "قرطاج بيرصة"
+}
+},
+{
+"osm": "node/2935201120",
+"lat": 35.7745197,
+"lon": 10.8341747,
+"tags": {
+"name": "Esplanade",
+"tourism": "hotel",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "node/2935734584",
+"lat": 35.7716341,
+"lon": 10.8359826,
+"tags": {
+"name": "Cristal",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2981829341",
+"lat": 36.6482877,
+"lon": 9.6052196,
+"tags": {
+"name": "Membressa",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/3060794872",
+"lat": 33.5888183,
+"lon": 11.0768232,
+"tags": {
+"name": "Espace Hayet",
+"tourism": "hotel",
+"phone": "+216 75 705 303",
+"addr:housenumber": "4170",
+"addr:city": "Zone Touristique Sangho"
+}
+},
+{
+"osm": "node/3060873395",
+"lat": 33.5860222,
+"lon": 11.0833066,
+"tags": {
+"name": "Résidence les Berbères",
+"tourism": "hotel",
+"contact:website": "www.berber-holidays.ch",
+"phone": "+216 75 707 075"
+}
+},
+{
+"osm": "node/3061321148",
+"lat": 33.5897913,
+"lon": 11.0737601,
+"tags": {
+"name": "Belle Vue",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3061321149",
+"lat": 33.5918512,
+"lon": 11.0739807,
+"tags": {
+"name": "Hôtel Giktis",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/309936679",
+"lat": 35.5368094,
+"lon": 11.0315392,
+"tags": {
+"name": "Hôtel Nour Palace Resort & Thalasso",
+"tourism": "hotel",
+"addr:city": "Mahdia"
+}
+},
+{
+"osm": "node/309936680",
+"lat": 35.5399096,
+"lon": 11.0314396,
+"tags": {
+"name": "Mahdia Palace Thalasso",
+"tourism": "hotel",
+"addr:city": "Mahdia"
+}
+},
+{
+"osm": "node/309936683",
+"lat": 35.5345883,
+"lon": 11.0324833,
+"tags": {
+"name": "Hôtel Les Princes",
+"tourism": "hotel",
+"addr:city": "Mahdia"
+}
+},
+{
+"osm": "node/309936697",
+"lat": 35.5334918,
+"lon": 11.0334361,
+"tags": {
+"name": "El Mouradi Mahdia",
+"tourism": "hotel",
+"addr:city": "Mahdia"
+}
+},
+{
+"osm": "node/309936711",
+"lat": 35.5321847,
+"lon": 11.0340955,
+"tags": {
+"name": "LTI Mahdia Beach",
+"tourism": "hotel",
+"addr:city": "Mahdia"
+}
+},
+{
+"osm": "node/309936761",
+"lat": 35.5262623,
+"lon": 11.0371697,
+"tags": {
+"name": "El Mouradi Cap Mahdia",
+"tourism": "hotel",
+"addr:city": "Mahdia"
+}
+},
+{
+"osm": "node/309936772",
+"lat": 35.5294964,
+"lon": 11.0359251,
+"tags": {
+"name": "Thalassa Mahdia",
+"tourism": "hotel",
+"addr:city": "Mahdia"
+}
+},
+{
+"osm": "node/3147203493",
+"lat": 33.7596208,
+"lon": 10.2049774,
+"tags": {
+"name": "Hôtel Grand Parc Kettana",
+"name:ar": "",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3175097561",
+"lat": 34.4163339,
+"lon": 8.7921146,
+"tags": {
+"name": "Hôtel Maamoun",
+"tourism": "hotel",
+"addr:city": "قفصة"
+}
+},
+{
+"osm": "node/3177057448",
+"lat": 34.435884,
+"lon": 8.7428657,
+"tags": {
+"name": "نزل جوغرطة",
+"name:en": "Hotel Juguarta",
+"name:ar": "نزل جوغرطة",
+"tourism": "hotel",
+"addr:city": "قفصة"
+}
+},
+{
+"osm": "node/3201880064",
+"lat": 34.4205057,
+"lon": 8.779789,
+"tags": {
+"name": "Hôtel moussa",
+"tourism": "hotel",
+"addr:city": "قفصة"
+}
+},
+{
+"osm": "node/3206645940",
+"lat": 34.4137032,
+"lon": 8.7940209,
+"tags": {
+"name": "Hôtel de lune",
+"tourism": "hotel",
+"addr:city": "قفصة"
+}
+},
+{
+"osm": "node/320680207",
+"lat": 34.4199606,
+"lon": 8.7889363,
+"tags": {
+"name:en": "Hotel Khalfallah Gafsa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/320697657",
+"lat": 33.9220116,
+"lon": 8.1336656,
+"tags": {
+"name": "فندق النيجر",
+"name:en": "Hotel Niger",
+"name:ar": "فندق النيجر",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3210997408",
+"lat": 34.5256483,
+"lon": 10.5075199,
+"tags": {
+"name": "Hôtel Marzouk",
+"tourism": "hotel",
+"phone": "+216 74 290 261"
+}
+},
+{
+"osm": "node/3225355261",
+"lat": 34.4173671,
+"lon": 8.7916778,
+"tags": {
+"name": "Hôtel Gafsa",
+"tourism": "hotel",
+"addr:city": "قفصة"
+}
+},
+{
+"osm": "node/3268485484",
+"lat": 33.8664857,
+"lon": 10.9521418,
+"tags": {
+"name": "Résidence Chahd",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3295230153",
+"lat": 36.9842516,
+"lon": 9.0810798,
+"tags": {
+"name": "فندق الروابي",
+"name:en": "Hotel Alrawabi",
+"name:ar": "فندق الروابي",
+"tourism": "hotel",
+"website": "http://www.alrawabi-hotel.com/",
+"phone": "+216 78 470 576",
+"addr:street": "الطريق الوطني تونس - طبرقة - الجزائر",
+"addr:city": "نفزة"
+}
+},
+{
+"osm": "node/330232231",
+"lat": 36.5017715,
+"lon": 8.7780802,
+"tags": {
+"name": "فندق أطلس",
+"name:en": "Hotel Atlas",
+"name:ar": "فندق أطلس",
+"tourism": "hotel",
+"addr:city": "جندوبة"
+}
+},
+{
+"osm": "node/3416128098",
+"lat": 35.5051466,
+"lon": 11.0700314,
+"tags": {
+"name": "فندق الجزيرة",
+"name:ar": "فندق الجزيرة",
+"tourism": "hotel",
+"addr:city": "المهدية"
+}
+},
+{
+"osm": "node/3416129100",
+"lat": 35.8249944,
+"lon": 10.6396723,
+"tags": {
+"name": "أميرة",
+"name:ar": "أميرة",
+"tourism": "hotel",
+"phone": "+3173226325",
+"addr:street": "نهج فرنسا",
+"addr:housenumber": "52",
+"addr:city": "سوسة"
+}
+},
+{
+"osm": "node/3430513150",
+"lat": 36.8002879,
+"lon": 10.1834871,
+"tags": {
+"name": "فندق كارلتون",
+"name:en": "Carlton Hotel",
+"name:ar": "فندق كارلتون",
+"tourism": "hotel",
+"stars": "3",
+"website": "https://www.hotelcarltontunis.com/"
+}
+},
+{
+"osm": "node/349276727",
+"lat": 33.8593847,
+"lon": 10.9746886,
+"tags": {
+"name": "جربة سن كلوب",
+"name:en": "Djerba Sun Club",
+"name:ar": "جربة سن كلوب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3595392901",
+"lat": 36.7911818,
+"lon": 8.6901988,
+"tags": {
+"name": "فندق دار إسماعيل نور العين ****",
+"name:ar": "فندق دار إسماعيل نور العين ****",
+"tourism": "hotel",
+"website": "http://www.darismailhotels.com"
+}
+},
+{
+"osm": "node/3650669529",
+"lat": 36.8003109,
+"lon": 10.1802965,
+"tags": {
+"name": "Hôtel Tiba",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3701716352",
+"lat": 36.8681491,
+"lon": 10.1717739,
+"tags": {
+"name": "سمرونس",
+"name:ar": "سمرونس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3717123698",
+"lat": 33.785631,
+"lon": 11.0570978,
+"tags": {
+"name": "Plage Essaguia Djerba",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3756381177",
+"lat": 36.8882357,
+"lon": 10.3271083,
+"tags": {
+"name": "Dar Marsa Cubes",
+"tourism": "guest_house",
+"website": "https://www.dar-marsa-cubes.com/",
+"phone": "+216 71 749 133"
+}
+},
+{
+"osm": "node/3777842252",
+"lat": 33.7597811,
+"lon": 11.013988,
+"tags": {
+"name": "Hôtel Homère",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3777842253",
+"lat": 33.7602888,
+"lon": 11.0159146,
+"tags": {
+"name": "Caribbean World Palma Djerba",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3777842254",
+"lat": 33.7621043,
+"lon": 11.0182505,
+"tags": {
+"name": "Yadis Imperial Beach & Spa Resort",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3777842255",
+"lat": 33.7644469,
+"lon": 11.021598,
+"tags": {
+"name": "Seabel Aladin Djerba",
+"name:ar": "",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3777842256",
+"lat": 33.7655466,
+"lon": 11.0232802,
+"tags": {
+"name": "فندق جربة قشتالة",
+"name:ar": "فندق جربة قشتالة",
+"tourism": "hotel",
+"stars": "1",
+"addr:city": "أغير"
+}
+},
+{
+"osm": "node/3778152882",
+"lat": 33.825031,
+"lon": 10.9604089,
+"tags": {
+"name": "Maison Leila",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3778210442",
+"lat": 33.8412283,
+"lon": 10.9937074,
+"tags": {
+"name": "Joya Paradise & Spa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3778221004",
+"lat": 33.8420112,
+"lon": 10.9920826,
+"tags": {
+"name": "Hôtel Abir",
+"tourism": "hotel",
+"contact:website": "https://fr-fr.facebook.com/HotelAbirDjerba"
+}
+},
+{
+"osm": "node/3818773112",
+"lat": 32.9456763,
+"lon": 10.4677619,
+"tags": {
+"name": "دار الضيافة الحمامات تطاوين",
+"name:ar": "دار الضيافة الحمامات تطاوين",
+"tourism": "hotel",
+"addr:city": "تطاوين"
+}
+},
+{
+"osm": "node/3832637256",
+"lat": 33.8393718,
+"lon": 10.9942256,
+"tags": {
+"name": "Hôtel Vincci Djerba Resort & Spa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3832638288",
+"lat": 33.8425796,
+"lon": 10.9960763,
+"tags": {
+"name": "Ksar Djerba",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3832646978",
+"lat": 33.8402507,
+"lon": 10.998215,
+"tags": {
+"name": "Cedriana Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3832732375",
+"lat": 33.8361528,
+"lon": 10.9998306,
+"tags": {
+"name": "Hôtel Diar Yassine Djerba",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3832732858",
+"lat": 33.8429249,
+"lon": 10.9985271,
+"tags": {
+"name": "Sentido Djerba Beach",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3832796466",
+"lat": 33.8393061,
+"lon": 11.0011506,
+"tags": {
+"name": "Aldiana Djerba Atlantide",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3833884084",
+"lat": 33.831704,
+"lon": 11.0082399,
+"tags": {
+"name": "Djerba Plaza Thalasso & Spa",
+"tourism": "hotel",
+"stars": "4"
+}
+},
+{
+"osm": "node/3834006273",
+"lat": 33.8525498,
+"lon": 10.9843262,
+"tags": {
+"name": "Hôtel Les Alizes",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3834396694",
+"lat": 33.8591855,
+"lon": 10.9797137,
+"tags": {
+"name": "Hasdrubal Prestige Thalasso & Spa Djerba",
+"tourism": "hotel",
+"contact:website": "http://www.hasdrubal-prestige.com/fr/"
+}
+},
+{
+"osm": "node/3834454957",
+"lat": 33.8406363,
+"lon": 10.9918065,
+"tags": {
+"name": "Hôtel El Andalous",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3834528077",
+"lat": 33.8371978,
+"lon": 10.9919929,
+"tags": {
+"name": "Hôtel Saray",
+"tourism": "hotel",
+"contact:website": "https://www.facebook.com/pages/Hotel-Djerba-Saray/"
+}
+},
+{
+"osm": "node/3840879485",
+"lat": 33.7568584,
+"lon": 11.0062127,
+"tags": {
+"name": "Hôtel Rais Club",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3840879976",
+"lat": 33.7582137,
+"lon": 11.0080775,
+"tags": {
+"name": "Vincci AlKantara Thalassa Djerba Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3844776399",
+"lat": 33.8441101,
+"lon": 10.9965027,
+"tags": {
+"name": "Eden Village Djerba Mare",
+"tourism": "hotel",
+"contact:website": "http://eden-village-djerba-mare.djerba-hotels.net/"
+}
+},
+{
+"osm": "node/3846309187",
+"lat": 33.865656,
+"lon": 10.9687538,
+"tags": {
+"name": "Al Jazira Beach & Spa - All Inclusive - Families and Couples Only",
+"tourism": "hotel",
+"stars": "3",
+"website": "https://www.aljazira-hotel.com"
+}
+},
+{
+"osm": "node/3846429913",
+"lat": 33.8614128,
+"lon": 10.9785433,
+"tags": {
+"name": "Telemaque Beach & Spa - All Inclusive - Families and Couples Only",
+"tourism": "hotel",
+"addr:street": "Plage Sidi Mahrez"
+}
+},
+{
+"osm": "node/3846478900",
+"lat": 33.8576358,
+"lon": 10.9837527,
+"tags": {
+"name": "Les Sirenes Thalasso & Spa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3846488211",
+"lat": 33.8577891,
+"lon": 10.9805671,
+"tags": {
+"name": "Hôtel Rodes",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3847071084",
+"lat": 33.8683742,
+"lon": 10.9621191,
+"tags": {
+"name": "Le Beau Séjour",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3858704080",
+"lat": 33.8549979,
+"lon": 10.9831085,
+"tags": {
+"name": "Hôtel Miramar",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3858704346",
+"lat": 33.8557582,
+"lon": 10.982181,
+"tags": {
+"name": "فندق الكثبان",
+"name:ar": "فندق الكثبان",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3860436216",
+"lat": 33.8450935,
+"lon": 10.9950333,
+"tags": {
+"name": "Hôtel Hacienda Djerba",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3860436339",
+"lat": 33.8452982,
+"lon": 10.993091,
+"tags": {
+"name": "Magic Live Club Penelope Beach",
+"tourism": "hotel",
+"contact:website": "http://www.magiclife.com/de/de/cluburlaub/tunesien/penelope-beach/"
+}
+},
+{
+"osm": "node/3860532896",
+"lat": 33.8488476,
+"lon": 10.9919025,
+"tags": {
+"name": "Jasmina Thalassa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3860573502",
+"lat": 33.8494021,
+"lon": 10.9885133,
+"tags": {
+"name": "Fiesta Beach Club",
+"tourism": "hotel",
+"stars": "4",
+"contact:website": "http://www.fiesta-beach.com/"
+}
+},
+{
+"osm": "node/3860701679",
+"lat": 33.8530526,
+"lon": 10.9873987,
+"tags": {
+"name": "Club Marmara Palm Beach Djerba",
+"tourism": "hotel",
+"stars": "4",
+"website": "http://www.palm-beach-hotels-tunisia.com/",
+"phone": "+216 75 757 404",
+"addr:street": "Rue l'environnement"
+}
+},
+{
+"osm": "node/3860701680",
+"lat": 33.8510387,
+"lon": 10.9891552,
+"tags": {
+"name": "Palm Beach Palace Djerba (ex-Sofitel)",
+"tourism": "hotel",
+"stars": "5",
+"website": "http://www.palm-beach-hotels-tunisia.com/",
+"phone": "+216 75 757 777"
+}
+},
+{
+"osm": "node/3861168946",
+"lat": 33.8521875,
+"lon": 10.9860129,
+"tags": {
+"name": "Hôtel Haroun",
+"tourism": "hotel",
+"contact:website": "http://www.hotelharoun.com/"
+}
+},
+{
+"osm": "node/3872625575",
+"lat": 33.8250898,
+"lon": 11.0277444,
+"tags": {
+"name": "Menzel Dija",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3872971245",
+"lat": 33.8270515,
+"lon": 11.0462225,
+"tags": {
+"name": "Seabel Rym Beach Djerba",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3874457810",
+"lat": 33.8272635,
+"lon": 11.0489485,
+"tags": {
+"name": "Club Calimera Yati Beach",
+"tourism": "hotel",
+"website": "https://www.calimera.com/",
+"addr:city": "Midoun"
+}
+},
+{
+"osm": "node/3874533829",
+"lat": 33.8282896,
+"lon": 11.0406269,
+"tags": {
+"name": "Welcome Meridiana",
+"name:ar": "ويلكم مريديانا",
+"tourism": "hotel",
+"website": "https://www.welcomemeridiana-hotel.com/"
+}
+},
+{
+"osm": "node/3875843480",
+"lat": 33.7723482,
+"lon": 11.0320337,
+"tags": {
+"name": "Hôtel Golf Beach",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3875873018",
+"lat": 33.7710951,
+"lon": 11.0304595,
+"tags": {
+"name": "Hari Club Beach Resort",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3875967673",
+"lat": 33.7598103,
+"lon": 11.0115607,
+"tags": {
+"name": "Prima Life Garden Park",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3883141838",
+"lat": 33.7577527,
+"lon": 11.0139051,
+"tags": {
+"name": "مركز التدريب والإجازات",
+"name:ar": "مركز التدريب والإجازات",
+"tourism": "hotel",
+"addr:city": "أغير"
+}
+},
+{
+"osm": "node/3883227078",
+"lat": 33.8290961,
+"lon": 11.0326396,
+"tags": {
+"name": "Complexe Hôtelier Dar Djerba",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3888952693",
+"lat": 36.8001127,
+"lon": 10.1700309,
+"tags": {
+"name": "La Chambre bleue",
+"name:ar": "الغرفة الزرقاء",
+"tourism": "hotel",
+"website": "www.lachambrebleue.net",
+"phone": "+21652175278",
+"addr:street": "نهج ديوان",
+"addr:housenumber": "24",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "node/3892534187",
+"lat": 33.8622873,
+"lon": 10.9775491,
+"tags": {
+"name": "Hotel de charme et SPA Dar El Bhar",
+"tourism": "hotel",
+"contact:website": "http://hotel-darelbhar.com"
+}
+},
+{
+"osm": "node/3892534188",
+"lat": 33.8644212,
+"lon": 10.9707783,
+"tags": {
+"name": "Dar Salem",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3892534189",
+"lat": 33.8639084,
+"lon": 10.9738472,
+"tags": {
+"name": "Hôtel Villa Azur",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3892657278",
+"lat": 36.8929762,
+"lon": 10.7735431,
+"tags": {
+"name": "Dar Ben Jaballah",
+"tourism": "guest_house",
+"phone": "+216 98 706 563",
+"addr:street": "route el haouaria km 34",
+"addr:city": "Rtiba"
+}
+},
+{
+"osm": "node/3970205754",
+"lat": 33.6275146,
+"lon": 10.9473476,
+"tags": {
+"name": "Raspizdos 1*",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4177152891",
+"lat": 36.8543951,
+"lon": 10.1238768,
+"tags": {
+"name": "منزل الحاج الفيتوري",
+"name:ar": "منزل الحاج الفيتوري",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4241163951",
+"lat": 36.5685287,
+"lon": 10.2156007,
+"tags": {
+"name": "Dar el Habayeb",
+"tourism": "guest_house",
+"website": "http://darelhabayeb.wix.com/guesthouse"
+}
+},
+{
+"osm": "node/4264010989",
+"lat": 33.6013972,
+"lon": 11.0633289,
+"tags": {
+"name": "Safira Palms",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4269499697",
+"lat": 33.8605187,
+"lon": 10.9532517,
+"tags": {
+"name": "Le Patio de Mezraya",
+"tourism": "hotel",
+"website": "https://lepatiodemezraya.kinko.info/",
+"phone": "+216 75 756 508",
+"addr:street": "مزراية 3",
+"addr:city": "Djerba"
+}
+},
+{
+"osm": "node/4308310897",
+"lat": 36.7362152,
+"lon": 10.2459155,
+"tags": {
+"name": "Mahjoub mongi",
+"tourism": "guest_house",
+"addr:street": "rue du kef",
+"addr:housenumber": "6"
+}
+},
+{
+"osm": "node/4311075789",
+"lat": 36.4047132,
+"lon": 10.6473525,
+"tags": {
+"name": "Le Sultan",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4319265694",
+"lat": 35.80633,
+"lon": 10.6180467,
+"tags": {
+"name": "dar nabil",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4319314289",
+"lat": 35.8594711,
+"lon": 10.6045805,
+"tags": {
+"name": "dar najat",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4322210591",
+"lat": 35.7769191,
+"lon": 10.8270269,
+"tags": {
+"name": "مضيف المنستير",
+"name:en": "Monastir Youth Hostel",
+"tourism": "hostel",
+"phone": "+216 26 210 612"
+}
+},
+{
+"osm": "node/4333308689",
+"lat": 33.7736377,
+"lon": 11.0277246,
+"tags": {
+"name": "Menzelcaja",
+"tourism": "guest_house",
+"website": "http://www.menzelcaja.com",
+"phone": "+216 24 407 578",
+"addr:street": "zone aghir route du club med"
+}
+},
+{
+"osm": "node/4333864594",
+"lat": 36.6792953,
+"lon": 10.2711597,
+"tags": {
+"name": "Dar Aziza",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4337848482",
+"lat": 32.9269847,
+"lon": 10.4466059,
+"tags": {
+"name": "نزل الغزال",
+"name:ar": "نزل الغزال",
+"tourism": "hotel",
+"stars": "3",
+"addr:city": "تطاوين"
+}
+},
+{
+"osm": "node/4340091491",
+"lat": 35.8082085,
+"lon": 10.6102507,
+"tags": {
+"name": "إقامة الامتياز",
+"name:ar": "إقامة الامتياز",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4347747692",
+"lat": 34.7387205,
+"lon": 10.743307,
+"tags": {
+"name": "مضيف الشباب ابن سينا صفاقس",
+"name:en": "ibn sina sfax youth hostel",
+"name:ar": "مضيف الشباب ابن سينا صفاقس",
+"tourism": "hostel",
+"phone": "+216 28 460 888",
+"addr:street": "Route Manzel Chaker",
+"addr:housenumber": "km1"
+}
+},
+{
+"osm": "node/4348338990",
+"lat": 35.8300642,
+"lon": 10.6403721,
+"tags": {
+"name": "كلاريدج",
+"name:en": "Claridge",
+"name:ar": "كلاريدج",
+"tourism": "hotel",
+"addr:city": "سوسة"
+}
+},
+{
+"osm": "node/4348465291",
+"lat": 36.8113617,
+"lon": 10.0923625,
+"tags": {
+"name": "Dar tata mbarka",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/4379410692",
+"lat": 34.7327438,
+"lon": 10.7402225,
+"tags": {
+"name": "نزل سيفاكس",
+"name:en": "Syphax Hotel",
+"name:ar": "نزل سيفاكس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4386937654",
+"lat": 33.8891707,
+"lon": 10.1167814,
+"tags": {
+"name": "Hôtel Chems",
+"tourism": "hotel",
+"stars": "3",
+"phone": "+216 75 270 547",
+"addr:street": "Route de la Plage",
+"addr:city": "Gabès",
+"addr:country": "TN"
+}
+},
+{
+"osm": "node/4386937655",
+"lat": 33.89112,
+"lon": 10.1153396,
+"tags": {
+"name": "فندق الواحة",
+"name:ar": "فندق الواحة",
+"tourism": "hotel",
+"stars": "3",
+"phone": "+216 75 270 884",
+"addr:street": "شارع حبيب تامور",
+"addr:city": "قابس",
+"addr:country": "TN"
+}
+},
+{
+"osm": "node/4387067741",
+"lat": 33.8875042,
+"lon": 10.1076384,
+"tags": {
+"name": "فندق أتلانتيك",
+"name:en": "Hotel Atlantic",
+"name:ar": "فندق أتلانتيك",
+"tourism": "hotel",
+"stars": "1",
+"phone": "+216 75 272 417",
+"addr:street": "شارع الحبيب بورقيبة",
+"addr:city": "قابس"
+}
+},
+{
+"osm": "node/4387186966",
+"lat": 33.8594127,
+"lon": 10.1075912,
+"tags": {
+"name": "فندق المنارة",
+"name:ar": "فندق المنارة",
+"tourism": "hotel",
+"stars": "2",
+"phone": "+216 75 281 106",
+"addr:street": "شارع أبو القاسم الشابي",
+"addr:city": "قابس",
+"addr:country": "TN"
+}
+},
+{
+"osm": "node/4387198472",
+"lat": 33.8668299,
+"lon": 10.0999533,
+"tags": {
+"name": "فندق أنيس",
+"name:en": "Hotel Anis",
+"name:ar": "فندق أنيس",
+"tourism": "hotel",
+"addr:street": "شارع صلاح الدين الأيوبي",
+"addr:city": "قابس",
+"addr:country": "TN"
+}
+},
+{
+"osm": "node/4393864004",
+"lat": 36.807144,
+"lon": 10.1819633,
+"tags": {
+"name": "Hôtel Naplouse",
+"tourism": "hotel",
+"addr:street": "rue de Naplouse",
+"addr:housenumber": "20"
+}
+},
+{
+"osm": "node/4395976293",
+"lat": 36.8339013,
+"lon": 10.1258239,
+"tags": {
+"name": "yosri",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4396209048",
+"lat": 36.3968398,
+"lon": 10.6222128,
+"tags": {
+"name": "مجمع شباب الحمامات",
+"name:ar": "مجمع شباب الحمامات",
+"tourism": "motel",
+"addr:city": "الحمامات"
+}
+},
+{
+"osm": "node/4441363389",
+"lat": 35.1696703,
+"lon": 8.8344986,
+"tags": {
+"name": "The House",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4448596989",
+"lat": 36.8319611,
+"lon": 10.1083927,
+"tags": {
+"name": "Famille Bouhalli",
+"name:en": "Bouhalli Family",
+"name:ar": "عائلة بوحلي",
+"tourism": "guest_house",
+"phone": "+216 29 499 484",
+"addr:street": "نهج عليّ الزواوي 1712",
+"addr:housenumber": "26"
+}
+},
+{
+"osm": "node/4463563630",
+"lat": 33.7783698,
+"lon": 11.0410868,
+"tags": {
+"name": "Royal Karthago Resort & Thalasso Djerba",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4465023191",
+"lat": 35.8135994,
+"lon": 10.6329442,
+"tags": {
+"name": "دار",
+"name:ar": "دار",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4477174879",
+"lat": 33.8461641,
+"lon": 10.9939858,
+"tags": {
+"name": "TUI MAGIC LIFE Club Penelope Beach Imperial",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4538127290",
+"lat": 36.8205765,
+"lon": 10.1302342,
+"tags": {
+"name": "Smiiile",
+"name:en": "Smiiile",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4539937489",
+"lat": 36.8281709,
+"lon": 10.3140634,
+"tags": {
+"name": "منزلي",
+"name:ar": "منزلي",
+"tourism": "guest_house",
+"addr:street": "نهج علي بلهوان",
+"addr:housenumber": "35"
+}
+},
+{
+"osm": "node/4543785390",
+"lat": 35.8064559,
+"lon": 10.605756,
+"tags": {
+"name": "Maison cité arriadh",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4564423725",
+"lat": 34.7361361,
+"lon": 10.7496969,
+"tags": {
+"name": "نزل الأبرار",
+"name:ar": "نزل الأبرار",
+"tourism": "hotel",
+"stars": "3",
+"addr:street": "شارع مجيدة بوليلة",
+"addr:housenumber": "51281227"
+}
+},
+{
+"osm": "node/4570228594",
+"lat": 36.8011216,
+"lon": 10.176559,
+"tags": {
+"name": "فندق القدس",
+"name:en": "hotel el Qods",
+"name:ar": "فندق القدس",
+"tourism": "hotel",
+"addr:street": "Rue des Tanneurs نهج الدباغين"
+}
+},
+{
+"osm": "node/4581665200",
+"lat": 34.7086769,
+"lon": 11.154084,
+"tags": {
+"name": "نزل دار قرقنة",
+"name:ar": "نزل دار قرقنة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4586833189",
+"lat": 36.7994156,
+"lon": 10.1700366,
+"tags": {
+"name": "YHA Tunis Auberge Medina",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4593141289",
+"lat": 36.4688416,
+"lon": 10.8085711,
+"tags": {
+"name": "Villa Gattoussi",
+"tourism": "guest_house",
+"phone": "+216 98 326 248",
+"addr:street": "Rue 29 janvier",
+"addr:housenumber": "65",
+"addr:city": "Maamoura"
+}
+},
+{
+"osm": "node/4595235034",
+"lat": 36.4863249,
+"lon": 10.8014038,
+"tags": {
+"name": "Villa Ma-Amoura",
+"tourism": "guest_house",
+"phone": "+216 23 186 806",
+"addr:street": "Les terres de sidi Jobrâne"
+}
+},
+{
+"osm": "node/4597916891",
+"lat": 35.8037676,
+"lon": 10.6075356,
+"tags": {
+"name": "Nsibti",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4609455883",
+"lat": 36.8182208,
+"lon": 10.1846641,
+"tags": {
+"name": "فندق الأعمال",
+"name:en": "Business Hotel",
+"name:ar": "فندق الأعمال",
+"tourism": "hotel",
+"website": "https://businesshoteltunis.com/",
+"phone": "+216 71 900 555;+216 29 66 33 00",
+"addr:street": "نهج إبن النديم",
+"addr:housenumber": "4",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "node/4625417705",
+"lat": 36.1810153,
+"lon": 8.7169671,
+"tags": {
+"name": "Dar Stoura",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4629641552",
+"lat": 34.7356324,
+"lon": 10.7541441,
+"tags": {
+"name": "نزل الأقواس",
+"name:ar": "نزل الأقواس",
+"tourism": "hotel",
+"stars": "3"
+}
+},
+{
+"osm": "node/4639983022",
+"lat": 34.730139,
+"lon": 10.7576765,
+"tags": {
+"name": "نزل موفنبيك صفاقس",
+"name:ar": "نزل موفنبيك صفاقس",
+"tourism": "hotel",
+"stars": "5"
+}
+},
+{
+"osm": "node/4639995393",
+"lat": 34.733165,
+"lon": 10.7623944,
+"tags": {
+"name": "طينة",
+"name:ar": "طينة",
+"tourism": "hotel",
+"addr:city": "صفاقس"
+}
+},
+{
+"osm": "node/4702942789",
+"lat": 36.7918041,
+"lon": 10.1735456,
+"tags": {
+"name": "نزل باب المدينة",
+"name:ar": "نزل باب المدينة",
+"tourism": "hostel",
+"addr:street": "42 شارع باب الجديد تونس"
+}
+},
+{
+"osm": "node/4704477792",
+"lat": 37.287585,
+"lon": 9.8730613,
+"tags": {
+"name": "نزل أندلسية بيتش",
+"name:ar": "نزل أندلسية بيتش",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4730680336",
+"lat": 34.7401863,
+"lon": 10.7534287,
+"tags": {
+"name": "نزل الاحباب",
+"name:ar": "نزل الاحباب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4735167893",
+"lat": 33.7173431,
+"lon": 8.9757587,
+"tags": {
+"name": "Kitam",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4741400218",
+"lat": 33.6685455,
+"lon": 10.2115655,
+"tags": {
+"name": "Dar el Ferdaous",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4742589858",
+"lat": 33.7689601,
+"lon": 10.1119912,
+"tags": {
+"name": "Dar el Ferdaous",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4745000924",
+"lat": 36.8316081,
+"lon": 10.1355991,
+"tags": {
+"name": "دار الشباب عزوز الرباعي",
+"name:ar": "دار الشباب عزوز الرباعي",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4745340524",
+"lat": 35.8379657,
+"lon": 10.5981314,
+"tags": {
+"name": "Casa Haouas",
+"tourism": "guest_house",
+"addr:street": "Rue général Mohamed Hssine",
+"addr:housenumber": "131"
+}
+},
+{
+"osm": "node/4747599522",
+"lat": 36.4022971,
+"lon": 10.606427,
+"tags": {
+"name": "فيلا الحمامات كراء تونس",
+"name:en": "Rent villa chaker 52283818",
+"name:ar": "فيلا الحمامات تونس",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4751166923",
+"lat": 35.8338699,
+"lon": 10.638403,
+"tags": {
+"name": "نزل رويال",
+"name:ar": "نزل رويال",
+"tourism": "hotel",
+"addr:city": "سوسة"
+}
+},
+{
+"osm": "node/4753862821",
+"lat": 36.3995544,
+"lon": 10.5747355,
+"tags": {
+"name": "Phenicia Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4772468021",
+"lat": 33.8700473,
+"lon": 10.8521598,
+"tags": {
+"name": "شقق مفروشة للايجار .جربة",
+"name:ar": "شقق مفروشة للايجار .جربة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4786654033",
+"lat": 36.8081916,
+"lon": 10.1834702,
+"tags": {
+"name": "Hôtel Olympique",
+"tourism": "hotel",
+"addr:street": "Rue Nelson Mandela"
+}
+},
+{
+"osm": "node/4791816105",
+"lat": 36.7946633,
+"lon": 10.1722115,
+"tags": {
+"name": "Dar Traki",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4793526624",
+"lat": 36.6673895,
+"lon": 10.1591367,
+"tags": {
+"name": "Ho'm'e",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4811113208",
+"lat": 33.4657441,
+"lon": 10.1308206,
+"tags": {
+"name": "Dar Touati",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4811119162",
+"lat": 33.4520319,
+"lon": 9.0430556,
+"tags": {
+"name": "Dar Souleiman",
+"tourism": "guest_house",
+"website": "www.darsouleiman.fr",
+"phone": "+216 23 713 704"
+}
+},
+{
+"osm": "node/4813334922",
+"lat": 36.5032171,
+"lon": 10.6792745,
+"tags": {
+"name": "دار رئيسي",
+"name:en": "Dar Raissi",
+"name:ar": "دار رئيسي",
+"tourism": "guest_house",
+"addr:street": "شارع الياسمين",
+"addr:city": "عين كميشة"
+}
+},
+{
+"osm": "node/4857481521",
+"lat": 35.9302189,
+"lon": 10.5624883,
+"tags": {
+"name": "Dar essif",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4959805423",
+"lat": 36.8554345,
+"lon": 10.2547631,
+"tags": {
+"name": "إقامة الحسام",
+"name:ar": "إقامة الحسام",
+"tourism": "guest_house",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "node/4960337724",
+"lat": 36.8592652,
+"lon": 10.2569123,
+"tags": {
+"name": "إقامة الازورد",
+"name:ar": "إقامة الازورد",
+"tourism": "guest_house",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "node/4967795222",
+"lat": 35.7786583,
+"lon": 10.8251987,
+"tags": {
+"name": "Darna monastir",
+"name:en": "Darna monastir",
+"name:ar": "",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4971840929",
+"lat": 33.8430593,
+"lon": 10.9937232,
+"tags": {
+"name": "نزل الفصول الأربعة",
+"name:en": "Four Seasons Hotel",
+"name:ar": "نزل الفصول الأربعة",
+"tourism": "hotel",
+"addr:street": "شارع البيئة"
+}
+},
+{
+"osm": "node/5017667225",
+"lat": 36.4480122,
+"lon": 10.7304166,
+"tags": {
+"name": "دار نابل",
+"name:ar": "دار نابل",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5019630625",
+"lat": 35.0200752,
+"lon": 11.0060635,
+"tags": {
+"name": "منتزه و نزل الكاهنة",
+"name:en": "Résidence Hôtel El Kahena",
+"name:ar": "منتزه و نزل الكاهنة",
+"tourism": "hotel",
+"contact:website": "http://www.elkahena.com/"
+}
+},
+{
+"osm": "node/5032063022",
+"lat": 34.7315201,
+"lon": 10.7289802,
+"tags": {
+"name": "حوش سناء",
+"name:ar": "حوش سناء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5043418922",
+"lat": 33.8858779,
+"lon": 10.8514025,
+"tags": {
+"name": "إقامة الشباب الصيد",
+"name:ar": "إقامة الشباب الصيد",
+"tourism": "guest_house",
+"addr:city": "حومة السوق"
+}
+},
+{
+"osm": "node/5060924369",
+"lat": 37.0550632,
+"lon": 10.9930956,
+"tags": {
+"name": "Dar Damian",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5060924371",
+"lat": 37.0382099,
+"lon": 11.054497,
+"tags": {
+"name": "Dar Enesma",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5072343396",
+"lat": 36.8042766,
+"lon": 10.1804396,
+"tags": {
+"name": "Hôtel Majestic",
+"name:ar": "نزل ماجستيك",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5073797426",
+"lat": 37.228904,
+"lon": 10.1313095,
+"tags": {
+"name": "Dar El Lamma",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5078876508",
+"lat": 35.1715769,
+"lon": 8.8410899,
+"tags": {
+"name": "Hôtel Saif",
+"tourism": "hotel",
+"addr:city": "Kasserine"
+}
+},
+{
+"osm": "node/5081020923",
+"lat": 34.7355239,
+"lon": 10.7546461,
+"tags": {
+"name:en": "sangho le sfax",
+"tourism": "hotel",
+"addr:street": "شارع الشهداء"
+}
+},
+{
+"osm": "node/5098888122",
+"lat": 36.8168853,
+"lon": 10.179717,
+"tags": {
+"name": "القنصل",
+"name:en": "Le Consul",
+"name:ar": "القنصل",
+"tourism": "hotel",
+"website": "http://www.hotelleconsul.com",
+"phone": "+216 71 284 784",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "node/5102006821",
+"lat": 33.8833715,
+"lon": 10.8516728,
+"tags": {
+"name": "الصيد",
+"name:ar": "الصيد",
+"tourism": "hotel",
+"addr:city": "حومة السوق"
+}
+},
+{
+"osm": "node/5137333621",
+"lat": 36.8952682,
+"lon": 10.183579,
+"tags": {
+"name": "Hedi New Home",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/5138002141",
+"lat": 33.7748367,
+"lon": 11.0119565,
+"tags": {
+"name": "دار ياسمين",
+"name:ar": "دار ياسمين",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5160337437",
+"lat": 36.8376959,
+"lon": 11.1063872,
+"tags": {
+"name": "Résidence Zmerli",
+"tourism": "guest_house",
+"phone": "+216 52 518 745",
+"addr:street": "Ennacim"
+}
+},
+{
+"osm": "node/5171942121",
+"lat": 36.8501729,
+"lon": 10.122568,
+"tags": {
+"name": "الناصر العمري",
+"name:ar": "الناصر العمري",
+"tourism": "guest_house",
+"addr:street": "نهج ابن باديس",
+"addr:housenumber": "2"
+}
+},
+{
+"osm": "node/5212781523",
+"lat": 35.7620593,
+"lon": 10.826094,
+"tags": {
+"name": "Résidence Archimed",
+"tourism": "hostel",
+"phone": "+216 98 460 996",
+"addr:street": "rue ennesri"
+}
+},
+{
+"osm": "node/5218260122",
+"lat": 36.8552741,
+"lon": 10.1633808,
+"tags": {
+"name": "مينو",
+"name:en": "Maynou",
+"name:ar": "مينو",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5240254368",
+"lat": 33.6127228,
+"lon": 11.05659,
+"tags": {
+"name": "Sable enlisant",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5246830521",
+"lat": 36.7840584,
+"lon": 10.9824182,
+"tags": {
+"name": "منزل حسين",
+"name:en": "Houssine",
+"name:ar": "منزل حسين",
+"tourism": "guest_house",
+"addr:street": "نهج ليبيا",
+"addr:housenumber": "53",
+"addr:city": "منزل تميم"
+}
+},
+{
+"osm": "node/5297197222",
+"lat": 36.8109094,
+"lon": 10.1646301,
+"tags": {
+"name": "نزل صاحب الطابع",
+"name:ar": "نزل صاحب الطابع",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5305261930",
+"lat": 36.3557649,
+"lon": 10.5275341,
+"tags": {
+"name": "Hammamet",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5319110421",
+"lat": 33.857039,
+"lon": 10.9800214,
+"tags": {
+"name": "جربة سيتي",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/5356127224",
+"lat": 33.337231,
+"lon": 10.492384,
+"tags": {
+"name": "La Cuesta",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5361419348",
+"lat": 37.2545483,
+"lon": 9.9104191,
+"tags": {
+"name": "رمال",
+"name:en": "Rimel",
+"name:ar": "رمال",
+"tourism": "hostel",
+"addr:city": "جرزونة"
+}
+},
+{
+"osm": "node/5365554927",
+"lat": 33.9155606,
+"lon": 8.1301747,
+"tags": {
+"name": "فندق كريم",
+"name:en": "Hotel Karim",
+"name:ar": "فندق كريم",
+"tourism": "hotel",
+"phone": "+216 76 454 574",
+"addr:street": "شارع أبو القاسم الشابي",
+"addr:city": "توزر"
+}
+},
+{
+"osm": "node/5396452333",
+"lat": 36.8206443,
+"lon": 10.1879763,
+"tags": {
+"name": "نزل دار سليم",
+"name:en": "Dar Slim Motel",
+"name:ar": "نزل دار سليم",
+"tourism": "motel",
+"addr:street": "Avenue Kheireddine Pacha"
+}
+},
+{
+"osm": "node/5458551821",
+"lat": 33.9148779,
+"lon": 8.121382,
+"tags": {
+"name": "إقامة الامان",
+"name:ar": "إقامة الامان",
+"tourism": "hotel",
+"phone": "+216 76 473 322",
+"addr:street": "Taoufik El Hakim",
+"addr:housenumber": "10"
+}
+},
+{
+"osm": "node/5468765523",
+"lat": 36.8126733,
+"lon": 10.1717922,
+"tags": {
+"name": "هوتيل الكرمل",
+"name:en": "Al Karmel Hotel",
+"name:ar": "هوتيل الكرمل",
+"tourism": "hotel",
+"addr:street": "نهج سوسة"
+}
+},
+{
+"osm": "node/5470708524",
+"lat": 36.813744,
+"lon": 10.175736,
+"tags": {
+"name": "Hôtel Le National",
+"tourism": "hotel",
+"addr:street": "نهج الخرطوم"
+}
+},
+{
+"osm": "node/5483367322",
+"lat": 34.7305987,
+"lon": 10.7630454,
+"tags": {
+"name": "Hôtel Elayali",
+"name:ar": "",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5483367621",
+"lat": 34.7363132,
+"lon": 10.7587138,
+"tags": {
+"name": "دار بية",
+"name:en": "Dar Baya",
+"name:ar": "دار بية",
+"tourism": "hotel",
+"addr:city": "صفاقس"
+}
+},
+{
+"osm": "node/5516599023",
+"lat": 35.7709251,
+"lon": 10.8377311,
+"tags": {
+"name": "المنستير سنتر",
+"name:ar": "المنستير سنتر",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5534004839",
+"lat": 33.8777965,
+"lon": 10.8579096,
+"tags": {
+"name": "Arisha",
+"name:en": "Arisha",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5554216422",
+"lat": 33.8668021,
+"lon": 10.1001545,
+"tags": {
+"name": "نزل انيس قابس",
+"name:ar": "نزل انيس قابس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5559393221",
+"lat": 33.8761847,
+"lon": 10.8723926,
+"tags": {
+"name": "Dar Sema",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/558051355",
+"lat": 35.5332127,
+"lon": 11.0306062,
+"tags": {
+"name": "Hôtel Dimess",
+"tourism": "hotel",
+"addr:city": "Mahdia"
+}
+},
+{
+"osm": "node/558059999",
+"lat": 35.5119819,
+"lon": 11.0519157,
+"tags": {
+"name": "Hôtel Houria House",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/559400323",
+"lat": 33.5427058,
+"lon": 9.9672761,
+"tags": {
+"name": "زاوية سيدي هليل",
+"name:en": "Hotel Sidi Driss",
+"name:ar": "فندق سيدي إدريس",
+"tourism": "hotel",
+"addr:city": "مطماطة"
+}
+},
+{
+"osm": "node/5629784921",
+"lat": 36.8131963,
+"lon": 10.1813553,
+"tags": {
+"name": "نزل ماتوس",
+"name:en": "Hôtel Matous",
+"name:ar": "نزل ماتوس",
+"tourism": "hotel",
+"website": "http://www.hotelmatous.com",
+"phone": "+216 71 830 321",
+"addr:street": "نهج صدربعل",
+"addr:housenumber": "15"
+}
+},
+{
+"osm": "node/5664286721",
+"lat": 33.7630188,
+"lon": 11.020155,
+"tags": {
+"name": "Palm Azur",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5668516169",
+"lat": 36.7991869,
+"lon": 10.1695242,
+"tags": {
+"name": "دار المدينة",
+"name:ar": "دار المدينة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5669006528",
+"lat": 36.8037004,
+"lon": 10.1722625,
+"tags": {
+"name": "دار القائد نسيم شمامة",
+"name:ar": "دار القائد نسيم شمامة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5670855749",
+"lat": 37.1686899,
+"lon": 10.1888486,
+"tags": {
+"name": "الحدائق البحر",
+"name:ar": "الحدائق البحر",
+"tourism": "hotel",
+"addr:city": "غار الملح"
+}
+},
+{
+"osm": "node/5699065823",
+"lat": 35.5056645,
+"lon": 11.071568,
+"tags": {
+"name": "دار جميلة",
+"name:en": "Dar Jamila",
+"name:ar": "دار جميلة",
+"tourism": "hotel",
+"website": "https://www.darjamila.com/",
+"phone": "+216 56 739 959",
+"addr:street": "شارع رأس أفريقيا",
+"addr:city": "المهدية"
+}
+},
+{
+"osm": "node/5731726038",
+"lat": 33.75977,
+"lon": 11.0128565,
+"tags": {
+"name": "Club Med Djerba Méridiana",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5740593467",
+"lat": 35.2285752,
+"lon": 9.1280318,
+"tags": {
+"name": "La Jeunesse",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/5760255622",
+"lat": 33.8329665,
+"lon": 10.9763116,
+"tags": {
+"name": "Résidence Jlidi",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/5765483656",
+"lat": 36.8338918,
+"lon": 10.1201544,
+"tags": {
+"name": "أهل حيان حي التحرير",
+"name:ar": "أهل حيان حي التحرير",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5779764360",
+"lat": 36.8866131,
+"lon": 10.3191659,
+"tags": {
+"name": "Maison de location marsa",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5784933462",
+"lat": 35.7631156,
+"lon": 10.7400851,
+"tags": {
+"name": "One Resort Jockey",
+"tourism": "hotel",
+"stars": "4",
+"website": "http://www.onehotelsandresorts.com.tn/web/en/jockey/"
+}
+},
+{
+"osm": "node/5796272853",
+"lat": 36.613525,
+"lon": 10.8798817,
+"tags": {
+"name": "El Castello",
+"tourism": "guest_house",
+"phone": "+216 94 059 173"
+}
+},
+{
+"osm": "node/5836351586",
+"lat": 33.8774353,
+"lon": 10.8614097,
+"tags": {
+"name": "نزل السعفات الذهبية",
+"name:en": "les palmes d'or",
+"name:ar": "نزل السعفات الذهبية",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5842700480",
+"lat": 35.5052942,
+"lon": 11.0620228,
+"tags": {
+"name": "Hôtel Phénix",
+"tourism": "hotel",
+"stars": "4"
+}
+},
+{
+"osm": "node/5871312785",
+"lat": 35.9524859,
+"lon": 10.5446382,
+"tags": {
+"name": "Hôtel Palmyra Beach",
+"tourism": "hotel",
+"website": "http://www.bluestarhotels.tn",
+"phone": "+216 73 248 055"
+}
+},
+{
+"osm": "node/5881473785",
+"lat": 36.8708019,
+"lon": 10.3475775,
+"tags": {
+"name:en": "Berber Suite",
+"tourism": "guest_house",
+"addr:street": "نهج 2 مارس 1934",
+"addr:housenumber": "22"
+}
+},
+{
+"osm": "node/5891648886",
+"lat": 33.847166,
+"lon": 10.985571,
+"tags": {
+"name": "نزل",
+"name:ar": "نزل",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5923007199",
+"lat": 33.8182423,
+"lon": 11.0530317,
+"tags": {
+"name": "Vincci Helios Beach",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5923007200",
+"lat": 33.820983,
+"lon": 11.0536605,
+"tags": {
+"name": "Hôtel Ilyade",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5927146885",
+"lat": 35.9534597,
+"lon": 10.5455259,
+"tags": {
+"name": "شاطئ بالميرا",
+"name:en": "Palmyra Beach",
+"name:ar": "شاطئ بالميرا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5939871130",
+"lat": 36.7941784,
+"lon": 10.1774083,
+"tags": {
+"name": "دار المصمودي",
+"name:ar": "دار المصمودي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6018946985",
+"lat": 33.5919188,
+"lon": 11.0743256,
+"tags": {
+"name": "Giktis Zarzis",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6044304787",
+"lat": 33.45593,
+"lon": 9.0244202,
+"tags": {
+"name": "20 mars",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6057979285",
+"lat": 35.7675714,
+"lon": 8.3425511,
+"tags": {
+"name": "فندق 5 دينار",
+"name:en": "5 Dinar Hotel",
+"name:ar": "فندق 5 دينار",
+"tourism": "hostel",
+"addr:city": "قلعة سنان"
+}
+},
+{
+"osm": "node/6064311887",
+"lat": 33.8877521,
+"lon": 10.1032393,
+"tags": {
+"name": "Hôtel Régina",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6064311985",
+"lat": 33.8868716,
+"lon": 10.1017882,
+"tags": {
+"name": "فندق الرحمة",
+"name:ar": "فندق الرحمة",
+"tourism": "hotel",
+"addr:street": "نهج بولبابة مرابط",
+"addr:city": "قابس"
+}
+},
+{
+"osm": "node/6073777288",
+"lat": 33.9134043,
+"lon": 8.1278882,
+"tags": {
+"name": "إقامة الوادي",
+"name:ar": "إقامة الوادي",
+"tourism": "hotel",
+"addr:city": "توزر"
+}
+},
+{
+"osm": "node/6088859393",
+"lat": 36.4430121,
+"lon": 10.7286426,
+"tags": {
+"name": "Hôtel Gaïa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6111731085",
+"lat": 36.8349003,
+"lon": 10.1374397,
+"tags": {
+"name": "الدار",
+"name:ar": "الدار",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6111731185",
+"lat": 36.8348649,
+"lon": 10.1372003,
+"tags": {
+"name": "الدار",
+"name:ar": "الدار",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6167343826",
+"lat": 36.441396,
+"lon": 10.7168388,
+"tags": {
+"name": "Fakir",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6169398441",
+"lat": 36.4346874,
+"lon": 10.7033996,
+"tags": {
+"name": "Dar Al Andalus",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6171645468",
+"lat": 35.8393901,
+"lon": 10.6316435,
+"tags": {
+"name": "Résidence",
+"tourism": "hotel",
+"stars": "4"
+}
+},
+{
+"osm": "node/6171645469",
+"lat": 35.8397119,
+"lon": 10.6306189,
+"tags": {
+"name": "Chems el Hana",
+"tourism": "hotel",
+"stars": "3"
+}
+},
+{
+"osm": "node/6171645470",
+"lat": 35.8385073,
+"lon": 10.6331563,
+"tags": {
+"name": "El Hana Beach",
+"tourism": "hotel",
+"stars": "3"
+}
+},
+{
+"osm": "node/6171645471",
+"lat": 35.8407768,
+"lon": 10.6292845,
+"tags": {
+"name": "Riadh Palms",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6171645476",
+"lat": 35.8356762,
+"lon": 10.6363294,
+"tags": {
+"name": "Karawan",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6171645478",
+"lat": 35.8354033,
+"lon": 10.6378233,
+"tags": {
+"name": "La Gondole",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6171645479",
+"lat": 35.8357175,
+"lon": 10.637476,
+"tags": {
+"name": "Résidence Boujaafar",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6171645726",
+"lat": 35.8355006,
+"lon": 10.6360175,
+"tags": {
+"name": "Nawres Beach",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6171645763",
+"lat": 35.8352283,
+"lon": 10.6363428,
+"tags": {
+"name": "El Faracha",
+"tourism": "hotel",
+"stars": "3"
+}
+},
+{
+"osm": "node/6171980518",
+"lat": 36.4311129,
+"lon": 10.6833777,
+"tags": {
+"name": "إقامة محمود",
+"name:ar": "إقامة محمود",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6171980519",
+"lat": 36.4313891,
+"lon": 10.6840268,
+"tags": {
+"name": "Résidence Salam 2",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6178119385",
+"lat": 33.8374555,
+"lon": 11.0072755,
+"tags": {
+"name": "فندق ليبيرتا سياحة اسلامية",
+"name:ar": "فندق ليبيرتا سياحة اسلامية",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6183621085",
+"lat": 36.3991624,
+"lon": 10.5730226,
+"tags": {
+"name": "Steigenberger Marhaba Thalasso",
+"tourism": "hotel",
+"website": "https://hrewards.com/de/steigenberger-marhaba-thalasso-hammamet",
+"phone": "+216 72 226 555"
+}
+},
+{
+"osm": "node/6193581445",
+"lat": 36.454708,
+"lon": 10.7364539,
+"tags": {
+"name": "دار صبري",
+"name:en": "Dar Sabri",
+"name:ar": "دار صبري",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6202229898",
+"lat": 36.4484553,
+"lon": 10.7241767,
+"tags": {
+"name": "Studio a louer",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6204352709",
+"lat": 36.4581392,
+"lon": 10.7292235,
+"tags": {
+"name": "Foyer Universitaire Taher Hadded",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6220796789",
+"lat": 34.7360101,
+"lon": 10.7616484,
+"tags": {
+"name": "فندق الأندلس",
+"name:en": "Hotel elandous",
+"name:ar": "فندق الأندلس",
+"tourism": "hotel",
+"addr:city": "صفاقس"
+}
+},
+{
+"osm": "node/6220843888",
+"lat": 34.7356083,
+"lon": 10.7618344,
+"tags": {
+"name:en": "Hotel medina",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6233083693",
+"lat": 36.4377171,
+"lon": 10.7053246,
+"tags": {
+"name": "La Croisette \"Diar Chadilia\"",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6233084010",
+"lat": 36.4486461,
+"lon": 10.72382,
+"tags": {
+"name": "Résidence Inn",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6252317112",
+"lat": 36.4526148,
+"lon": 10.7519234,
+"tags": {
+"name": "Maison Myriam",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6256031452",
+"lat": 36.3943659,
+"lon": 10.6120755,
+"tags": {
+"name": "Dar Biba",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6256539427",
+"lat": 36.4006979,
+"lon": 10.6307138,
+"tags": {
+"name": "Bio Azur Thalasso",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6256539428",
+"lat": 36.4013797,
+"lon": 10.6311237,
+"tags": {
+"name": "Novostar Royal Azur Thalasso Golf",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6256539429",
+"lat": 36.4006649,
+"lon": 10.6277629,
+"tags": {
+"name": "Sol azur Beach congrés",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6259880769",
+"lat": 36.4518044,
+"lon": 10.7928969,
+"tags": {
+"name": "Villa Béni-Khiar",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6262815283",
+"lat": 36.431563,
+"lon": 10.6939282,
+"tags": {
+"name": "Deux Oueds Rive Centre",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6270406014",
+"lat": 36.3954207,
+"lon": 10.6203861,
+"tags": {
+"name": "Hôtel Belle Vue",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6270406016",
+"lat": 36.3957276,
+"lon": 10.6196823,
+"tags": {
+"name": "Villa Phoenicia",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6272241603",
+"lat": 36.840573,
+"lon": 10.2445192,
+"tags": {
+"name": "Hôtel Lac Leman",
+"tourism": "hotel",
+"phone": "+216 71 961 666",
+"addr:street": "Rue du Lac Léman"
+}
+},
+{
+"osm": "node/6274661525",
+"lat": 36.4180526,
+"lon": 10.6574194,
+"tags": {
+"name": "إقامة أحلام",
+"name:ar": "إقامة أحلام",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6274661530",
+"lat": 36.412138,
+"lon": 10.64869,
+"tags": {
+"name": "Bouba Appart In Hammamet",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6274661646",
+"lat": 36.4038197,
+"lon": 10.6366166,
+"tags": {
+"name": "Hôtel Le Khalife",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6274661715",
+"lat": 36.4055766,
+"lon": 10.6312092,
+"tags": {
+"name": "Hôtel Emira فندق اميرة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6274661840",
+"lat": 36.8716541,
+"lon": 10.3400863,
+"tags": {
+"name": "Villa Punique hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6274661844",
+"lat": 36.8707934,
+"lon": 10.3485452,
+"tags": {
+"name": "Dar El Fell",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6274661857",
+"lat": 36.8709901,
+"lon": 10.3489747,
+"tags": {
+"name": "La Chambre Verte",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6274661858",
+"lat": 36.8712995,
+"lon": 10.3479749,
+"tags": {
+"name": "Studio Dar Zembra",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6274661859",
+"lat": 36.8700715,
+"lon": 10.3525664,
+"tags": {
+"name": "La Villa Bleue",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6274661865",
+"lat": 36.8681853,
+"lon": 10.3452625,
+"tags": {
+"name": "Villa Sidi Bou Said",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6274661866",
+"lat": 36.8679267,
+"lon": 10.3410783,
+"tags": {
+"name": "Villa Impasse Hannibal",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6274661867",
+"lat": 36.8678593,
+"lon": 10.3403599,
+"tags": {
+"name": "Amilcar",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6274661868",
+"lat": 36.8684269,
+"lon": 10.3406792,
+"tags": {
+"name": "Maison Chaabaine",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6282930985",
+"lat": 36.8003939,
+"lon": 10.189955,
+"tags": {
+"name": "فندق الباهي",
+"name:en": "Hôtel El Bahy Tunis",
+"name:ar": "فندق الباهي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6287074335",
+"lat": 36.4036206,
+"lon": 10.57677,
+"tags": {
+"name": "Résidence MAMI",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6287074336",
+"lat": 36.4057401,
+"lon": 10.5863121,
+"tags": {
+"name": "Le rossignol",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6289331811",
+"lat": 37.2789894,
+"lon": 9.8759464,
+"tags": {
+"name": "Dar Sandra",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6289331812",
+"lat": 37.2794251,
+"lon": 9.8761193,
+"tags": {
+"name": "Dar el Kasba",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6291662853",
+"lat": 36.8169327,
+"lon": 10.5696391,
+"tags": {
+"name": "Hôtel des Thermes",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6291662860",
+"lat": 36.7990182,
+"lon": 10.1842787,
+"tags": {
+"name": "Hôtel Tej Tunis",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6296568506",
+"lat": 36.4000467,
+"lon": 10.6167881,
+"tags": {
+"name": "Résidence L'Arabesque",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6296568515",
+"lat": 36.3980725,
+"lon": 10.6145674,
+"tags": {
+"name": "Bellevue",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6296568521",
+"lat": 36.3941435,
+"lon": 10.6125683,
+"tags": {
+"name": "Dar el Bahar \"La Medina Hammamet\"",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6296568522",
+"lat": 36.4002226,
+"lon": 10.6083829,
+"tags": {
+"name": "Résidence Leila",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6297472048",
+"lat": 36.3942673,
+"lon": 10.6167123,
+"tags": {
+"name": "نادي ضباط وزارة الدفاع الوطني",
+"name:ar": "نادي ضباط وزارة الدفاع الوطني",
+"tourism": "hotel",
+"addr:street": "شارع علي البلهوان",
+"addr:city": "الحمامات"
+}
+},
+{
+"osm": "node/6297472063",
+"lat": 36.40107,
+"lon": 10.6124745,
+"tags": {
+"name": "Appartement Hammamet",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6297472065",
+"lat": 36.4019341,
+"lon": 10.6121188,
+"tags": {
+"name": "Appartement de luxe",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6297472066",
+"lat": 36.4017571,
+"lon": 10.6123411,
+"tags": {
+"name": "Chehida",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6297472070",
+"lat": 36.4016329,
+"lon": 10.6077119,
+"tags": {
+"name": "Plague Citronniers",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6297472072",
+"lat": 36.4038698,
+"lon": 10.6023147,
+"tags": {
+"name": "Résidence de la Paix",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6297475990",
+"lat": 36.4065317,
+"lon": 10.6003727,
+"tags": {
+"name": "Hôtel Arabesque 2",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6297475992",
+"lat": 36.4063842,
+"lon": 10.5995641,
+"tags": {
+"name": "Résidence Baraca",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6297476003",
+"lat": 36.4050105,
+"lon": 10.6108298,
+"tags": {
+"name": "Parents House",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6297777067",
+"lat": 36.4042095,
+"lon": 10.6274427,
+"tags": {
+"name": "Maison Hammamet",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6300053834",
+"lat": 36.8006372,
+"lon": 10.1820893,
+"tags": {
+"name": "Hôtel Oscars",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6301142482",
+"lat": 36.7976435,
+"lon": 10.1792939,
+"tags": {
+"name": "Hôtel de Genève",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6301142483",
+"lat": 36.7974191,
+"lon": 10.179394,
+"tags": {
+"name": "Hôtel de Suisse",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6301143989",
+"lat": 36.7953266,
+"lon": 10.1781313,
+"tags": {
+"name": "Hôtel de l'Agriculture",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6301144021",
+"lat": 36.7911558,
+"lon": 10.1804308,
+"tags": {
+"name": "Le Bon Coin",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6306915451",
+"lat": 36.4574776,
+"lon": 10.749922,
+"tags": {
+"name": "كازا تونسيا",
+"name:en": "Casa Tunisia",
+"name:ar": "كازا تونسيا",
+"tourism": "hotel",
+"addr:city": "دار شعبان الفهري"
+}
+},
+{
+"osm": "node/6306915470",
+"lat": 36.4550895,
+"lon": 10.7493656,
+"tags": {
+"name": "Monia Nabi",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6306915475",
+"lat": 36.3744079,
+"lon": 10.542961,
+"tags": {
+"name": "Relaxing Apartment Panoramic View",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6306915483",
+"lat": 36.3752771,
+"lon": 10.5449266,
+"tags": {
+"name": "Vincci Flora Park",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6312464565",
+"lat": 36.3777508,
+"lon": 10.5394608,
+"tags": {
+"name": "إقامة نسرين",
+"name:ar": "إقامة نسرين",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6321849214",
+"lat": 36.8352991,
+"lon": 11.1168789,
+"tags": {
+"name": "Maison de Jeunes de Kélibia",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6321849215",
+"lat": 36.8415635,
+"lon": 11.1166324,
+"tags": {
+"name": "Dar Fatma",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6321849217",
+"lat": 36.8435877,
+"lon": 11.1186604,
+"tags": {
+"name": "Résidence Asma",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6321849218",
+"lat": 36.8428492,
+"lon": 11.1209958,
+"tags": {
+"name": "Demeure De Charme Pieds Dans L'eau Mansoura",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6321849220",
+"lat": 36.846665,
+"lon": 11.1221155,
+"tags": {
+"name": "Dar Salma",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6321849221",
+"lat": 36.847331,
+"lon": 11.1207299,
+"tags": {
+"name": "Villa Jasmin Avec Piscine",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6321849222",
+"lat": 36.8467623,
+"lon": 11.1212436,
+"tags": {
+"name": "Résidence Petit-Paris",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6321850292",
+"lat": 36.8541224,
+"lon": 11.1239194,
+"tags": {
+"name": "La Perla",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6321850303",
+"lat": 36.834408,
+"lon": 11.0946566,
+"tags": {
+"name": "Résidence Diar Kelibia",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6322936988",
+"lat": 36.3662767,
+"lon": 10.5332642,
+"tags": {
+"name": "Diar Lemdina",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6322936989",
+"lat": 36.3660313,
+"lon": 10.5302855,
+"tags": {
+"name": "Maisons d'hôtes Dar Afif",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6322936990",
+"lat": 36.3644734,
+"lon": 10.5283189,
+"tags": {
+"name": "Chambre D'hôtes SarraSandra",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6323176093",
+"lat": 36.3972394,
+"lon": 10.5586175,
+"tags": {
+"name": "Résidence Théâtre",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6323176094",
+"lat": 36.3972892,
+"lon": 10.5594628,
+"tags": {
+"name": "Le Petit Prince",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6323176135",
+"lat": 36.3923443,
+"lon": 10.562804,
+"tags": {
+"name": "Samira Club",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6331057649",
+"lat": 37.0589581,
+"lon": 10.9950994,
+"tags": {
+"name": "Pension La Daurade",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6331057660",
+"lat": 37.0413131,
+"lon": 11.0607539,
+"tags": {
+"name": "Villa Dakhli",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6331057661",
+"lat": 37.0430418,
+"lon": 11.060516,
+"tags": {
+"name": "Adel Chakroun",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6331057662",
+"lat": 37.0407808,
+"lon": 11.0567892,
+"tags": {
+"name": "Villa Venus",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6331057663",
+"lat": 37.0403372,
+"lon": 11.055136,
+"tags": {
+"name": "Villa Amel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6336537578",
+"lat": 36.4025999,
+"lon": 10.6273862,
+"tags": {
+"name": "Hôtel Ceramic",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6336537582",
+"lat": 36.4012339,
+"lon": 10.6257048,
+"tags": {
+"name": "Résidence Hayet",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6336537583",
+"lat": 36.4007949,
+"lon": 10.6264483,
+"tags": {
+"name": "L'Escapade Royale",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6337932833",
+"lat": 36.3926969,
+"lon": 10.5552339,
+"tags": {
+"name": "La Couronne",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6339857689",
+"lat": 36.4650839,
+"lon": 10.8087603,
+"tags": {
+"name": "Ben's House",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6339857717",
+"lat": 36.4619464,
+"lon": 10.7695066,
+"tags": {
+"name": "Ezzayatine",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6339857741",
+"lat": 36.4755267,
+"lon": 10.7872457,
+"tags": {
+"name": "Dar Somaa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6339857742",
+"lat": 36.4684291,
+"lon": 10.788366,
+"tags": {
+"name": "Dar Bou Azza",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6342144663",
+"lat": 36.8137379,
+"lon": 10.1787685,
+"tags": {
+"name": "Complexe Zitouna Apartment",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6342144670",
+"lat": 36.815626,
+"lon": 10.1778215,
+"tags": {
+"name": "Hôtel Belvédère Fourati",
+"tourism": "hotel",
+"website": "https://www.hotelbelvederetunis.com/en/home/",
+"phone": "+216 71 783 133",
+"addr:street": "Avenue des Etats Unies",
+"addr:housenumber": "10",
+"addr:city": "Tunis"
+}
+},
+{
+"osm": "node/6343593147",
+"lat": 36.8525886,
+"lon": 10.3302701,
+"tags": {
+"name": "Bungalow Carthage Hannibal",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6349896982",
+"lat": 36.6856822,
+"lon": 10.284785,
+"tags": {
+"name": "Salle des fêtes Karim",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6351007863",
+"lat": 33.9169109,
+"lon": 8.1113945,
+"tags": {
+"name": "Maison D'Hôte",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6376857048",
+"lat": 35.0398257,
+"lon": 9.4931298,
+"tags": {
+"name": "فندق بن محمود",
+"name:en": "Hotel Ibn Mahmud",
+"name:ar": "فندق بن محمود",
+"tourism": "hotel",
+"addr:city": "سيدي بوزيد"
+}
+},
+{
+"osm": "node/6379306568",
+"lat": 35.5048965,
+"lon": 11.0627675,
+"tags": {
+"name": "La Maison Bleue",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6379306579",
+"lat": 35.5054056,
+"lon": 11.0617963,
+"tags": {
+"name": "Le Phénix de Mahdia",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6379307841",
+"lat": 35.5037452,
+"lon": 11.0699374,
+"tags": {
+"name": "فندق المدينة",
+"name:ar": "فندق المدينة",
+"tourism": "hotel",
+"addr:city": "المهدية"
+}
+},
+{
+"osm": "node/6381864568",
+"lat": 33.4546044,
+"lon": 9.0247353,
+"tags": {
+"name": "Hôtel EL Madina Douz",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6386853846",
+"lat": 37.0792494,
+"lon": 9.5368802,
+"tags": {
+"name": "دار وسيم",
+"name:en": "Dar Wassim",
+"name:ar": "دار وسيم",
+"tourism": "hotel",
+"addr:city": "غزالة"
+}
+},
+{
+"osm": "node/6392116809",
+"lat": 36.7265819,
+"lon": 10.3053047,
+"tags": {
+"name": "إقامة الياسمين",
+"name:ar": "إقامة الياسمين",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6408351985",
+"lat": 33.8850203,
+"lon": 10.0916673,
+"tags": {
+"name:en": "Hotel Ben Nejima",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6409503185",
+"lat": 32.9299141,
+"lon": 10.4482789,
+"tags": {
+"name": "كسوتل",
+"name:en": "ksotel",
+"name:ar": "كسوتل",
+"tourism": "hotel",
+"addr:city": "تطاوين"
+}
+},
+{
+"osm": "node/6419313877",
+"lat": 33.8809624,
+"lon": 10.8606392,
+"tags": {
+"name": "دار الشباب",
+"name:ar": "دار الشباب",
+"tourism": "hostel",
+"addr:city": "حومة السوق"
+}
+},
+{
+"osm": "node/6422034782",
+"lat": 36.4551979,
+"lon": 10.7353488,
+"tags": {
+"name": "دايز إن",
+"name:en": "Days Inn",
+"name:ar": "دايز إن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6422034783",
+"lat": 36.454916,
+"lon": 10.7371867,
+"tags": {
+"name": "نابل المدينة",
+"name:ar": "نابل المدينة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6447307685",
+"lat": 33.5449365,
+"lon": 9.9660933,
+"tags": {
+"name": "فندق البربر",
+"name:en": "Hotel les Berberes",
+"name:ar": "فندق البربر",
+"tourism": "guest_house",
+"addr:city": "مطماطة"
+}
+},
+{
+"osm": "node/6461651459",
+"lat": 32.9333033,
+"lon": 10.451214,
+"tags": {
+"name": "jwhara",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6470493939",
+"lat": 36.4508826,
+"lon": 10.7286597,
+"tags": {
+"name": "Dar Fraj",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6470493944",
+"lat": 36.4559084,
+"lon": 10.7358612,
+"tags": {
+"name": "المدينة",
+"name:ar": "المدينة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6473296363",
+"lat": 36.4532364,
+"lon": 10.7549708,
+"tags": {
+"name": "Dar Kacem",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6488546670",
+"lat": 33.8487512,
+"lon": 10.9870692,
+"tags": {
+"name": "Les Jardins De Toumana",
+"tourism": "hotel",
+"addr:street": "Z.T",
+"addr:city": "MIDOUN"
+}
+},
+{
+"osm": "node/6498956405",
+"lat": 36.812829,
+"lon": 10.1712785,
+"tags": {
+"name": "Bab Alkhadhra",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6509701347",
+"lat": 36.8486219,
+"lon": 10.1902715,
+"tags": {
+"name": "Benzineb Immo Centre Urbain Nord",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6515613067",
+"lat": 36.8027386,
+"lon": 10.1739115,
+"tags": {
+"name": "Hôtel Khalifa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6535950094",
+"lat": 36.7958984,
+"lon": 10.1718713,
+"tags": {
+"name": "دار كنزة",
+"name:ar": "دار كنزة",
+"tourism": "guest_house",
+"phone": "+216 24 818 110",
+"addr:street": "نهج تربة الباي",
+"addr:housenumber": "14",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "node/6536976841",
+"lat": 36.800447,
+"lon": 10.1679646,
+"tags": {
+"name": "دار ابن قاسم",
+"name:ar": "دار ابن قاسم",
+"tourism": "guest_house",
+"website": "https://www.darbengacem.com/dar-ben-gacem-pasha/",
+"phone": "+216 71 563 742",
+"addr:street": "نهج الباشا",
+"addr:housenumber": "38",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "node/6538149026",
+"lat": 36.7879899,
+"lon": 10.172652,
+"tags": {
+"name": "La Maison des Poètes",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6551282140",
+"lat": 36.3992673,
+"lon": 10.5631195,
+"tags": {
+"name": "Résidence Narjess Hammamet",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6551282141",
+"lat": 36.3991399,
+"lon": 10.5583123,
+"tags": {
+"name": "Villa Casablanca",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6553934953",
+"lat": 37.0386374,
+"lon": 10.0382774,
+"tags": {
+"name": "Association Culture et Art House",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6556197902",
+"lat": 36.8619399,
+"lon": 10.2578393,
+"tags": {
+"name": "نزل سارة",
+"name:en": "Sara home",
+"name:ar": "نزل سارة",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/6558506093",
+"lat": 36.799938,
+"lon": 10.1754068,
+"tags": {
+"name": "Hôtel Des Glacières",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6558506106",
+"lat": 36.7980763,
+"lon": 10.1768992,
+"tags": {
+"name": "Splendid",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6563318866",
+"lat": 36.7920717,
+"lon": 10.1803035,
+"tags": {
+"name": "Arij",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6563318867",
+"lat": 36.7918455,
+"lon": 10.1804436,
+"tags": {
+"name": "Dar Sidi Belhassen",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6563318868",
+"lat": 36.7920708,
+"lon": 10.1794962,
+"tags": {
+"name": "El Mouna",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6566342285",
+"lat": 36.8608218,
+"lon": 10.2773646,
+"tags": {
+"name": "عين زغوان",
+"name:ar": "عين زغوان",
+"tourism": "hostel",
+"addr:street": "نهج عصمان البحري",
+"addr:city": "عين زغوان"
+}
+},
+{
+"osm": "node/6612311379",
+"lat": 36.4320716,
+"lon": 10.6970981,
+"tags": {
+"name": "Les Pieds Dans L'Eau",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6631610005",
+"lat": 36.7920788,
+"lon": 10.1659634,
+"tags": {
+"name": "دار حيدر",
+"name:ar": "دار حيدر",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6739225985",
+"lat": 36.79558,
+"lon": 10.1711317,
+"tags": {
+"name": "دار بيرم",
+"name:ar": "دار بيرم",
+"tourism": "hotel",
+"website": "https://palaisbayram.com/",
+"addr:street": "نهج الأندلسيون",
+"addr:housenumber": "6"
+}
+},
+{
+"osm": "node/6769317985",
+"lat": 36.4055288,
+"lon": 10.5994354,
+"tags": {
+"name": "إقامة محمود",
+"name:ar": "إقامة محمود",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6782082291",
+"lat": 36.3920917,
+"lon": 10.5604318,
+"tags": {
+"name": "Hawai Beach Club",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6835538786",
+"lat": 35.8261374,
+"lon": 10.6391774,
+"tags": {
+"name:en": "Hotel Gabes",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6976480285",
+"lat": 33.8644106,
+"lon": 10.9654917,
+"tags": {
+"name": "نزل شباب وعائلة",
+"name:en": "نزل",
+"name:ar": "نزل شباب وعائلة",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/6991655485",
+"lat": 34.4645575,
+"lon": 9.263395,
+"tags": {
+"name": "دار الشيخ",
+"name:en": "Dar Echeikh",
+"name:ar": "دار الشيخ",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/7023592185",
+"lat": 35.7834104,
+"lon": 10.6920504,
+"tags": {
+"name": "El Mouradi Skanes",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7042340785",
+"lat": 36.8049791,
+"lon": 10.1696444,
+"tags": {
+"name": "فندق عياشي",
+"name:ar": "فندق عياشي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7053499385",
+"lat": 35.8471564,
+"lon": 10.6212289,
+"tags": {
+"name": "Occidental Sousse Marhaba",
+"tourism": "hotel",
+"website": "https://www.barcelo.com/fr/occidental-hotels/hotels/tunisie/sousse/occidental-sousse-marhaba/",
+"phone": "+216 73 242 170",
+"addr:street": "2011 شارع 14 جانفي"
+}
+},
+{
+"osm": "node/7056532641",
+"lat": 32.9114294,
+"lon": 10.2638773,
+"tags": {
+"name": "كنزة",
+"name:ar": "كنزة",
+"tourism": "hotel",
+"phone": "+216 97 284 086",
+"addr:city": "شنني"
+}
+},
+{
+"osm": "node/7129360285",
+"lat": 36.1797413,
+"lon": 8.7092616,
+"tags": {
+"name": "Hôtel Ramzi",
+"tourism": "hotel",
+"addr:city": "Le Kef"
+}
+},
+{
+"osm": "node/7148200685",
+"lat": 35.8581436,
+"lon": 9.204604,
+"tags": {
+"name": "Hôtel Maktharis",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7208714886",
+"lat": 36.8821672,
+"lon": 10.3181936,
+"tags": {
+"name": "منزل محمد درميش في تونس المرسى",
+"name:ar": "منزل محمد درميش في تونس المرسى",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/7212370987",
+"lat": 36.8685985,
+"lon": 10.1710037,
+"tags": {
+"name": "شقة اجار تونس نهاية حي النصر بجنب الفندق",
+"name:ar": "شقة اجار تونس نهاية حي النصر بجنب الفندق",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/7214697885",
+"lat": 35.8650041,
+"lon": 10.6078093,
+"tags": {
+"name": "El Menchia Beach",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/722309548",
+"lat": 35.8427801,
+"lon": 10.6237523,
+"tags": {
+"name": "Samara Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7606134050",
+"lat": 33.9494202,
+"lon": 10.0735047,
+"tags": {
+"name": "نزل سيرتا",
+"name:ar": "نزل سيرتا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7622336495",
+"lat": 36.4587516,
+"lon": 10.7464854,
+"tags": {
+"name": "Maison des Jeunes de Dar Chaabane El Fehri",
+"tourism": "hostel",
+"addr:street": "شارع الحبيب بورقيبة",
+"addr:city": "دار شعبان الفهري"
+}
+},
+{
+"osm": "node/7628465860",
+"lat": 36.4477907,
+"lon": 10.737945,
+"tags": {
+"name": "Résidence Imene",
+"tourism": "hotel",
+"addr:street": "شارع الحبيب بورقيبة",
+"addr:city": "نابل"
+}
+},
+{
+"osm": "node/7643374812",
+"lat": 36.4437406,
+"lon": 10.7316482,
+"tags": {
+"name": "نزل دار عزيز",
+"name:ar": "نزل دار عزيز",
+"tourism": "hotel",
+"addr:street": "شارع محمد الخامس",
+"addr:city": "نابل"
+}
+},
+{
+"osm": "node/7692436692",
+"lat": 37.1403917,
+"lon": 10.0166962,
+"tags": {
+"name": "Le Petit Olivier",
+"tourism": "guest_house",
+"website": "https://www.facebook.com/pg/Le-Petit-Olivier-568504510309612",
+"phone": "+216 98 311 884"
+}
+},
+{
+"osm": "node/7692436707",
+"lat": 37.1383828,
+"lon": 10.0161785,
+"tags": {
+"name": "Henchir D'heb",
+"tourism": "guest_house",
+"website": "https://www.facebook.com/henchirdheb/",
+"phone": "+216 24 909 904"
+}
+},
+{
+"osm": "node/7836077070",
+"lat": 34.7356953,
+"lon": 10.7459401,
+"tags": {
+"name": "نزل دنيا",
+"name:ar": "نزل دنيا",
+"tourism": "hotel",
+"stars": "4"
+}
+},
+{
+"osm": "node/8133453619",
+"lat": 35.7840303,
+"lon": 10.6886313,
+"tags": {
+"name": "El Mouradi ****",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8376887058",
+"lat": 36.1809525,
+"lon": 8.7126062,
+"tags": {
+"name": "manarat el kasbah",
+"tourism": "hotel",
+"website": "https://manaratelkasbah.com/",
+"phone": "+216 26 876 263",
+"addr:street": "rue moncef bey",
+"addr:city": "le kef"
+}
+},
+{
+"osm": "node/8461017724",
+"lat": 36.8026981,
+"lon": 10.1672512,
+"tags": {
+"name": "Dar Ben-Gacem Kahia",
+"tourism": "guest_house",
+"website": "https://www.darbengacem.com/dar-ben-gacem-kahia/",
+"phone": "+216 71 573 086",
+"addr:street": "Rue Kahia",
+"addr:housenumber": "16",
+"addr:city": "Tunis",
+"addr:country": "TN"
+}
+},
+{
+"osm": "node/8482696278",
+"lat": 36.8125221,
+"lon": 10.1702587,
+"tags": {
+"name": "Résidence Inn",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8482696280",
+"lat": 36.811716,
+"lon": 10.1698189,
+"tags": {
+"name": "إقامة عبير",
+"name:ar": "إقامة عبير",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8609565217",
+"lat": 34.7820056,
+"lon": 10.7302496,
+"tags": {
+"name:en": "Dar Salma",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/8617035617",
+"lat": 33.8207313,
+"lon": 10.8549658,
+"tags": {
+"name": "دار بيبين",
+"name:en": "Dar Bibine",
+"name:ar": "دار بيبين",
+"tourism": "guest_house",
+"website": "http://www.darbibine.com/en_darbibine.php"
+}
+},
+{
+"osm": "node/8621674417",
+"lat": 33.4633769,
+"lon": 10.1350327,
+"tags": {
+"name": "Dar Fatma",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/8710548717",
+"lat": 35.3358188,
+"lon": 10.6873658,
+"tags": {
+"name:en": "Hotel club ksar Eljem",
+"tourism": "hotel",
+"website": "https://hotel-club-ksar-eljem.tn/",
+"addr:street": "الطريق الوطنية تونس - رأس جدير",
+"addr:housenumber": "5160"
+}
+},
+{
+"osm": "node/8792446918",
+"lat": 36.8372119,
+"lon": 10.1538299,
+"tags": {
+"name": "نزل باسم",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/8985047417",
+"lat": 35.9104423,
+"lon": 10.5789467,
+"tags": {
+"name": "Royal Kenz Hotel Thalasso & Spa",
+"tourism": "hotel",
+"stars": "4"
+}
+},
+{
+"osm": "node/9026989951",
+"lat": 36.8447301,
+"lon": 10.2816126,
+"tags": {
+"name": "Hôtel Novotel",
+"tourism": "hotel",
+"addr:street": "Rue de la Feuille d'Érable",
+"addr:housenumber": "2",
+"addr:city": "Tunis"
+}
+},
+{
+"osm": "node/9212815618",
+"lat": 37.2197753,
+"lon": 10.0503818,
+"tags": {
+"name": "على جانب بيلي",
+"name:ar": "على جانب بيلي",
+"tourism": "hotel",
+"website": "https://www.sejours-tunisie-blilis.com"
+}
+},
+{
+"osm": "node/9261717134",
+"lat": 36.8357767,
+"lon": 11.1124939,
+"tags": {
+"name": "Le Petit Pêcheur",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9281463189",
+"lat": 33.9132989,
+"lon": 8.1175808,
+"tags": {
+"name": "Ras El Ain",
+"tourism": "hotel",
+"website": "https://www.goldenyasmin.com/fr/ras-el-ain/",
+"phone": "+216 76 452 003",
+"addr:street": "Aïn BP 141",
+"addr:city": "Tozeur"
+}
+},
+{
+"osm": "node/9281572964",
+"lat": 36.4052342,
+"lon": 10.6475332,
+"tags": {
+"name": "Le Sultan",
+"tourism": "hotel",
+"website": "https://www.lesultan.com/",
+"phone": "+216 72 280 588",
+"addr:street": "Route Touristique",
+"addr:city": "Hammamet"
+}
+},
+{
+"osm": "node/9293589217",
+"lat": 36.7270221,
+"lon": 9.1891031,
+"tags": {
+"name": "Hôtel Aladino",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9293589218",
+"lat": 33.9177791,
+"lon": 8.1346383,
+"tags": {
+"name:en": "Residence Warda",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9306323517",
+"lat": 32.9283422,
+"lon": 10.4489408,
+"tags": {
+"name:en": "Auberge Alferdaous",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/9314645317",
+"lat": 34.731631,
+"lon": 10.7526085,
+"tags": {
+"name": "Hotel Ennaim",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9316117718",
+"lat": 35.8281663,
+"lon": 10.6397227,
+"tags": {
+"name": "Hôtel Paris",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9454038265",
+"lat": 36.8271603,
+"lon": 11.0784283,
+"tags": {
+"name": "Dar Gino",
+"tourism": "hotel",
+"website": "https://dargino.weebly.com",
+"phone": "+216 22 696 700;+216 72 274 343",
+"addr:street": "Ain Grinz"
+}
+},
+{
+"osm": "node/9525322130",
+"lat": 33.43293,
+"lon": 9.0175869,
+"tags": {
+"name": "نزل أوفرا",
+"name:ar": "نزل أوفرا",
+"tourism": "hotel",
+"addr:street": "zone touristique",
+"addr:city": "Douz"
+}
+},
+{
+"osm": "node/9812595783",
+"lat": 35.9647563,
+"lon": 10.5373507,
+"tags": {
+"name": "Hôtel Cosmos Tergui Club",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9819414017",
+"lat": 32.8679206,
+"lon": 10.2879017,
+"tags": {
+"name": "Maison d'hôte ASNAPED",
+"tourism": "motel",
+"phone": "+216 28 864 181",
+"addr:city": "دويرات"
+}
+},
+{
+"osm": "node/9823136405",
+"lat": 32.9312873,
+"lon": 10.4502525,
+"tags": {
+"name": "فندق النور",
+"name:ar": "فندق النور",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/9825155222",
+"lat": 32.9288998,
+"lon": 10.4501168,
+"tags": {
+"name": "hotel bilmaharem",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9825248261",
+"lat": 32.9281633,
+"lon": 10.4486903,
+"tags": {
+"name": "hotel de la poste",
+"tourism": "hotel",
+"addr:street": "شارع الحبيب بورقيبة",
+"addr:city": "تطاوين"
+}
+},
+{
+"osm": "node/9830587944",
+"lat": 32.7627829,
+"lon": 10.2513363,
+"tags": {
+"name": "Tadarromt Home",
+"tourism": "motel",
+"phone": "+216 25 090 340"
+}
+},
+{
+"osm": "node/9830590025",
+"lat": 32.8680003,
+"lon": 10.2874315,
+"tags": {
+"name": "Gite de Douiret",
+"tourism": "motel",
+"website": "www.gitedouiret.com",
+"phone": "+216 28 497 242",
+"addr:city": "دويرات"
+}
+},
+{
+"osm": "node/983115332",
+"lat": 34.7401346,
+"lon": 10.7534803,
+"tags": {
+"name": "نزل ياسمين",
+"name:ar": "نزل ياسمين",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9833133448",
+"lat": 32.8696714,
+"lon": 10.3818314,
+"tags": {
+"name": "Ksar Ouled Dabbab",
+"name:ar": "قصر أولاد دباب",
+"tourism": "hotel",
+"website": "https://www.facebook.com/ksar.ouled.debbab",
+"phone": "+216 92 090 827",
+"addr:city": "قصر أولاد دباب"
+}
+},
+{
+"osm": "node/9833865820",
+"lat": 33.8769504,
+"lon": 10.8588496,
+"tags": {
+"name": "Dar Lola",
+"tourism": "hotel",
+"website": "https://darlola.tn/",
+"phone": "+216 24 915 814",
+"addr:street": "Rue Mohamed Ferjani",
+"addr:housenumber": "14",
+"addr:city": "Houmt Souk"
+}
+},
+{
+"osm": "node/9877058218",
+"lat": 36.8807193,
+"lon": 10.3283138,
+"tags": {
+"name": "دار الكيف",
+"name:en": "Dar el Kif",
+"name:ar": "دار الكيف",
+"tourism": "hotel",
+"phone": "+216 22 72 96 76",
+"addr:street": "نهج 2 مارس 1934",
+"addr:housenumber": "18"
+}
+},
+{
+"osm": "way/100081141",
+"lat": 36.7993823,
+"lon": 10.1831641,
+"tags": {
+"name": "فندق أفريقا زوالي",
+"name:ar": "فندق أفريقا زوالي",
+"tourism": "hotel",
+"stars": "5",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "way/100439285",
+"lat": 35.8395618,
+"lon": 10.6317693,
+"tags": {
+"name": "El Hana Beach",
+"tourism": "hotel",
+"stars": "3",
+"website": "https://www.elhana-hotels.com/fr/beach/detail_hb.html",
+"phone": "+216 73 226 076;+216 73 228 818"
+}
+},
+{
+"osm": "way/100439289",
+"lat": 35.8359146,
+"lon": 10.6365109,
+"tags": {
+"name": "Prima Life Karawan",
+"tourism": "hotel",
+"stars": "4",
+"website": "http://www.primalife-hotels.com/fr/index.php?ids=3&idpd=con&id=3&id_left=8",
+"phone": "+216 73 202 177"
+}
+},
+{
+"osm": "way/100439291",
+"lat": 35.8411518,
+"lon": 10.6259667,
+"tags": {
+"name": "Tej Marhaba",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.hotelscombined.fr/Hotel/Tej_Marhaba_Hotel_Sousse.htm",
+"phone": "00207 73 229 800"
+}
+},
+{
+"osm": "way/100439296",
+"lat": 35.8385769,
+"lon": 10.6330863,
+"tags": {
+"name": "Le Printemps",
+"tourism": "hotel",
+"stars": "4",
+"website": "http://www.travelpod.com/hotel/Le_Printemps-Sousse.html"
+}
+},
+{
+"osm": "way/100439304",
+"lat": 35.8352606,
+"lon": 10.6377569,
+"tags": {
+"name": "Justinia",
+"tourism": "hotel",
+"stars": "3",
+"website": "http://www.justinia.com.tn/",
+"phone": "+216 73 211 845"
+}
+},
+{
+"osm": "way/100439307",
+"lat": 35.8364331,
+"lon": 10.6356067,
+"tags": {
+"name": "Abou Nawas Nejma Hotel",
+"tourism": "hotel",
+"stars": "4",
+"website": "http://www.abounawas.com.tn/site/fr/home.php?id_article=1",
+"phone": "+216 73 226 811",
+"addr:city": "سوسة"
+}
+},
+{
+"osm": "way/100904224",
+"lat": 36.9154599,
+"lon": 10.315682,
+"tags": {
+"name": "Le Palace",
+"tourism": "hotel",
+"stars": "5",
+"website": "http://www.lepalace.tn/",
+"phone": "+216 71 912 000",
+"addr:street": "BP 86",
+"addr:city": "La Marsa, Les Côtes de Carthage",
+"addr:country": "TN"
+}
+},
+{
+"osm": "way/101404947",
+"lat": 36.8998586,
+"lon": 10.1162418,
+"tags": {
+"name": "Néopole",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/101839993",
+"lat": 36.8305509,
+"lon": 10.230014,
+"tags": {
+"name": "Lake of tunis",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/104217111",
+"lat": 35.894722,
+"lon": 10.5930241,
+"tags": {
+"name": "Hôtel Kanta",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.hotel-kanta.com/francais/hotel/presentation.htm",
+"phone": "+216 73 348 666",
+"addr:city": "سوسة"
+}
+},
+{
+"osm": "way/104217112",
+"lat": 35.8884051,
+"lon": 10.5952284,
+"tags": {
+"name": "Houria Palace",
+"tourism": "hotel",
+"stars": "4",
+"phone": "+216 73 348 250"
+}
+},
+{
+"osm": "way/104217120",
+"lat": 35.8964812,
+"lon": 10.5938374,
+"tags": {
+"name": "Marhaba Palace",
+"tourism": "hotel",
+"stars": "4",
+"website": "http://marhabahotels.com.tn",
+"phone": "+216 73 347 076",
+"addr:city": "سوسة"
+}
+},
+{
+"osm": "way/104217122",
+"lat": 35.8955711,
+"lon": 10.5967097,
+"tags": {
+"name": "Mediterranean Dreams Miramar",
+"tourism": "hotel",
+"stars": "3",
+"website": "http://medwebdesignbooking.com/allbooking/Medi/Fr/Home.htm",
+"phone": "+212 73 246 888"
+}
+},
+{
+"osm": "way/104217124",
+"lat": 35.8981339,
+"lon": 10.5924109,
+"tags": {
+"name": "Hôtel Concorde Green Park",
+"tourism": "hotel",
+"stars": "5",
+"phone": "+216 73 348 677"
+}
+},
+{
+"osm": "way/104217134",
+"lat": 35.8900006,
+"lon": 10.5982796,
+"tags": {
+"name": "Hasdrubal Thalassa & Spa Port El Kantaoui",
+"tourism": "hotel",
+"stars": "4",
+"website": "http://maps.google.fr/maps?hl=fr&q=sousse%20tunisie&wrapid=tlif129810578265611&um=1&ie=UTF-8&sa=N&tab=wl",
+"phone": "+216 73 348 944"
+}
+},
+{
+"osm": "way/104217142",
+"lat": 35.8895145,
+"lon": 10.5933622,
+"tags": {
+"name": "Hôtel Golf Residence",
+"tourism": "hotel",
+"phone": "+216 73 348 833"
+}
+},
+{
+"osm": "way/104217145",
+"lat": 35.8915228,
+"lon": 10.5976341,
+"tags": {
+"name": "Hannibal palace",
+"tourism": "hotel",
+"stars": "4"
+}
+},
+{
+"osm": "way/104343355",
+"lat": 36.830563,
+"lon": 10.1611735,
+"tags": {
+"name": "فندق شيراتون",
+"name:en": "Sheraton Hotel",
+"name:ar": "فندق شيراتون",
+"tourism": "hotel",
+"stars": "5",
+"addr:street": "شارع جامعة الدول العربية",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "way/104499643",
+"lat": 35.8848629,
+"lon": 10.5991509,
+"tags": {
+"name": "Caruso Palace Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/104691698",
+"lat": 35.8961585,
+"lon": 10.5964028,
+"tags": {
+"name": "Mediterranean Dreams Miramar",
+"tourism": "hotel",
+"stars": "3",
+"website": "http://medwebdesignbooking.com/allbooking/Medi/Fr/Home.htm",
+"phone": "+212 73 24 68 88"
+}
+},
+{
+"osm": "way/105896475",
+"lat": 35.8874722,
+"lon": 10.5971769,
+"tags": {
+"name": "Hôtel El Kantaoui Center",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1064045399",
+"lat": 32.9916901,
+"lon": 10.4626431,
+"tags": {
+"name": "نزل الريان",
+"name:ar": "نزل الريان",
+"tourism": "hotel",
+"website": "http://hotelalrayen.tn/",
+"phone": "+216 75 870 097",
+"addr:street": "الطريق الوطنية مدنين - الذهيبة",
+"addr:housenumber": "3263",
+"addr:city": "تطاوين"
+}
+},
+{
+"osm": "way/1064052353",
+"lat": 32.9606069,
+"lon": 10.4732734,
+"tags": {
+"name": "نزل اميلكار",
+"tourism": "hotel",
+"website": "contact@hotelamilcar.tn",
+"phone": "+216 75 846 222",
+"addr:street": "cite elmahrjen",
+"addr:housenumber": "3234",
+"addr:city": "تطاوين"
+}
+},
+{
+"osm": "way/1064064824",
+"lat": 32.9423981,
+"lon": 10.3753772,
+"tags": {
+"name": "نزل دقيانوس",
+"name:ar": "نزل دقيانوس",
+"tourism": "hotel",
+"website": "dakyanus@gnet.tn",
+"phone": "+216 75 832 199"
+}
+},
+{
+"osm": "way/1064321327",
+"lat": 32.9272466,
+"lon": 10.4463286,
+"tags": {
+"name": "نزل الغزال",
+"name:ar": "نزل الغزال",
+"tourism": "hotel",
+"stars": "3",
+"addr:city": "تطاوين"
+}
+},
+{
+"osm": "way/106793343",
+"lat": 35.8489011,
+"lon": 10.6201049,
+"tags": {
+"name": "Jaz Tour Khalef",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.marhabahotels.tn/",
+"phone": "+216 73 347 076",
+"addr:city": "سوسة"
+}
+},
+{
+"osm": "way/108028069",
+"lat": 35.8674766,
+"lon": 10.6106015,
+"tags": {
+"name": "Hôtel El Menchia",
+"tourism": "hotel",
+"website": "https://hotelelmenchia.com",
+"phone": "+21673325779"
+}
+},
+{
+"osm": "way/108030215",
+"lat": 35.8590661,
+"lon": 10.6167242,
+"tags": {
+"name": "Hôtel Marhaba Salem Resort",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.marhabahotels.tn/",
+"phone": "+216 73 240 966"
+}
+},
+{
+"osm": "way/108030216",
+"lat": 35.8619167,
+"lon": 10.6149615,
+"tags": {
+"name": "lti Thalassa Sousse Resort & Aquapark",
+"tourism": "hotel",
+"stars": "4",
+"website": "http://www.lti.de/hotel/tunesien/lti-thalassa-sousse-resort-aquapark",
+"phone": "+216 73 275 355"
+}
+},
+{
+"osm": "way/108030217",
+"lat": 35.8569103,
+"lon": 10.6178491,
+"tags": {
+"name": "TUI BLUE Scheherazade",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/108030218",
+"lat": 35.8620259,
+"lon": 10.6125739,
+"tags": {
+"name": "Hôtel Jinene Resort",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/108030219",
+"lat": 35.8604337,
+"lon": 10.6158921,
+"tags": {
+"name": "Hôtel Orient Palace",
+"tourism": "hotel",
+"stars": "5",
+"website": "https://orientpalace-hotel.com/",
+"phone": "+216 73 242 888"
+}
+},
+{
+"osm": "way/108142798",
+"lat": 35.8628116,
+"lon": 10.6126869,
+"tags": {
+"name": "Hôtel Royal Jinene",
+"tourism": "hotel",
+"stars": "4"
+}
+},
+{
+"osm": "way/1084471752",
+"lat": 33.7926482,
+"lon": 11.0469213,
+"tags": {
+"name": "Dar Lagune",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "way/108689198",
+"lat": 36.8176086,
+"lon": 10.1837968,
+"tags": {
+"name": "فندق الدار البيضاء",
+"name:ar": "فندق الدار البيضاء",
+"tourism": "hotel",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "way/108888197",
+"lat": 35.866894,
+"lon": 10.6106964,
+"tags": {
+"name": "Dreams Beach",
+"tourism": "hotel",
+"stars": "3",
+"addr:city": "سوسة"
+}
+},
+{
+"osm": "way/110347315",
+"lat": 36.815145,
+"lon": 10.1858206,
+"tags": {
+"name": "نزل الحديقة",
+"name:ar": "نزل الحديقة",
+"tourism": "hotel",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "way/110538813",
+"lat": 36.8136632,
+"lon": 10.1738305,
+"tags": {
+"name": "Golden Tulip El Mechtel",
+"name:en": "فندق جولدن تيوليب المشتل",
+"tourism": "hotel",
+"stars": "5",
+"addr:street": "Avenue Ouled Haffouz"
+}
+},
+{
+"osm": "way/110566776",
+"lat": 35.8429611,
+"lon": 10.6262246,
+"tags": {
+"name": "Mövenpick Resort & Marine Spa",
+"tourism": "hotel",
+"stars": "5"
+}
+},
+{
+"osm": "way/110751308",
+"lat": 35.8680161,
+"lon": 10.605183,
+"tags": {
+"name": "Hôtel Cleopatra",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1110916531",
+"lat": 34.6535898,
+"lon": 10.9760017,
+"tags": {
+"name": "Residence Cap 2",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1110916532",
+"lat": 34.6539863,
+"lon": 10.975233,
+"tags": {
+"name": "Residence",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1110916533",
+"lat": 34.6545782,
+"lon": 10.9745245,
+"tags": {
+"name": "Residence Cap",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/111316857",
+"lat": 35.8540573,
+"lon": 10.6186807,
+"tags": {
+"name": "Hôtel Hill Diar",
+"tourism": "hotel",
+"stars": "3"
+}
+},
+{
+"osm": "way/1121263391",
+"lat": 35.5346803,
+"lon": 11.0333387,
+"tags": {
+"name": "Hôtel Les Princes",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1121263392",
+"lat": 35.5402288,
+"lon": 11.0320733,
+"tags": {
+"name": "Mahdia Palace Thalasso",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1121263393",
+"lat": 35.5363388,
+"lon": 11.0322797,
+"tags": {
+"name": "Hôtel Nour Palace Resort & Thalasso",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1121302426",
+"lat": 35.5330692,
+"lon": 11.0312518,
+"tags": {
+"name": "Hôtel Dimess",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1121354563",
+"lat": 35.5131884,
+"lon": 11.0492226,
+"tags": {
+"name": "Iberostar Royal El Mansour",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1121354567",
+"lat": 35.5122313,
+"lon": 11.0515773,
+"tags": {
+"name": "Hôtel Houria House",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1136586939",
+"lat": 37.2187031,
+"lon": 9.2223047,
+"tags": {
+"name": "Auberge Le Pirate",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "way/118276771",
+"lat": 35.902381,
+"lon": 10.5885787,
+"tags": {
+"name": "Iberostar Selection Diar Al Andalous",
+"tourism": "hotel",
+"stars": "5",
+"website": "https://www.iberostar.com/en/hotels/sousse/iberostar-diar-el-andalous/",
+"phone": "+216 73 246 200",
+"addr:street": "Port El Kantaoui",
+"addr:housenumber": "40",
+"addr:city": "Sousse"
+}
+},
+{
+"osm": "way/118276772",
+"lat": 35.9012406,
+"lon": 10.5885167,
+"tags": {
+"name": "Hôtel Seabel Alhambra",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/118276773",
+"lat": 35.9121253,
+"lon": 10.5775125,
+"tags": {
+"name": "Hôtel Soviva Resort",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/118276776",
+"lat": 35.9064586,
+"lon": 10.5829986,
+"tags": {
+"name": "El-Mouradi Club Kantaoui",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1196468346",
+"lat": 36.4006283,
+"lon": 10.5772647,
+"tags": {
+"name": "The Orangers Beach Resort & Bungalows",
+"tourism": "hotel",
+"website": "https://orangershotel.com/",
+"phone": "+216 72 280 987"
+}
+},
+{
+"osm": "way/121863401",
+"lat": 36.3732258,
+"lon": 10.5410799,
+"tags": {
+"name": "Laico Hammamet Hotel",
+"tourism": "hotel",
+"stars": "5",
+"website": "http://www.laicohotels.com/en/hotel/tunisia/hammamet/laico-hammamet.html",
+"phone": "+216 72 240 666"
+}
+},
+{
+"osm": "way/123224325",
+"lat": 36.7129432,
+"lon": 10.4143672,
+"tags": {
+"name": "Caribbean World Borj Cedria",
+"tourism": "hotel",
+"stars": "4",
+"website": "http://www.caribbeanworld.com.tn/"
+}
+},
+{
+"osm": "way/123224328",
+"lat": 36.715906,
+"lon": 10.4193624,
+"tags": {
+"name": "Hôtel Medi Sea",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/123224332",
+"lat": 36.7123266,
+"lon": 10.4109442,
+"tags": {
+"name": "Hôtel Salwa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1247719028",
+"lat": 35.7808443,
+"lon": 10.8138831,
+"tags": {
+"name": "Duplex pied dans l'eau",
+"tourism": "hotel",
+"phone": "+216 21 185 121",
+"addr:street": "route de la falaise",
+"addr:housenumber": "254",
+"addr:city": "monastir"
+}
+},
+{
+"osm": "way/127670824",
+"lat": 32.9136814,
+"lon": 10.4168013,
+"tags": {
+"name": "Hôtel Sangho",
+"name:en": "Hotel Sangho",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/128232821",
+"lat": 36.9205317,
+"lon": 10.2947712,
+"tags": {
+"name": "Four Seasons Hotel Tunis",
+"tourism": "hotel",
+"website": "https://www.fourseasons.com/tunis/",
+"phone": "+216 31 260 000"
+}
+},
+{
+"osm": "way/128401806",
+"lat": 35.7677844,
+"lon": 10.7622685,
+"tags": {
+"name": "لا لونا",
+"name:en": "la Luna",
+"name:ar": "لا لونا",
+"tourism": "hotel",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/128935516",
+"lat": 36.4059568,
+"lon": 10.6453839,
+"tags": {
+"name": "Tui blue Palm Beach Hammamet",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.tui-blue.com/en/en/hotels/tui-blue-palm-beach-hammamet/",
+"phone": "+216 72280333",
+"addr:street": "TUI BLUE Palm Beach Hammamet Zone Touristique"
+}
+},
+{
+"osm": "way/128935517",
+"lat": 36.4042192,
+"lon": 10.6425867,
+"tags": {
+"name": "Hôtel Aziza Thalasso Golf",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.hotelaziza.com/",
+"phone": "+216 72 283 666"
+}
+},
+{
+"osm": "way/128935518",
+"lat": 36.4076968,
+"lon": 10.6444873,
+"tags": {
+"name": "Hôtel Dalia",
+"tourism": "hotel",
+"stars": "3"
+}
+},
+{
+"osm": "way/128935519",
+"lat": 36.4050579,
+"lon": 10.6478363,
+"tags": {
+"name": "السلطان",
+"name:ar": "السلطان",
+"tourism": "hotel",
+"stars": "4",
+"website": "http://www.lesultan.com/",
+"phone": "+216 72 280 588"
+}
+},
+{
+"osm": "way/128935520",
+"lat": 36.405388,
+"lon": 10.6434853,
+"tags": {
+"name": "Hôtel Mediterranée Thalasso Golf",
+"tourism": "hotel",
+"stars": "3",
+"website": "http://www.hotel-mediterranee-tunisia.com/",
+"phone": "+216 72 280 433"
+}
+},
+{
+"osm": "way/128935521",
+"lat": 36.4043508,
+"lon": 10.6489903,
+"tags": {
+"name": "La Badira",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/128935523",
+"lat": 36.4062277,
+"lon": 10.6421182,
+"tags": {
+"name": "L'ARABESK Hôtel",
+"tourism": "hotel",
+"stars": "3",
+"website": "https://www.hotelaziza.com/"
+}
+},
+{
+"osm": "way/128935664",
+"lat": 36.4046819,
+"lon": 10.6433026,
+"tags": {
+"name": "SENTIDO Aziza Beach",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/128935715",
+"lat": 36.4053243,
+"lon": 10.6440625,
+"tags": {
+"name": "Hammamet Hotel Viertel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/129273827",
+"lat": 36.9501126,
+"lon": 8.7778914,
+"tags": {
+"name": "فندق أبو نواس نادي المنتزه",
+"name:en": "Hotel Abu Nawas Muntazah Club",
+"name:ar": "فندق أبو نواس نادي المنتزه",
+"tourism": "hotel",
+"stars": "5",
+"website": "http://www.abounawas.com.tn/",
+"phone": "+216 78 673 532;+216 78 673 508",
+"addr:city": "طبرقة"
+}
+},
+{
+"osm": "way/129273828",
+"lat": 36.9506099,
+"lon": 8.7748082,
+"tags": {
+"name": "فندق دار إسماعيل",
+"name:en": "Hotel Dar Ismail",
+"name:ar": "فندق دار إسماعيل",
+"tourism": "hotel",
+"stars": "5",
+"website": "http://www.darismailhotels.com/",
+"phone": "+216 78 670 188",
+"addr:city": "طبرقة"
+}
+},
+{
+"osm": "way/129273829",
+"lat": 36.9522733,
+"lon": 8.7827133,
+"tags": {
+"name": "فندق المهاري طبرقة",
+"name:en": "Mehari Hotel Tabarka",
+"name:ar": "فندق المهاري طبرقة",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.goldenyasmin.com/mehari-tabarka/",
+"phone": "+216 78 670 184",
+"addr:city": "طبرقة"
+}
+},
+{
+"osm": "way/129273830",
+"lat": 36.9512155,
+"lon": 8.7904642,
+"tags": {
+"name": "فندق رويال غولف",
+"name:en": "Royal Golf Hotel",
+"name:ar": "فندق رويال غولف",
+"tourism": "hotel",
+"stars": "4",
+"website": "http://www.royal-golf-tunisia.com/",
+"phone": "+216 78 673 899",
+"addr:city": "طبرقة"
+}
+},
+{
+"osm": "way/129280980",
+"lat": 36.9540815,
+"lon": 8.7903775,
+"tags": {
+"name": "نزل شاطئ الصولجان",
+"name:en": "Golf Beach Hotel",
+"name:ar": "نزل شاطئ الصولجان",
+"tourism": "hotel",
+"stars": "3",
+"addr:city": "طبرقة"
+}
+},
+{
+"osm": "way/129280981",
+"lat": 36.952488,
+"lon": 8.7865353,
+"tags": {
+"name": "فندق ياديس مرجان",
+"name:en": "Hotel Yadis Morjane",
+"name:ar": "فندق ياديس مرجان",
+"tourism": "hotel",
+"stars": "3",
+"website": "https://www.yadis.com/",
+"phone": "+216 78 673 107;+216 78 673 411",
+"addr:city": "طبرقة"
+}
+},
+{
+"osm": "way/129280982",
+"lat": 36.9549773,
+"lon": 8.7922307,
+"tags": {
+"name": "فندق لا سيغال طبرقة",
+"name:en": "La Cigale Hotel Tabarka",
+"name:ar": "فندق لا سيغال طبرقة",
+"tourism": "hotel",
+"stars": "5",
+"website": "http://www.sentidohotels.com/",
+"addr:city": "طبرقة"
+}
+},
+{
+"osm": "way/129280983",
+"lat": 36.9589336,
+"lon": 8.8018643,
+"tags": {
+"name": "فندق ثابراكا",
+"name:en": "Thabraca Hotel",
+"name:ar": "فندق ثابراكا",
+"tourism": "hotel",
+"stars": "4",
+"addr:city": "طبرقة"
+}
+},
+{
+"osm": "way/130568383",
+"lat": 36.4254914,
+"lon": 10.6768257,
+"tags": {
+"name": "Magic Life Manar",
+"tourism": "hotel",
+"stars": "5"
+}
+},
+{
+"osm": "way/131992428",
+"lat": 36.1686573,
+"lon": 8.7309381,
+"tags": {
+"name": "Hôtel Khlil",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1329793238",
+"lat": 35.9648274,
+"lon": 10.5373425,
+"tags": {
+"name": "فندق بست بيتش",
+"name:en": "Best Beach Hotel",
+"name:ar": "فندق بست بيتش",
+"tourism": "hotel",
+"website": "https://www.hotelbestbeach.com",
+"phone": "+216 57 092 438",
+"addr:street": "الطريق السياحي 814",
+"addr:city": "أكودة"
+}
+},
+{
+"osm": "way/1329793240",
+"lat": 35.9533652,
+"lon": 10.54448,
+"tags": {
+"name": "Sol Palmeras",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/137049889",
+"lat": 35.9078853,
+"lon": 10.5555447,
+"tags": {
+"name": "Hôtel Rym City",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1382231669",
+"lat": 35.2465893,
+"lon": 9.1112511,
+"tags": {
+"name": "Hotel Byzacene",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/138715862",
+"lat": 36.8150891,
+"lon": 10.185843,
+"tags": {
+"name": "نزل الحديقة",
+"name:ar": "نزل الحديقة",
+"tourism": "hotel",
+"stars": "3",
+"contact:website": "http://www.hotelduparc.com.tn/",
+"phone": "+216 71 903 022"
+}
+},
+{
+"osm": "way/138715884",
+"lat": 36.8114799,
+"lon": 10.1838558,
+"tags": {
+"name": "فندق إيبيس تونس",
+"name:en": "Hotel ibis Tunis",
+"name:ar": "فندق إيبيس تونس",
+"tourism": "hotel",
+"stars": "3",
+"website": "https://all.accor.com/hotel/6144/index.en.shtml",
+"phone": "+216 71 830 300",
+"addr:street": "نهج سوريا",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "way/1391798139",
+"lat": 36.8626324,
+"lon": 10.1602096,
+"tags": {
+"name": "Hôtel Penthouse",
+"name:en": "The Penthouse Suites Hotel",
+"tourism": "hotel",
+"website": "https://www.thepenthouse.tn/fr/#home",
+"phone": "+216 71811535",
+"addr:street": "Rue Medina Radhoua",
+"addr:city": "النصر 2"
+}
+},
+{
+"osm": "way/1394555220",
+"lat": 36.36133,
+"lon": 10.5333822,
+"tags": {
+"name": "Iberostar Waves Averroes",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.iberostar.com/en/hotels/hammamet/iberostar-averroes/",
+"phone": "+216 72 240 400",
+"addr:city": "Hammamet"
+}
+},
+{
+"osm": "way/141257763",
+"lat": 35.8397497,
+"lon": 10.6242361,
+"tags": {
+"name": "Kaiser",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1428425745",
+"lat": 34.4754577,
+"lon": 9.6661972,
+"tags": {
+"name": "حوش بوهدمة",
+"name:ar": "حوش بوهدمة",
+"tourism": "hostel",
+"website": "https://www.biorecbouhedma.com/"
+}
+},
+{
+"osm": "way/142843370",
+"lat": 36.8156946,
+"lon": 10.3055374,
+"tags": {
+"name": "فندق ليدو",
+"name:ar": "فندق ليدو",
+"tourism": "hotel",
+"stars": "3",
+"website": "http://www.hotellido.com.tn/",
+"phone": "+216 71 738 045",
+"addr:street": "نهج علي باشا",
+"addr:housenumber": "20",
+"addr:city": "حلق الوادي",
+"addr:country": "TN"
+}
+},
+{
+"osm": "way/1429417634",
+"lat": 36.8473743,
+"lon": 10.2010628,
+"tags": {
+"name": "MARRIOTT",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1430352398",
+"lat": 36.9630158,
+"lon": 8.7468131,
+"tags": {
+"name": "Couleurs méditerranée",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "way/1430352399",
+"lat": 36.9632526,
+"lon": 8.7466792,
+"tags": {
+"name": "Dar Houda",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "way/1430352403",
+"lat": 36.9542166,
+"lon": 8.757433,
+"tags": {
+"name": "Hôtel Novelty",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1431680004",
+"lat": 36.739877,
+"lon": 8.6796962,
+"tags": {
+"name": "Hôtel La Forêt",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/144788711",
+"lat": 36.8773033,
+"lon": 10.3431115,
+"tags": {
+"name": "Hôtel Sidi Bou Said",
+"tourism": "hotel",
+"stars": "3"
+}
+},
+{
+"osm": "way/1466624801",
+"lat": 33.8234579,
+"lon": 11.054115,
+"tags": {
+"name": "Robinson Club Djerba Bahiya",
+"tourism": "hotel",
+"stars": "4",
+"contact:website": "https://www.tui.com/hotels/robinson-djerba-bahiya-69496/hotelinformation/",
+"contact:phone": "+216 75745500",
+"addr:street": "Zone Touristique Ennadhour",
+"addr:city": "Midoun",
+"addr:country": "TN"
+}
+},
+{
+"osm": "way/151118546",
+"lat": 36.8743811,
+"lon": 10.2429233,
+"tags": {
+"name": "Maison des Jeunes de la Soukra",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/151299738",
+"lat": 36.8711775,
+"lon": 10.349525,
+"tags": {
+"name": "Hôtel Dar Saïd",
+"tourism": "hotel",
+"stars": "3",
+"website": "https://www.darsaid.com.tn/",
+"phone": "+216 71 729 666",
+"addr:street": "Rue Toumi",
+"addr:city": "Sidi Bou Said",
+"addr:country": "TN"
+}
+},
+{
+"osm": "way/153244195",
+"lat": 36.8376241,
+"lon": 11.1084908,
+"tags": {
+"name": "بالمارينا",
+"name:ar": "بالمارينا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159748797",
+"lat": 36.3781172,
+"lon": 10.5461657,
+"tags": {
+"name": "Occidental Marco Polo",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.concorde-tunisia.com/"
+}
+},
+{
+"osm": "way/159748800",
+"lat": 36.3813196,
+"lon": 10.5448212,
+"tags": {
+"name": "Hôtel Imperial Park",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159748802",
+"lat": 36.3768928,
+"lon": 10.5416409,
+"tags": {
+"name": "Hôtel Marina Palace",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159748805",
+"lat": 36.3777147,
+"lon": 10.5425791,
+"tags": {
+"name": "Hôtel Houda Yasmine",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159748807",
+"lat": 36.378847,
+"lon": 10.5434846,
+"tags": {
+"name": "The Russelior Hotel & Spa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159748845",
+"lat": 36.3761144,
+"lon": 10.54111,
+"tags": {
+"name": "Hôtel Neptune",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758139",
+"lat": 36.3549674,
+"lon": 10.5277663,
+"tags": {
+"name": "Hasdrubal Thalassa And Spa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758140",
+"lat": 36.3708628,
+"lon": 10.5374519,
+"tags": {
+"name": "Hôtel Bravo Hammamet",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758141",
+"lat": 36.3618273,
+"lon": 10.5306981,
+"tags": {
+"name": "Hôtel Basen Bahia Beach",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758142",
+"lat": 36.3675634,
+"lon": 10.5371502,
+"tags": {
+"name": "Hôtel El Mouradi El Menzah",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758143",
+"lat": 36.360197,
+"lon": 10.5289002,
+"tags": {
+"name": "Hôtel El Olf Las Palmas",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758144",
+"lat": 36.3624548,
+"lon": 10.5294997,
+"tags": {
+"name": "Hôtel Excel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758145",
+"lat": 36.3740637,
+"lon": 10.5397733,
+"tags": {
+"name": "Hôtel Green Golf",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758147",
+"lat": 36.3627401,
+"lon": 10.5305455,
+"tags": {
+"name": "Hôtel Majesty Golf",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758148",
+"lat": 36.3571904,
+"lon": 10.5294525,
+"tags": {
+"name": "Vincci Marillia",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758149",
+"lat": 36.3556144,
+"lon": 10.5261534,
+"tags": {
+"name": "Alhambra Thalasso Hammamet",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758150",
+"lat": 36.3606042,
+"lon": 10.5301549,
+"tags": {
+"name": "Hôtel Mechmoum",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758152",
+"lat": 36.3642795,
+"lon": 10.5348162,
+"tags": {
+"name": "Hôtel Safa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758153",
+"lat": 36.3635358,
+"lon": 10.5341787,
+"tags": {
+"name": "Hôtel Mahari",
+"tourism": "hotel",
+"stars": "5",
+"website": "https://www.goldenyasmin.com/fr/residence-mehari-hammamet/",
+"phone": "+216 72 241 900",
+"addr:street": "Mehari Hammamet BP 119",
+"addr:city": "Hammamet"
+}
+},
+{
+"osm": "way/159758154",
+"lat": 36.3655619,
+"lon": 10.5357562,
+"tags": {
+"name": "Hôtel Sofitel Saphir Palace",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758156",
+"lat": 36.3734021,
+"lon": 10.5387837,
+"tags": {
+"name": "Hôtel Shell Beach",
+"tourism": "hotel",
+"stars": "4"
+}
+},
+{
+"osm": "way/159758157",
+"lat": 36.3710713,
+"lon": 10.5397762,
+"tags": {
+"name": "Hôtel Lella Baya",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758160",
+"lat": 36.3688535,
+"lon": 10.5385238,
+"tags": {
+"name": "Hôtel Yasmine Beach",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758162",
+"lat": 36.3631024,
+"lon": 10.5316069,
+"tags": {
+"name": "Hôtel Zodiac",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758175",
+"lat": 36.372354,
+"lon": 10.5380554,
+"tags": {
+"name": "Hôtel Chich Khan",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758176",
+"lat": 36.3696669,
+"lon": 10.5388469,
+"tags": {
+"name": "Hôtel Solaria & Thalasso",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758177",
+"lat": 36.3632967,
+"lon": 10.5333989,
+"tags": {
+"name": "Majesty Golf Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758178",
+"lat": 36.3700842,
+"lon": 10.5360066,
+"tags": {
+"name": "Medence Hotel Sandra",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758179",
+"lat": 36.3644002,
+"lon": 10.531728,
+"tags": {
+"name": "Hôtel Vincci Flora Park",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758180",
+"lat": 36.3599984,
+"lon": 10.5318801,
+"tags": {
+"name": "Hotel Royal Tulip Taj Sultan",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758242",
+"lat": 36.3576196,
+"lon": 10.5269289,
+"tags": {
+"name": "Hôtel Lynda",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758246",
+"lat": 36.3566322,
+"lon": 10.5266609,
+"tags": {
+"name": "Hôtel Cypres",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758254",
+"lat": 36.3718362,
+"lon": 10.5405127,
+"tags": {
+"name": "L'Atrium",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758255",
+"lat": 36.3652662,
+"lon": 10.5320214,
+"tags": {
+"name": "Dar Zakaria",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758937",
+"lat": 36.3842529,
+"lon": 10.5499609,
+"tags": {
+"name": "Hôtel Mirage Beach Club",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/159758938",
+"lat": 36.3848306,
+"lon": 10.5528916,
+"tags": {
+"name": "Hôtel Eldorador Salammbô en Menzels",
+"tourism": "hotel",
+"stars": "3"
+}
+},
+{
+"osm": "way/159758939",
+"lat": 36.3859712,
+"lon": 10.5537545,
+"tags": {
+"name": "TUI SENSIMAR OCEANA RESORT AND SPA",
+"tourism": "hotel",
+"stars": "5"
+}
+},
+{
+"osm": "way/159758940",
+"lat": 36.387628,
+"lon": 10.5530659,
+"tags": {
+"name": "Thalassa Shalimar Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/171961101",
+"lat": 36.8001161,
+"lon": 10.1807801,
+"tags": {
+"name": "فندق الهناء تونس الدولي",
+"name:ar": "فندق الهناء تونس الدولي",
+"tourism": "hotel",
+"addr:street": "شارع الحبيب بورقيبة",
+"addr:housenumber": "49"
+}
+},
+{
+"osm": "way/173537566",
+"lat": 36.3585358,
+"lon": 10.5309562,
+"tags": {
+"name": "TUI Magic Life Africana",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/177597817",
+"lat": 36.7228092,
+"lon": 10.4443443,
+"tags": {
+"name": "فندق سوليمار",
+"name:ar": "فندق سوليمار",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/179317368",
+"lat": 36.38506,
+"lon": 10.5495348,
+"tags": {
+"name": "Iberostar Selection Mirage Hammamet",
+"tourism": "hotel",
+"website": "https://www.iberostar.com/eu/hotels/hammamet/iberostar-selection-mirage-hammamet/",
+"addr:street": "Avenue Bettino Craxi",
+"addr:city": "Yasmine Hammamet"
+}
+},
+{
+"osm": "way/182523823",
+"lat": 36.8334465,
+"lon": 10.2364493,
+"tags": {
+"name": "Hôtel Concorde",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/186982423",
+"lat": 32.9168391,
+"lon": 10.4146837,
+"tags": {
+"name": "Hôtel Mabrouk",
+"name:en": "Hotel Mabrouk",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/188832644",
+"lat": 34.5245469,
+"lon": 10.5062022,
+"tags": {
+"name": "Tamaris Hotel Mahrès",
+"tourism": "hotel",
+"website": "https://www.tamarishotel.com/",
+"phone": "+216 74 290 950",
+"addr:street": "شارع الحبيب بورقيبة",
+"addr:city": "Mahares"
+}
+},
+{
+"osm": "way/192160934",
+"lat": 36.4271823,
+"lon": 10.6824998,
+"tags": {
+"name": "Delfino Beach Resort & Spa",
+"tourism": "hotel",
+"website": "http://www.aldiana.de/clubanlagen/tunesien.html",
+"phone": "+216 72 285 400"
+}
+},
+{
+"osm": "way/194937978",
+"lat": 36.8474613,
+"lon": 10.276192,
+"tags": {
+"name": "كوراي سويت",
+"name:en": "Le Corail Suites",
+"name:ar": "كوراي سويت",
+"tourism": "hotel",
+"addr:street": "نهج ورقة القيقب",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "way/203037099",
+"lat": 36.811501,
+"lon": 10.1840692,
+"tags": {
+"name": "Hôtel Novotel Tunis Mohamed V",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://all.accor.com/hotel/6145/index.en.shtml",
+"phone": "+216 71 830 500",
+"addr:street": "Avenue Mohamed V",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "way/205001221",
+"lat": 33.4340848,
+"lon": 9.0165316,
+"tags": {
+"name:en": "Hotel El Mouradi Douz",
+"tourism": "hotel",
+"stars": "4",
+"website": "http://www.elmouradi.com/",
+"phone": "+216 75 470 303",
+"addr:street": "Zone Touristique",
+"addr:city": "Douz"
+}
+},
+{
+"osm": "way/205001222",
+"lat": 33.4338762,
+"lon": 9.0208047,
+"tags": {
+"name": "Hotel Mehari",
+"name:en": "Hotel Mehari",
+"tourism": "hotel",
+"stars": "3",
+"website": "https://www.goldenyasmin.com/mehari-douz/",
+"phone": "+216 75 471 088",
+"addr:street": "Zone Touristique",
+"addr:city": "Douz"
+}
+},
+{
+"osm": "way/205001223",
+"lat": 33.4363919,
+"lon": 9.015773,
+"tags": {
+"name:en": "Hotel Sun Palm Douz",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.goldenyasmin.com/sun-palm/",
+"phone": "+216 75 470 123",
+"addr:street": "Zone Touristique",
+"addr:city": "Douz"
+}
+},
+{
+"osm": "way/205001225",
+"lat": 33.4348233,
+"lon": 9.020303,
+"tags": {
+"name": "Sahara Douz",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.saharadouz.com/",
+"phone": "+216 75 470 864;+216 75 470 865",
+"addr:street": "Zone Touristique",
+"addr:city": "Douz"
+}
+},
+{
+"osm": "way/205747410",
+"lat": 36.8070796,
+"lon": 10.1812806,
+"tags": {
+"name": "Hôtel Le Passage",
+"tourism": "hotel",
+"stars": "2",
+"phone": "+216 71 335 855",
+"addr:street": "Avenue Jean Jaurès",
+"addr:housenumber": "68",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "way/207799040",
+"lat": 37.0545216,
+"lon": 10.9844997,
+"tags": {
+"name": "دار الضيافة قصر آدار",
+"name:ar": "دار الضيافة قصر آدار",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/208190133",
+"lat": 36.8565235,
+"lon": 11.1259233,
+"tags": {
+"name": "Cap-Bon Kelibia Beach Hotel & Spa",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.going.it/struttura-tunisi-kelibia.cfm"
+}
+},
+{
+"osm": "way/208190176",
+"lat": 36.8509231,
+"lon": 11.1235134,
+"tags": {
+"name": "ROYAL SON BOU",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/208198972",
+"lat": 36.8398485,
+"lon": 11.1044854,
+"tags": {
+"name": "Hôtel La Belle Étoile",
+"tourism": "hotel",
+"stars": "3",
+"website": "http://www.hotellabelleetoile.com/",
+"phone": "+216 72 274 374;+216 72 275 786;+216 72 275 105",
+"addr:street": "Route de la Plage",
+"addr:housenumber": "93",
+"addr:city": "Kelibia",
+"addr:country": "TN"
+}
+},
+{
+"osm": "way/208630318",
+"lat": 36.9217618,
+"lon": 10.2885062,
+"tags": {
+"name": "فندق المرادي",
+"name:ar": "فندق المرادي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/209043588",
+"lat": 35.8668183,
+"lon": 10.6054246,
+"tags": {
+"name": "Hôtel Riviera",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/209325215",
+"lat": 36.8406989,
+"lon": 10.3221107,
+"tags": {
+"name": "Hôtel Résidence Carthage",
+"tourism": "hotel",
+"stars": "3",
+"phone": "+216 71 731 799",
+"addr:street": "Rue Hannibal",
+"addr:housenumber": "16",
+"addr:city": "Carthage",
+"addr:district": "Salammbôo",
+"addr:country": "TN"
+}
+},
+{
+"osm": "way/209995814",
+"lat": 35.7700252,
+"lon": 10.8405656,
+"tags": {
+"name": "Hôtel Mezri",
+"tourism": "hotel",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/216118037",
+"lat": 36.5595699,
+"lon": 10.8590325,
+"tags": {
+"name": "Africa Jade Thalasso",
+"tourism": "hotel",
+"website": "http://www.africajade.com/",
+"contact:website": "http://www.africajade.com/",
+"addr:city": "Korba",
+"addr:country": "TN"
+}
+},
+{
+"osm": "way/218389260",
+"lat": 36.8169958,
+"lon": 10.5673178,
+"tags": {
+"name": "Station Thermale de Korbous",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/221604575",
+"lat": 35.9268958,
+"lon": 10.566721,
+"tags": {
+"name": "نزل مريم",
+"name:ar": "نزل مريم",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/221649009",
+"lat": 35.7707992,
+"lon": 10.8375484,
+"tags": {
+"name": "Hôtel Monastir Centre",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/225656384",
+"lat": 36.8018945,
+"lon": 10.1873084,
+"tags": {
+"name": "فندق البحيرة",
+"name:ar": "فندق البحيرة",
+"tourism": "hotel",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "way/227755692",
+"lat": 36.4044894,
+"lon": 10.5979184,
+"tags": {
+"name": "Hôtel Sindbad",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/232172373",
+"lat": 36.3900883,
+"lon": 10.5570393,
+"tags": {
+"name": "SplashWorld AQI Venus Beach",
+"tourism": "hotel",
+"phone": "+216 72 227 211",
+"addr:street": "الطريق الوطنية تونس - رأس جدير",
+"addr:city": "Yasmine Hammamet"
+}
+},
+{
+"osm": "way/232172374",
+"lat": 36.3896619,
+"lon": 10.5562873,
+"tags": {
+"name": "SplashWorld AQI Venus Beach",
+"tourism": "hotel",
+"phone": "+216 72 227 211",
+"addr:street": "الطريق الوطنية تونس - رأس جدير",
+"addr:city": "Yasmine Hammamet"
+}
+},
+{
+"osm": "way/237305857",
+"lat": 36.3924632,
+"lon": 10.5555986,
+"tags": {
+"name": "La Couronne Hammamet",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/238304714",
+"lat": 36.4023504,
+"lon": 10.5784889,
+"tags": {
+"name": "Le Hammamet Hotel & Spa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/242297509",
+"lat": 34.6894466,
+"lon": 11.134883,
+"tags": {
+"name": "Hotel Cercina",
+"name:ar": "فندق قرقنة",
+"tourism": "hotel",
+"stars": "2",
+"phone": "+216 74 489 600",
+"addr:street": "ممر قرقنة",
+"addr:city": "سيدي فرج"
+}
+},
+{
+"osm": "way/242297510",
+"lat": 34.6904776,
+"lon": 11.1368525,
+"tags": {
+"name": "Kastil",
+"name:ar": "فندق ومطعم قشتالة",
+"tourism": "hotel",
+"phone": "+216 74 489 884",
+"addr:street": "الطريق السياحية",
+"addr:city": "سيدي فرج"
+}
+},
+{
+"osm": "way/242336867",
+"lat": 34.7033207,
+"lon": 11.2025972,
+"tags": {
+"name": "Hôtel Kerkennah Centre",
+"tourism": "hotel",
+"stars": "1",
+"phone": "+216 74 481 514",
+"addr:city": "Erramla",
+"addr:country": "TN"
+}
+},
+{
+"osm": "way/242545336",
+"lat": 34.6998284,
+"lon": 11.1367942,
+"tags": {
+"name": "Grand Hôtel Kerkennah",
+"name:ar": "فندق لوغراند",
+"tourism": "hotel",
+"stars": "2",
+"phone": "+216 74 489 859",
+"addr:street": "الطريق السياحية",
+"addr:city": "سيدي فرج"
+}
+},
+{
+"osm": "way/242545346",
+"lat": 34.6933048,
+"lon": 11.1367147,
+"tags": {
+"name": "إقامة نادي قرقنة",
+"name:ar": "إقامة نادي قرقنة",
+"tourism": "hotel",
+"website": "https://www.facebook.com/residenceclubkerkenah",
+"addr:street": "الطريق السياحية",
+"addr:city": "سيدي فرج"
+}
+},
+{
+"osm": "way/244636811",
+"lat": 36.4405979,
+"lon": 10.7319197,
+"tags": {
+"name": "Hotel Khayam Garden Beach & Spa Nabeul",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.tripadvisor.fr/Hotel_Review-g317086-d3737374-Reviews-Khayam_Garden_Beach_Resort_and_Spa-Nabeul_Nabeul_Governorate.html"
+}
+},
+{
+"osm": "way/244636812",
+"lat": 36.4429451,
+"lon": 10.7383238,
+"tags": {
+"name": "Les Pyramides Hotel Club & Spa",
+"tourism": "hotel",
+"stars": "3",
+"website": "https://www.tripadvisor.fr/Hotel_Review-g317086-d1098116-Reviews-Les_Pyramides-Nabeul_Nabeul_Governorate.html",
+"phone": "+216 72 285 444"
+}
+},
+{
+"osm": "way/244636813",
+"lat": 36.4445706,
+"lon": 10.737035,
+"tags": {
+"name": "Hôtel Kheops",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.tripadvisor.fr/Hotel_Review-g317086-d1169514-Reviews-Hotel_Kheops-Nabeul_Nabeul_Governorate.html"
+}
+},
+{
+"osm": "way/244714905",
+"lat": 36.4416339,
+"lon": 10.7226001,
+"tags": {
+"name": "Club Med Hammamet",
+"tourism": "hotel",
+"stars": "3"
+}
+},
+{
+"osm": "way/244766485",
+"lat": 36.4164955,
+"lon": 10.6652524,
+"tags": {
+"name": "El Mouradi Beach Hotel",
+"tourism": "hotel",
+"stars": "4",
+"website": "http://www.elmouradi.com/",
+"phone": "+216 72 322 622"
+}
+},
+{
+"osm": "way/244766487",
+"lat": 36.4178363,
+"lon": 10.6656404,
+"tags": {
+"name": "Hôtel Club El Fell",
+"tourism": "hotel",
+"stars": "3",
+"phone": "+216 72 280 744"
+}
+},
+{
+"osm": "way/244766489",
+"lat": 36.4184001,
+"lon": 10.6662255,
+"tags": {
+"name": "Hôtel Royal Nozha",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.hotelroyalnozha.com/",
+"phone": "+216 72 322 800"
+}
+},
+{
+"osm": "way/244766496",
+"lat": 36.4181573,
+"lon": 10.6673997,
+"tags": {
+"name": "Vincci Nozha Beach & Spa",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.vinccihoteles.com/",
+"phone": "+216 72 322 999"
+}
+},
+{
+"osm": "way/244859074",
+"lat": 37.2423535,
+"lon": 10.0833413,
+"tags": {
+"name": "دار فارسة",
+"name:en": "Dar Farisa",
+"name:ar": "دار فارسة",
+"tourism": "guest_house",
+"website": "http://figuesdebarbarie.com/nord-est/ras-jebel/dar-farisa/",
+"phone": "+216 20 004 915"
+}
+},
+{
+"osm": "way/246491735",
+"lat": 33.4608773,
+"lon": 9.0248983,
+"tags": {
+"name": "Murmure de Civilisations",
+"tourism": "guest_house",
+"website": "http://www.mille-et-une-tunisie.com/hebergements/maisons-dhotes/3226-murmure-de-civilisations-douz.html",
+"phone": "+216 75 475 444",
+"addr:street": "Rue des Combattants",
+"addr:housenumber": "17",
+"addr:city": "Douz"
+}
+},
+{
+"osm": "way/246538332",
+"lat": 33.5482943,
+"lon": 9.9495513,
+"tags": {
+"name": "Hôtel Diar El Barbar",
+"name:en": "Diar El Barbar Hotel",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.diarelbarbar.com/",
+"phone": "+216 75 240 074"
+}
+},
+{
+"osm": "way/247289866",
+"lat": 37.2847618,
+"lon": 9.8738666,
+"tags": {
+"name": "Hôtel Bizerta Resort",
+"tourism": "hotel",
+"website": "https://www.bizertaresort.com/",
+"phone": "+216 72 436 966"
+}
+},
+{
+"osm": "way/247557190",
+"lat": 36.8343653,
+"lon": 10.2398655,
+"tags": {
+"name": "نزل أكروبول",
+"name:en": "Hotel Acropole",
+"name:ar": "نزل أكروبول",
+"tourism": "hotel",
+"stars": "4",
+"phone": "+216 71 963 000",
+"addr:street": "Rue Rodrigo Freitas",
+"addr:city": "Tunis-Les Berges du Lac",
+"addr:country": "TN"
+}
+},
+{
+"osm": "way/250685090",
+"lat": 36.8340475,
+"lon": 11.0937203,
+"tags": {
+"name": "Hôtel Mammouneya",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/250688776",
+"lat": 36.8331613,
+"lon": 11.0925364,
+"tags": {
+"name": "Turquoise Beach Club",
+"tourism": "hotel",
+"website": "http://turquoise-beachclub.com/eng/about.html",
+"phone": "+216 72 274 550"
+}
+},
+{
+"osm": "way/250693586",
+"lat": 36.8378101,
+"lon": 11.1076988,
+"tags": {
+"name": "la Florida",
+"tourism": "motel"
+}
+},
+{
+"osm": "way/251432711",
+"lat": 35.7697523,
+"lon": 10.8389899,
+"tags": {
+"name": "فندق الكورنيش",
+"name:ar": "فندق الكورنيش",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/251483532",
+"lat": 35.7725236,
+"lon": 10.8361231,
+"tags": {
+"name": "Hôtel Delphin El Habib",
+"tourism": "hotel",
+"stars": "4",
+"phone": "+216 73 466 750"
+}
+},
+{
+"osm": "way/251624289",
+"lat": 35.7797369,
+"lon": 10.8300775,
+"tags": {
+"name": "hôtel Framissima Regency Monastir",
+"tourism": "hotel",
+"stars": "4",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/251734213",
+"lat": 35.7781853,
+"lon": 10.7891067,
+"tags": {
+"name": "Hôtel Les Palmiers Beach Holiday Village",
+"tourism": "hotel",
+"phone": "+216 73 521 750"
+}
+},
+{
+"osm": "way/252745968",
+"lat": 35.8507755,
+"lon": 10.6189955,
+"tags": {
+"name": "Jungle park",
+"tourism": "hotel",
+"stars": "4"
+}
+},
+{
+"osm": "way/252745978",
+"lat": 35.8452392,
+"lon": 10.6226495,
+"tags": {
+"name": "Hôtel Marhaba Club",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.marhabahotels.tn/",
+"phone": "+216 73 240 112"
+}
+},
+{
+"osm": "way/252745980",
+"lat": 35.8585054,
+"lon": 10.6160632,
+"tags": {
+"name": "Hôtel Marhaba Royal Salem",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.marhabahotels.tn/",
+"phone": "+216 73 271 588",
+"addr:housenumber": "14"
+}
+},
+{
+"osm": "way/252869615",
+"lat": 36.956311,
+"lon": 8.7578696,
+"tags": {
+"name": "فندق الشاطئ",
+"name:ar": "فندق الشاطئ",
+"tourism": "hotel",
+"addr:city": "طبرقة"
+}
+},
+{
+"osm": "way/253113536",
+"lat": 33.8770336,
+"lon": 7.8821717,
+"tags": {
+"name": "Dar Hi",
+"tourism": "hotel",
+"stars": "5",
+"website": "http://www.dar-hi.net/",
+"phone": "+33-4-97.07.26.26"
+}
+},
+{
+"osm": "way/253113537",
+"lat": 33.8793333,
+"lon": 7.8824719,
+"tags": {
+"name": "Dar Zargouni",
+"tourism": "hotel",
+"website": "https://www.darzargouni.com/",
+"phone": "+216 71 908 048"
+}
+},
+{
+"osm": "way/253113538",
+"lat": 33.8687998,
+"lon": 7.8727547,
+"tags": {
+"name": "Hôtel Caravansérail",
+"tourism": "hotel",
+"stars": "3",
+"phone": "+216 76 340 322"
+}
+},
+{
+"osm": "way/253113539",
+"lat": 33.8697202,
+"lon": 7.8722794,
+"tags": {
+"name": "Hôtel Marhala",
+"tourism": "hotel",
+"stars": "2",
+"phone": "+216 76 430 027"
+}
+},
+{
+"osm": "way/253113540",
+"lat": 33.8694599,
+"lon": 7.8687886,
+"tags": {
+"name": "Hôtel Nefta Palace",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/253113541",
+"lat": 33.8802794,
+"lon": 7.8811215,
+"tags": {
+"name": "Hôtel Thermal Oasis",
+"tourism": "hotel",
+"stars": "3",
+"website": "http://www.thermaloasishotel.com/",
+"phone": "+216 76 430 088"
+}
+},
+{
+"osm": "way/253113542",
+"lat": 33.8799548,
+"lon": 7.8772841,
+"tags": {
+"name": "Le Sahara Palace",
+"tourism": "hotel",
+"stars": "5",
+"phone": "+216 76 432 005"
+}
+},
+{
+"osm": "way/253372935",
+"lat": 34.7687174,
+"lon": 10.7525736,
+"tags": {
+"name": "نزل نهر الفنون",
+"name:ar": "نزل نهر الفنون",
+"tourism": "hotel",
+"stars": "3",
+"website": "http://www.hotel-naherelfounoun.com/",
+"phone": "+216 74 444 421",
+"addr:street": "Route de Téniour",
+"addr:city": "صفاقس"
+}
+},
+{
+"osm": "way/253397881",
+"lat": 36.7954404,
+"lon": 10.1825722,
+"tags": {
+"name": "Hôtel El Oumara",
+"tourism": "hotel",
+"stars": "3",
+"addr:street": "Rue Ali Dargouth",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "way/255462998",
+"lat": 36.4568969,
+"lon": 9.2551938,
+"tags": {
+"name": "Hôtel Thugga",
+"tourism": "hotel",
+"stars": "2",
+"phone": "+216 78 466 647",
+"addr:street": "Route du Kef",
+"addr:city": "Téboursouk",
+"addr:country": "TN"
+}
+},
+{
+"osm": "way/256630184",
+"lat": 37.287623,
+"lon": 9.8731945,
+"tags": {
+"name": "فندق نزل أندلسية بيتش",
+"name:ar": "فندق نزل أندلسية بيتش",
+"tourism": "hotel",
+"stars": "4",
+"website": "http://andaluciabeach.net/",
+"phone": "+216 72 421 182"
+}
+},
+{
+"osm": "way/256630185",
+"lat": 37.2801707,
+"lon": 9.8801631,
+"tags": {
+"name": "Complexe Touristique Sidi Salem",
+"tourism": "hotel",
+"phone": "+216 72 420 365"
+}
+},
+{
+"osm": "way/256630188",
+"lat": 37.2863528,
+"lon": 9.8734929,
+"tags": {
+"name": "Hôtel Résidence Nour",
+"tourism": "hotel",
+"website": "http://www.hotelresidencenour.com/",
+"phone": "+216 72 425 003"
+}
+},
+{
+"osm": "way/256703523",
+"lat": 37.3024652,
+"lon": 9.8674318,
+"tags": {
+"name": "فندق كورنيش بالاس",
+"name:ar": "فندق كورنيش بالاس",
+"tourism": "hotel",
+"phone": "+216 72 422 515"
+}
+},
+{
+"osm": "way/256703529",
+"lat": 37.3174347,
+"lon": 9.8686382,
+"tags": {
+"name": "فندق الطحلب الصغير",
+"name:ar": "فندق الطحلب الصغير",
+"tourism": "hotel",
+"addr:street": "الكرنيش",
+"addr:city": "بنزرت"
+}
+},
+{
+"osm": "way/256703608",
+"lat": 37.3016008,
+"lon": 9.8683126,
+"tags": {
+"name": "Résidence Essaada",
+"tourism": "hotel",
+"website": "http://www.residence-essaada.com/",
+"phone": "+216 72 423 433;+216 72 423 535;+216 72 423 655"
+}
+},
+{
+"osm": "way/256730446",
+"lat": 37.299514,
+"lon": 9.8699666,
+"tags": {
+"name": "Hôtel Jalta",
+"tourism": "hotel",
+"website": "http://www.hoteljaltabizerte.com/",
+"phone": "+216 72 439 949"
+}
+},
+{
+"osm": "way/256730447",
+"lat": 37.2957318,
+"lon": 9.8726232,
+"tags": {
+"name": "Résidence Ain Meriem",
+"tourism": "hotel",
+"stars": "3",
+"website": "http://www.residenceainmeriem.com/",
+"phone": "+216 72 443 377;+216 72 43 19 12;+216 20 869 119",
+"addr:street": "Route De La Corniche",
+"addr:city": "Bizerte, Tunisie"
+}
+},
+{
+"osm": "way/256730448",
+"lat": 37.2972879,
+"lon": 9.8706313,
+"tags": {
+"name": "Villaggio El Kebir",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/276517762",
+"lat": 33.5880858,
+"lon": 11.0807669,
+"tags": {
+"name": "Hôtel Diana Beach",
+"tourism": "hotel",
+"contact:website": "diana-beach.com"
+}
+},
+{
+"osm": "way/276737097",
+"lat": 33.5889896,
+"lon": 11.0794487,
+"tags": {
+"name": "Eden Star",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/277245678",
+"lat": 36.8192626,
+"lon": 10.1817934,
+"tags": {
+"name": "فيلا 78",
+"name:ar": "فيلا 78",
+"tourism": "guest_house",
+"website": "http://www.villa78tunis.com/",
+"phone": "+216 71 840 589",
+"addr:street": "ممر محمد الخامس",
+"addr:housenumber": "78",
+"addr:city": "تونس",
+"addr:district": "La Fayette"
+}
+},
+{
+"osm": "way/279968711",
+"lat": 33.5930672,
+"lon": 11.0773914,
+"tags": {
+"name": "Odyssee Resort Thalasso and Spa Oriental Zarzis",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/28241342",
+"lat": 35.8471013,
+"lon": 10.621472,
+"tags": {
+"name": "Hôtel Marhaba",
+"tourism": "hotel",
+"stars": "3",
+"website": "https://www.marhabahotels.tn/",
+"phone": "+216 73 240 112"
+}
+},
+{
+"osm": "way/28245558",
+"lat": 35.8908079,
+"lon": 10.5937632,
+"tags": {
+"name": "فندق الإقامة القنطاوي",
+"name:ar": "فندق الإقامة القنطاوي",
+"tourism": "hotel",
+"addr:city": "القنطاوي"
+}
+},
+{
+"osm": "way/28245849",
+"lat": 35.9138624,
+"lon": 10.580105,
+"tags": {
+"name": "LTI Bellevue Park",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/28245880",
+"lat": 35.9051917,
+"lon": 10.5852453,
+"tags": {
+"name": "El-Mouradi Port El-Kantaoui",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/28245896",
+"lat": 35.9033137,
+"lon": 10.5844847,
+"tags": {
+"name": "نزل المرادي بلاص",
+"name:en": "El Mouradi Palace Hotel",
+"name:ar": "نزل المرادي بلاص",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/28245962",
+"lat": 35.9022291,
+"lon": 10.5850269,
+"tags": {
+"name": "Riviera Sousse",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/28245972",
+"lat": 35.9037272,
+"lon": 10.5872665,
+"tags": {
+"name": "Abou Sofiane",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/283644338",
+"lat": 35.2452427,
+"lon": 9.111896,
+"tags": {
+"name": "Hôtel Sufetula",
+"tourism": "hotel",
+"stars": "3",
+"website": "http://www.hotelsufetula.com/",
+"phone": "+216 77 463 511",
+"addr:street": "Route de Kasserine",
+"addr:city": "Sbeitla",
+"addr:country": "TN"
+}
+},
+{
+"osm": "way/28369634",
+"lat": 35.8481236,
+"lon": 10.6228311,
+"tags": {
+"name": "Hôtel Marhaba Beach",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.marhabahotels.tn/",
+"phone": "+216 73 240 112"
+}
+},
+{
+"osm": "way/283711048",
+"lat": 35.2337268,
+"lon": 9.124901,
+"tags": {
+"name": "Hôtel-Restaurant Al Mahdi",
+"tourism": "hotel",
+"stars": "3",
+"website": "http://www.hotel-al-mahdi.fr/",
+"phone": "+216 77 468 452",
+"addr:street": "Avenue 14 Janvier",
+"addr:city": "Sbeitla",
+"addr:country": "TN"
+}
+},
+{
+"osm": "way/28403744",
+"lat": 35.9113411,
+"lon": 10.5816755,
+"tags": {
+"name": "El-Mouradi Palm Marina",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/28403806",
+"lat": 35.9097912,
+"lon": 10.5790961,
+"tags": {
+"name": "Royal Kenz",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/284531704",
+"lat": 33.3506195,
+"lon": 8.7473906,
+"tags": {
+"name": "Dar Ayoub",
+"tourism": "guest_house",
+"website": "http://www.darayoub.com/",
+"phone": "+216 97 904 253"
+}
+},
+{
+"osm": "way/28478733",
+"lat": 35.9022012,
+"lon": 10.5817231,
+"tags": {
+"name": "Résidence Daphne",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/286024756",
+"lat": 36.3907579,
+"lon": 10.5588624,
+"tags": {
+"name": "Paradis Palace",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/286646893",
+"lat": 35.6856491,
+"lon": 10.0976769,
+"tags": {
+"name": "فندق كنتيننتال",
+"name:en": "Hotel Continental",
+"name:ar": "فندق كنتيننتال",
+"tourism": "hotel",
+"stars": "3",
+"phone": "+216 77 231 135",
+"addr:street": "شارع ابن الجزار",
+"addr:city": "القيروان"
+}
+},
+{
+"osm": "way/289502784",
+"lat": 36.091898,
+"lon": 9.3707734,
+"tags": {
+"name": "فندق زاما",
+"name:en": "Hotel ZAMA",
+"name:ar": "فندق زاما",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/291593789",
+"lat": 33.9158654,
+"lon": 8.117925,
+"tags": {
+"name": "Palm Beach Palace Tozeur",
+"tourism": "hotel",
+"addr:street": "Route touristique",
+"addr:city": "توزر"
+}
+},
+{
+"osm": "way/294591224",
+"lat": 36.6482932,
+"lon": 9.6053346,
+"tags": {
+"name": "Membressa",
+"tourism": "motel"
+}
+},
+{
+"osm": "way/301932768",
+"lat": 33.5814862,
+"lon": 11.0868666,
+"tags": {
+"name": "Sultana",
+"tourism": "hotel",
+"contact:website": "www.residence-sultana.com"
+}
+},
+{
+"osm": "way/310918559",
+"lat": 33.7064745,
+"lon": 8.9672163,
+"tags": {
+"name": "Maison des Jeunes",
+"tourism": "hostel"
+}
+},
+{
+"osm": "way/320385906",
+"lat": 35.8544798,
+"lon": 10.6161914,
+"tags": {
+"name": "Cesar Palace",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/323120488",
+"lat": 36.8320928,
+"lon": 10.2368033,
+"tags": {
+"name": "فندق الكونكورد",
+"name:ar": "فندق الكونكورد",
+"tourism": "hotel",
+"phone": "+216 71 961 951",
+"addr:street": "Rue du Lac Turkana",
+"addr:city": "Tunis-Les Berges du Lac"
+}
+},
+{
+"osm": "way/334543392",
+"lat": 34.3814961,
+"lon": 7.9332676,
+"tags": {
+"name": "Les Cascades",
+"tourism": "hotel",
+"addr:city": "Tamerza"
+}
+},
+{
+"osm": "way/334546875",
+"lat": 36.7997746,
+"lon": 10.175675,
+"tags": {
+"name": "المدينة",
+"name:ar": "المدينة",
+"tourism": "hotel",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "way/357004873",
+"lat": 35.912547,
+"lon": 10.5813929,
+"tags": {
+"name": "Iberostar Selection Kantaoui Bay",
+"tourism": "hotel",
+"stars": "5",
+"website": "https://www.iberostar.com/en/hotels/sousse/iberostar-kantaoui-bay/",
+"phone": "+216 73 246 477",
+"addr:street": "Jinan El Kantaoui",
+"addr:housenumber": "BP 243",
+"addr:city": "Sousse"
+}
+},
+{
+"osm": "way/357284885",
+"lat": 35.8398366,
+"lon": 10.6306414,
+"tags": {
+"name": "Sousse Pearl Marriott Resort & Spa",
+"tourism": "hotel",
+"website": "https://www.marriott.com/fr/hotels/mirms-sousse-pearl-marriott-resort-and-spa",
+"phone": "+21673104000"
+}
+},
+{
+"osm": "way/35855994",
+"lat": 36.9263644,
+"lon": 10.2730533,
+"tags": {
+"name": "Hôtel Nova Park",
+"tourism": "hotel",
+"stars": "3",
+"phone": "+216 71 911 877",
+"addr:street": "Zone Touristique",
+"addr:city": "قمرت"
+}
+},
+{
+"osm": "way/35855995",
+"lat": 36.9260235,
+"lon": 10.2748703,
+"tags": {
+"name": "The Residence Tunis",
+"tourism": "hotel",
+"stars": "5",
+"website": "http://www.theresidence.com/",
+"phone": "+216 71 910 101"
+}
+},
+{
+"osm": "way/35855996",
+"lat": 36.9245949,
+"lon": 10.2805483,
+"tags": {
+"name": "Hôtel Ramada Plaza Tunis",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.ramadaplaza-tunis.com/",
+"phone": "+216 71 911 100",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "way/361835925",
+"lat": 36.8840259,
+"lon": 10.3318851,
+"tags": {
+"name": "Dar El Marsa",
+"tourism": "hotel",
+"website": "https://www.darelmarsa.com/",
+"phone": "+216 71 728 000",
+"addr:street": "Avenue Habib Bourguiba",
+"addr:housenumber": "75",
+"addr:city": "Tunis"
+}
+},
+{
+"osm": "way/362294490",
+"lat": 35.5127049,
+"lon": 11.0494884,
+"tags": {
+"name": "Iberostar Selection Royal El Mansour",
+"tourism": "hotel",
+"stars": "5",
+"website": "https://www.iberostar.com/en/hotels/mahdia/iberostar-royal-el-mansour-thalasso/",
+"phone": "+216 73 681 100",
+"addr:street": "Route de la Corniche",
+"addr:housenumber": "B.P. 217",
+"addr:city": "Mahdia"
+}
+},
+{
+"osm": "way/364201927",
+"lat": 36.79561,
+"lon": 10.1711032,
+"tags": {
+"name": "قصر بيرم",
+"name:ar": "قصر بيرم",
+"tourism": "hotel",
+"phone": "+216 31 393 393",
+"addr:street": "نهج الأندلسيون",
+"addr:housenumber": "6",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "way/364985886",
+"lat": 35.6132757,
+"lon": 11.0413433,
+"tags": {
+"name": "قرية الكشافة السياحية الدولية",
+"name:en": "International Scout Touristic Village",
+"name:ar": "قرية الكشافة السياحية الدولية",
+"tourism": "hotel",
+"addr:street": "Zone Touristique Békalta Monastir",
+"addr:city": "Bekalta"
+}
+},
+{
+"osm": "way/37551429",
+"lat": 34.7307771,
+"lon": 10.7653973,
+"tags": {
+"name": "نزل الزيتونة",
+"name:ar": "نزل الزيتونة",
+"tourism": "hotel",
+"stars": "5",
+"addr:city": "صفاقس"
+}
+},
+{
+"osm": "way/383276657",
+"lat": 33.5411307,
+"lon": 9.9724099,
+"tags": {
+"name": "فندق مطماطة",
+"name:en": "Hotel Matmata",
+"name:ar": "فندق مطماطة",
+"tourism": "hotel",
+"addr:city": "مطماطة"
+}
+},
+{
+"osm": "way/39960499",
+"lat": 34.7362205,
+"lon": 10.7553747,
+"tags": {
+"name": "نزل الأندلس",
+"name:ar": "نزل الأندلس",
+"tourism": "hotel",
+"stars": "3"
+}
+},
+{
+"osm": "way/400296317",
+"lat": 36.1354241,
+"lon": 10.3747549,
+"tags": {
+"name": "Maison des jeunes d'Enfidha",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/413098577",
+"lat": 36.4183282,
+"lon": 10.6642399,
+"tags": {
+"name": "قاعة الافراح الاوبرا",
+"name:ar": "قاعة الافراح الاوبرا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/41407763",
+"lat": 34.7332615,
+"lon": 10.7401277,
+"tags": {
+"name": "نزل سانجو سيفاكس",
+"name:ar": "نزل سانجو سيفاكس",
+"tourism": "hotel",
+"stars": "4",
+"addr:city": "صفاقس"
+}
+},
+{
+"osm": "way/42927285",
+"lat": 36.4289068,
+"lon": 10.685286,
+"tags": {
+"name": "Sun Holiday Beach Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/438290521",
+"lat": 36.8003434,
+"lon": 10.18375,
+"tags": {
+"name": "Carlton",
+"tourism": "hotel",
+"addr:street": "شارع الحبيب بورقيبة",
+"addr:housenumber": "29",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "way/441931729",
+"lat": 36.3967957,
+"lon": 10.6221069,
+"tags": {
+"name": "مجمع شباب الحمامات",
+"name:ar": "مجمع شباب الحمامات",
+"tourism": "motel",
+"addr:city": "الحمامات"
+}
+},
+{
+"osm": "way/441938886",
+"lat": 36.4020598,
+"lon": 10.6318573,
+"tags": {
+"name": "Résidence Romène",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/44718944",
+"lat": 35.7691654,
+"lon": 10.7641308,
+"tags": {
+"name": "روزا بيتش",
+"name:en": "Rosa Beach",
+"name:ar": "روزا بيتش",
+"tourism": "hotel",
+"stars": "4",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/44733093",
+"lat": 35.7681267,
+"lon": 10.7633998,
+"tags": {
+"name": "بريماسول غولدن بيتش كلب",
+"name:en": "PrimaSol Golden Beach Club",
+"name:ar": "بريماسول غولدن بيتش كلب",
+"tourism": "hotel",
+"stars": "4",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/458142991",
+"lat": 34.3908642,
+"lon": 7.9496606,
+"tags": {
+"name": "فندق فخم تمغزة",
+"name:en": "Tamerza Palace",
+"name:ar": "فندق فخم تمغزة",
+"tourism": "hotel",
+"stars": "4",
+"addr:city": "تمغزة"
+}
+},
+{
+"osm": "way/461403971",
+"lat": 36.7684533,
+"lon": 8.5805819,
+"tags": {
+"name": "المرادي حمام بورقيبة",
+"name:ar": "المرادي حمام بورقيبة",
+"tourism": "hotel",
+"stars": "4",
+"addr:city": "حمام بورقيبة"
+}
+},
+{
+"osm": "way/462831893",
+"lat": 34.7007444,
+"lon": 11.1440718,
+"tags": {
+"name": "إقامة النخلة",
+"name:ar": "إقامة النخلة",
+"tourism": "hotel",
+"addr:street": "الطريق السياحية",
+"addr:city": "سيدي فرج"
+}
+},
+{
+"osm": "way/469692528",
+"lat": 34.7329012,
+"lon": 10.7649032,
+"tags": {
+"name": "فندق قولدن توليب صفاقس",
+"name:ar": "فندق قولدن توليب صفاقس",
+"tourism": "hotel",
+"addr:city": "صفاقس"
+}
+},
+{
+"osm": "way/484949520",
+"lat": 33.8512844,
+"lon": 10.9387031,
+"tags": {
+"name": "Zitouna Stables",
+"tourism": "guest_house",
+"website": "https://djerbazitouna.com/",
+"addr:city": "Mezraya"
+}
+},
+{
+"osm": "way/486595038",
+"lat": 36.4146849,
+"lon": 10.1230629,
+"tags": {
+"name": "Dar Zaghouan",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/519725257",
+"lat": 35.7731015,
+"lon": 10.709126,
+"tags": {
+"name": "Club Rosa Rivage",
+"tourism": "hotel",
+"stars": "4",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/519728048",
+"lat": 35.7755984,
+"lon": 10.7075631,
+"tags": {
+"name": "Village Vacances El Shems",
+"tourism": "hotel",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/519728694",
+"lat": 35.7765456,
+"lon": 10.702509,
+"tags": {
+"name": "نزل كاريبيين ورلد المنستير",
+"name:ar": "نزل كاريبيين ورلد المنستير",
+"tourism": "hotel",
+"stars": "4",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/519730965",
+"lat": 35.7800506,
+"lon": 10.6990723,
+"tags": {
+"name": "Chiraz Club",
+"tourism": "hotel",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/519730966",
+"lat": 35.7819544,
+"lon": 10.6960562,
+"tags": {
+"name": "Alassio Hotel and Thalasso",
+"tourism": "hotel",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/519730967",
+"lat": 35.7820801,
+"lon": 10.6937422,
+"tags": {
+"name": "Houda Golf & Beach Club",
+"tourism": "hotel",
+"stars": "3",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/519731876",
+"lat": 35.7826786,
+"lon": 10.6927086,
+"tags": {
+"name": "Blue Star Hotels (Palmyra Holiday)",
+"tourism": "hotel",
+"stars": "4",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/519732818",
+"lat": 35.7839368,
+"lon": 10.6890701,
+"tags": {
+"name": "Eden Club",
+"tourism": "hotel",
+"stars": "3",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/519949727",
+"lat": 35.7655761,
+"lon": 10.7576832,
+"tags": {
+"name": "رويال إليسا ثالسو واسبا",
+"name:en": "Royal Elyssa Thalasso & Spa",
+"name:ar": "رويال إليسا ثالسو واسبا",
+"tourism": "hotel",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/519962261",
+"lat": 35.7732459,
+"lon": 10.712367,
+"tags": {
+"name": "Garden Beach",
+"tourism": "hotel",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/519975584",
+"lat": 35.7835167,
+"lon": 10.6909159,
+"tags": {
+"name": "Palm Inn Monastir",
+"tourism": "hotel",
+"stars": "3",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/520634614",
+"lat": 35.8663691,
+"lon": 10.610828,
+"tags": {
+"name": "Résidence Monte Carlo",
+"tourism": "hotel",
+"addr:city": "سوسة"
+}
+},
+{
+"osm": "way/524789707",
+"lat": 35.8410412,
+"lon": 10.6296078,
+"tags": {
+"name": "Hôtel Riadh Palms",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://www.hotelriadhpalms.com/info/Contact.aspx?user=1066&curr=1&ilng=1&fromdate=06/03/2011&todate=27/03/2011&id=897&idsection=651",
+"phone": "+216 73 225 700"
+}
+},
+{
+"osm": "way/524912514",
+"lat": 35.8440506,
+"lon": 10.6250725,
+"tags": {
+"name": "Hôtel Marabout",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/524912980",
+"lat": 35.845241,
+"lon": 10.6250453,
+"tags": {
+"name": "Le Monaco Hôtel & Thalasso",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/524914091",
+"lat": 35.8452161,
+"lon": 10.6255738,
+"tags": {
+"name": "Royal Beach",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/525407214",
+"lat": 35.8959051,
+"lon": 10.5958104,
+"tags": {
+"name": "Mediterranean Dreams Miramar",
+"tourism": "hotel",
+"stars": "3",
+"website": "http://medwebdesignbooking.com/allbooking/Medi/Fr/Home.htm",
+"phone": "+212 73 246 888"
+}
+},
+{
+"osm": "way/525859841",
+"lat": 36.8187306,
+"lon": 10.1834976,
+"tags": {
+"name": "فندق الباشا",
+"name:ar": "فندق الباشا",
+"tourism": "hotel",
+"website": "www.lepacha.tn",
+"phone": "+216 71 908 211",
+"addr:street": "شارع خير الدين باشا",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "way/525900429",
+"lat": 36.8042938,
+"lon": 10.1802436,
+"tags": {
+"name": "نزل ماجستيك",
+"name:ar": "نزل ماجستيك",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/526162370",
+"lat": 36.7981165,
+"lon": 10.1803813,
+"tags": {
+"name": "Hôtel Salammbo",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/562713526",
+"lat": 37.0362605,
+"lon": 11.0504707,
+"tags": {
+"name": "Maison de campagne",
+"tourism": "guest_house",
+"addr:city": "El Haouaria"
+}
+},
+{
+"osm": "way/598530199",
+"lat": 35.2926212,
+"lon": 10.7088606,
+"tags": {
+"name": "Julius Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/604761675",
+"lat": 36.4152308,
+"lon": 10.1235233,
+"tags": {
+"name": "Dar Zaghouan",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/625272765",
+"lat": 36.3675488,
+"lon": 10.5327584,
+"tags": {
+"name": "Diar Erriadh",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/625272766",
+"lat": 36.3667402,
+"lon": 10.532803,
+"tags": {
+"name": "Diar Elbousten",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/625272767",
+"lat": 36.3673418,
+"lon": 10.5338613,
+"tags": {
+"name": "Diar Sidi Bou Said",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/626211476",
+"lat": 36.4020834,
+"lon": 10.6387911,
+"tags": {
+"name": "Radisson Blu Resort & Thalasso, Hammamet",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/658923543",
+"lat": 36.4446322,
+"lon": 10.7429237,
+"tags": {
+"name": "دار الشباب",
+"name:ar": "دار الشباب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/659113881",
+"lat": 35.7739646,
+"lon": 10.8346082,
+"tags": {
+"name": "Hotel L'esplanade",
+"tourism": "hotel",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/659189632",
+"lat": 35.8310395,
+"lon": 10.641592,
+"tags": {
+"name": "سوس بالاس",
+"name:en": "Sousse Palace",
+"name:ar": "سوس بالاس",
+"tourism": "hotel",
+"website": "http://www.shdthotels.com/index.php/soussepalace",
+"phone": "+216 31 323 260",
+"addr:city": "سوسة"
+}
+},
+{
+"osm": "way/659222750",
+"lat": 36.4292755,
+"lon": 10.681083,
+"tags": {
+"name": "Azur Plaza",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/661590439",
+"lat": 36.4570441,
+"lon": 10.7332434,
+"tags": {
+"name": "Dar R'Bat",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/662402887",
+"lat": 36.4428896,
+"lon": 10.7486716,
+"tags": {
+"name": "Auberge de la jeunesse",
+"tourism": "hostel"
+}
+},
+{
+"osm": "way/662504056",
+"lat": 36.442981,
+"lon": 10.7427184,
+"tags": {
+"name": "Hôtel Byzance",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/662750806",
+"lat": 36.4558328,
+"lon": 10.7388542,
+"tags": {
+"name": "Dar Oum El Khair",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/663213221",
+"lat": 36.4366386,
+"lon": 10.6991583,
+"tags": {
+"name": "Les Vagues Home",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/663521875",
+"lat": 36.4433083,
+"lon": 10.7088403,
+"tags": {
+"name": "Villa De Anes Ben Gabsia",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/663646818",
+"lat": 36.435748,
+"lon": 10.6934484,
+"tags": {
+"name": "Résidence Al Insaf",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/663646819",
+"lat": 36.4367889,
+"lon": 10.6944718,
+"tags": {
+"name": "Résidence Costa Marina",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/663646820",
+"lat": 36.4381532,
+"lon": 10.6943067,
+"tags": {
+"name": "Résidence Néapolis",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/663646821",
+"lat": 36.4374551,
+"lon": 10.6942713,
+"tags": {
+"name": "Hammamet Ela Apartments",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/663646822",
+"lat": 36.4363977,
+"lon": 10.6930875,
+"tags": {
+"name": "Le Lagon De HAMMAMET",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/663646823",
+"lat": 36.4364119,
+"lon": 10.6938335,
+"tags": {
+"name": "LUXE Apartment",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/663646825",
+"lat": 36.4363694,
+"lon": 10.7036481,
+"tags": {
+"name": "Espace Le Jardin",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/664503256",
+"lat": 36.4380861,
+"lon": 10.6921432,
+"tags": {
+"name": "إقامة أحمد",
+"name:ar": "إقامة أحمد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/664503266",
+"lat": 36.4282412,
+"lon": 10.686131,
+"tags": {
+"name": "Résidence Mimosas",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/664720364",
+"lat": 36.4529374,
+"lon": 10.7389606,
+"tags": {
+"name": "Dar Taieb",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/664865377",
+"lat": 36.4482956,
+"lon": 10.7452054,
+"tags": {
+"name": "Dar Ennasr",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/665350668",
+"lat": 36.4512359,
+"lon": 10.7295645,
+"tags": {
+"name": "Douja Apartment",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/665708014",
+"lat": 36.4361085,
+"lon": 10.7044638,
+"tags": {
+"name": "Appartement Nabeul",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/665708016",
+"lat": 36.4360785,
+"lon": 10.6945885,
+"tags": {
+"name": "Costa Marina",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/665708019",
+"lat": 36.4349046,
+"lon": 10.685495,
+"tags": {
+"name": "Espace La Cascade",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/665708021",
+"lat": 36.4336792,
+"lon": 10.6887292,
+"tags": {
+"name": "EZZAHRA",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/667024080",
+"lat": 36.5669773,
+"lon": 10.5131306,
+"tags": {
+"name": "Riadh Andalus",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/667760281",
+"lat": 36.8001325,
+"lon": 10.189691,
+"tags": {
+"name": "Hôtel El Bahy Tunis",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/668092245",
+"lat": 36.3973205,
+"lon": 10.6243456,
+"tags": {
+"name": "Résidence Panorama",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/668092246",
+"lat": 36.3984462,
+"lon": 10.6250973,
+"tags": {
+"name": "Résidence Côte d'Azur Hammamet",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/668131774",
+"lat": 36.3982644,
+"lon": 10.6152483,
+"tags": {
+"name": "Hôtel Hamilton",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/668131780",
+"lat": 36.4083076,
+"lon": 10.6553433,
+"tags": {
+"name": "Palais Présidentiel de Hammamet",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/668132874",
+"lat": 36.8353958,
+"lon": 10.2487474,
+"tags": {
+"name": "Mövenpick Hotel Du Lac Tunis",
+"tourism": "hotel",
+"stars": "5"
+}
+},
+{
+"osm": "way/668776844",
+"lat": 36.4156229,
+"lon": 10.6621599,
+"tags": {
+"name": "Nahrawess Hotel & Spa Resort",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/668776846",
+"lat": 36.4248884,
+"lon": 10.6735171,
+"tags": {
+"name": "Le Zénith",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/668776847",
+"lat": 36.4240424,
+"lon": 10.6748916,
+"tags": {
+"name": "Yadis Hammamet Club",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/668776848",
+"lat": 36.422913,
+"lon": 10.6702045,
+"tags": {
+"name": "Hôtel Albatros Hammamet",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/668776853",
+"lat": 36.4239786,
+"lon": 10.6724488,
+"tags": {
+"name": "Hôtel Club Président",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/668776862",
+"lat": 36.4259038,
+"lon": 10.6803882,
+"tags": {
+"name": "Club Marmara Hammamet Beach",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/669002721",
+"lat": 36.4148486,
+"lon": 10.6595153,
+"tags": {
+"name": "إقامة سامي",
+"name:ar": "إقامة سامي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/669406579",
+"lat": 36.4284061,
+"lon": 10.6796415,
+"tags": {
+"name": "Delphin Jardin",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/669431536",
+"lat": 36.4218075,
+"lon": 10.6682653,
+"tags": {
+"name": "Hôtel Ceramic",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/670006813",
+"lat": 36.4240441,
+"lon": 10.6678402,
+"tags": {
+"name": "El Manara",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/670006814",
+"lat": 36.4174603,
+"lon": 10.6546335,
+"tags": {
+"name": "Résidence Wafi",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/670006819",
+"lat": 36.4072009,
+"lon": 10.6433135,
+"tags": {
+"name": "Diar Skander",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/670006837",
+"lat": 36.420553,
+"lon": 10.6711914,
+"tags": {
+"name": "Hôtel Les Colombes",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/670006839",
+"lat": 36.4205129,
+"lon": 10.6690431,
+"tags": {
+"name": "Dar Khayam Hôtel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/671357295",
+"lat": 36.4021084,
+"lon": 10.5852965,
+"tags": {
+"name": "Hôtel Les Citronniers Hammamet Tunisia",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/671357296",
+"lat": 36.4004571,
+"lon": 10.5812155,
+"tags": {
+"name": "Les Orangers Garden Villas & Bungalows",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/671357300",
+"lat": 36.4064678,
+"lon": 10.5780478,
+"tags": {
+"name": "Villa Sindbad",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/671609754",
+"lat": 37.2797927,
+"lon": 9.8681761,
+"tags": {
+"name": "Maison de jeunes de Bizerte",
+"tourism": "hostel"
+}
+},
+{
+"osm": "way/671873752",
+"lat": 36.8171791,
+"lon": 10.5683815,
+"tags": {
+"name": "اقامةالمياه المعدنية",
+"name:ar": "اقامةالمياه المعدنية",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/671908677",
+"lat": 36.8347787,
+"lon": 10.2310885,
+"tags": {
+"name": "The Ritz Apart",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/672517682",
+"lat": 36.4022946,
+"lon": 10.6166411,
+"tags": {
+"name": "Les Palmiers Centre de Vacances",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/672983588",
+"lat": 36.7982131,
+"lon": 10.1813465,
+"tags": {
+"name": "Hôtel Transatlantique",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/673479929",
+"lat": 36.3697798,
+"lon": 10.5326645,
+"tags": {
+"name": "Eden Yasmine Hotel & Spa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/673703129",
+"lat": 36.4347955,
+"lon": 10.7053112,
+"tags": {
+"name": "Villa Mahbouba",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/673703132",
+"lat": 36.4346252,
+"lon": 10.704154,
+"tags": {
+"name": "Dar Zahir",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/673703136",
+"lat": 36.439979,
+"lon": 10.6913957,
+"tags": {
+"name": "Ideal Apartment For Families",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/674059574",
+"lat": 36.4041093,
+"lon": 10.5607078,
+"tags": {
+"name": "نزل السماريس",
+"name:ar": "نزل السماريس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/675187082",
+"lat": 36.3963777,
+"lon": 10.5548255,
+"tags": {
+"name": "Hôtel Garsaa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/675187083",
+"lat": 36.3984439,
+"lon": 10.5595187,
+"tags": {
+"name": "Résidence La Perle De Hammamet",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/676026053",
+"lat": 37.0517359,
+"lon": 10.9772548,
+"tags": {
+"name": "La Réserve",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/676593036",
+"lat": 36.4490586,
+"lon": 10.7240589,
+"tags": {
+"name": "Hammam Gharbi",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/676664300",
+"lat": 36.407822,
+"lon": 10.6169177,
+"tags": {
+"name": "Yasmine",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/676825726",
+"lat": 36.396135,
+"lon": 10.5634801,
+"tags": {
+"name": "Africa Queen",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/676825736",
+"lat": 36.515143,
+"lon": 10.5606223,
+"tags": {
+"name": "Le Château",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/677056498",
+"lat": 36.4748065,
+"lon": 10.7873339,
+"tags": {
+"name": "Domaine des Citronniers",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/677649392",
+"lat": 36.468174,
+"lon": 10.7126537,
+"tags": {
+"name": "Espace El Yasmine",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/677649402",
+"lat": 36.5762352,
+"lon": 10.5280385,
+"tags": {
+"name": "Espace La Casa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/678157627",
+"lat": 36.6120929,
+"lon": 10.4845237,
+"tags": {
+"name": "Espace Mariem",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/678173193",
+"lat": 36.7022778,
+"lon": 10.2952969,
+"tags": {
+"name": "Espace Cherif Salle Des Fêtes",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/678173194",
+"lat": 36.7053654,
+"lon": 10.2953328,
+"tags": {
+"name": "Espace Zinine",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/678173195",
+"lat": 36.7070318,
+"lon": 10.2847536,
+"tags": {
+"name": "Jardin de Mariage Madame Daoud",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/678173196",
+"lat": 36.7173888,
+"lon": 10.2673881,
+"tags": {
+"name": "Salle des fêtes",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/678238490",
+"lat": 33.9216445,
+"lon": 8.1185041,
+"tags": {
+"name": "Hôtel Ksar Jerid",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/678653579",
+"lat": 37.0567131,
+"lon": 11.0103965,
+"tags": {
+"name": "Villa Zembra Maison d'hôtes",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/679286530",
+"lat": 35.6531526,
+"lon": 10.0855191,
+"tags": {
+"name": "Cité Universitaire Ibn El-Jazzar 1",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/679513170",
+"lat": 34.6999704,
+"lon": 11.143209,
+"tags": {
+"name": "فندق دوبلمييه",
+"name:ar": "فندق دوبلمييه",
+"tourism": "hotel",
+"addr:street": "الطريق السياحية",
+"addr:city": "سيدي فرج"
+}
+},
+{
+"osm": "way/679844251",
+"lat": 36.6841742,
+"lon": 10.3060048,
+"tags": {
+"name": "Greenwood Events",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/680989567",
+"lat": 34.3138805,
+"lon": 8.413884,
+"tags": {
+"name": "Hôtel Thelja",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/680989574",
+"lat": 34.3096786,
+"lon": 8.4241238,
+"tags": {
+"name": "Camping Les Jardins",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/680989575",
+"lat": 34.3102327,
+"lon": 8.3813939,
+"tags": {
+"name": "Maison Des Jeunes Metlaoui",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/682096698",
+"lat": 36.4263804,
+"lon": 10.5977396,
+"tags": {
+"name": "La Maison du Golfe",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/682096699",
+"lat": 36.4280157,
+"lon": 10.5978785,
+"tags": {
+"name": "La Villa Omar",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/682096700",
+"lat": 36.4275156,
+"lon": 10.5878077,
+"tags": {
+"name": "Dar Beldi",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/682096701",
+"lat": 36.4267213,
+"lon": 10.5880303,
+"tags": {
+"name": "Dar Vignola",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/682096702",
+"lat": 36.4271714,
+"lon": 10.5887007,
+"tags": {
+"name": "Casa Del Sole",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/687966895",
+"lat": 37.2753009,
+"lon": 9.8727961,
+"tags": {
+"name": "Hôtel Zitouna",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/692343738",
+"lat": 36.8600639,
+"lon": 10.2034015,
+"tags": {
+"name": "الإقبال",
+"name:ar": "الإقبال",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/692343739",
+"lat": 36.9090887,
+"lon": 10.0998632,
+"tags": {
+"name": "La Coupole",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/694364696",
+"lat": 36.3988625,
+"lon": 10.6160482,
+"tags": {
+"name": "Hôtel Khella",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/698355841",
+"lat": 36.800505,
+"lon": 10.1771701,
+"tags": {
+"name": "Hôtel Métropole Résidence",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/698775868",
+"lat": 36.8050367,
+"lon": 10.1802961,
+"tags": {
+"name": "Hôtel Ritza",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/703028421",
+"lat": 34.7363656,
+"lon": 10.748449,
+"tags": {
+"name": "فندق إيبس صفاقس",
+"name:ar": "فندق إيبس صفاقس",
+"tourism": "hotel",
+"addr:city": "صفاقس"
+}
+},
+{
+"osm": "way/706234814",
+"lat": 36.4301898,
+"lon": 10.6644037,
+"tags": {
+"name": "Les Oliviers",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/706926773",
+"lat": 35.5441026,
+"lon": 11.0296545,
+"tags": {
+"name": "Caribbean World Mahdia",
+"tourism": "hotel",
+"addr:street": "Zone Touristique",
+"addr:city": "Mahdia"
+}
+},
+{
+"osm": "way/706955939",
+"lat": 35.5458625,
+"lon": 11.0300438,
+"tags": {
+"name": "Hôtel Club Thapsus",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/706980906",
+"lat": 35.5415451,
+"lon": 11.0312551,
+"tags": {
+"name": "Hôtel El Fatimi",
+"name:ar": "فندق الفاطمي",
+"tourism": "hotel",
+"addr:city": "Mahdia"
+}
+},
+{
+"osm": "way/756173334",
+"lat": 36.6933055,
+"lon": 10.4944965,
+"tags": {
+"name": "دار الشباب سليمان",
+"tourism": "hostel"
+}
+},
+{
+"osm": "way/756173335",
+"lat": 36.6929897,
+"lon": 10.4934925,
+"tags": {
+"name": "نادي الأطفال بسليمان",
+"tourism": "hostel"
+}
+},
+{
+"osm": "way/759006480",
+"lat": 36.7666889,
+"lon": 8.6896213,
+"tags": {
+"name": "فندق ريحانة",
+"name:ar": "فندق ريحانة",
+"tourism": "hotel",
+"stars": "3",
+"addr:city": "عين دراهم"
+}
+},
+{
+"osm": "way/775730955",
+"lat": 35.5174619,
+"lon": 11.0447324,
+"tags": {
+"name": "Primasol El Mehdi",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/775730958",
+"lat": 35.5296354,
+"lon": 11.03561,
+"tags": {
+"name": "Thalasso Mehdia",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/775730959",
+"lat": 35.5279419,
+"lon": 11.0327946,
+"tags": {
+"name": "Foyer Universitaire De Mahdia",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/803118006",
+"lat": 36.3904274,
+"lon": 10.1378635,
+"tags": {
+"name": "الحوريات",
+"name:ar": "الحوريات",
+"tourism": "hotel",
+"addr:city": "زغوان"
+}
+},
+{
+"osm": "way/803118007",
+"lat": 36.3967958,
+"lon": 10.132691,
+"tags": {
+"name": "Les Hirondelles",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/816228132",
+"lat": 36.3954699,
+"lon": 10.6203854,
+"tags": {
+"name": "نزل المشرف الجميل",
+"name:ar": "نزل المشرف الجميل",
+"tourism": "hotel",
+"addr:street": "شارع أسد ابن الفرات",
+"addr:city": "الحمامات"
+}
+},
+{
+"osm": "way/821138496",
+"lat": 35.7643092,
+"lon": 10.7327106,
+"tags": {
+"name": "Hilton Skanes Monastir Beach Resort",
+"tourism": "hotel",
+"website": "https://www.hilton.com/en/hotels/mirsmhi-hilton-skanes-monastir-beach-resort/",
+"phone": "+216 73 520 200",
+"addr:street": "Zone Touristique Dkhila",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/878934168",
+"lat": 33.066751,
+"lon": 10.3696084,
+"tags": {
+"name": "Karoui",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/89976459",
+"lat": 36.8816411,
+"lon": 10.337079,
+"tags": {
+"name": "فندق بلازا الكورنيش",
+"name:en": "Hotel Plaza Corniche",
+"name:ar": "فندق بلازا الكورنيش",
+"tourism": "hotel",
+"addr:city": "المرسى"
+}
+},
+{
+"osm": "way/90080998",
+"lat": 36.8939274,
+"lon": 10.3203834,
+"tags": {
+"name": "نزل موفنبيك قمرت",
+"name:en": "Mövenpick Hotel Gammarth",
+"name:ar": "نزل موفنبيك قمرت",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/90454930",
+"lat": 36.9220843,
+"lon": 10.2861831,
+"tags": {
+"name": "نزل كريم",
+"name:ar": "نزل كريم",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/90454935",
+"lat": 36.9214747,
+"lon": 10.288492,
+"tags": {
+"name": "فندق المرادي قمرت",
+"name:ar": "فندق المرادي قمرت",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/90464751",
+"lat": 36.9226038,
+"lon": 10.2826448,
+"tags": {
+"name": "Hôtel Marina Garden",
+"tourism": "hotel",
+"stars": "3",
+"addr:country": "TN"
+}
+},
+{
+"osm": "way/90480845",
+"lat": 36.924861,
+"lon": 10.2777176,
+"tags": {
+"name": "Carthage Thalasso Resort",
+"name:en": "Carthage Thalasso Resort",
+"name:ar": "برسالو قرطاج تالاسو",
+"tourism": "hotel",
+"stars": "5",
+"website": "https://carthagethalassoresort.com/",
+"phone": "+216 71 910 002",
+"addr:street": "Gouvernorat de Tunis"
+}
+},
+{
+"osm": "way/90508869",
+"lat": 36.9356142,
+"lon": 10.2585999,
+"tags": {
+"name": "Hôtel Acqua Viva",
+"tourism": "hotel",
+"phone": "+216 71 913 663",
+"addr:city": "قمرت"
+}
+},
+{
+"osm": "way/90508897",
+"lat": 36.9402496,
+"lon": 10.2511992,
+"tags": {
+"name": "Hôtel Phebus",
+"tourism": "hotel",
+"addr:city": "قمرت"
+}
+},
+{
+"osm": "way/90508931",
+"lat": 36.9395095,
+"lon": 10.2531983,
+"tags": {
+"name": "رجنسي قمرت",
+"name:en": "Regency Gammarth",
+"name:ar": "رجنسي قمرت",
+"tourism": "hotel",
+"addr:city": "قمرت"
+}
+},
+{
+"osm": "way/93265096",
+"lat": 36.8646842,
+"lon": 10.3409138,
+"tags": {
+"name": "Hôtel Amilcar",
+"tourism": "hotel",
+"stars": "3"
+}
+},
+{
+"osm": "way/94346610",
+"lat": 36.8075494,
+"lon": 10.1870988,
+"tags": {
+"name": "Radisson Blu Hotel & Convention Center",
+"name:en": "Radisson Blu Hotel & Convention Center",
+"name:ar": "فندق ومركز مؤتمرات راديسون بلو",
+"tourism": "hotel",
+"stars": "5",
+"website": "https://www.radissonhotels.com/fr-fr/hotels/radisson-blu-hotel-convention-center-tunis",
+"phone": "+216 70 244 420",
+"addr:street": "Place des droits de l'Homme, Avenue Mohamed V",
+"addr:city": "تونس"
+}
+},
+{
+"osm": "way/94832607",
+"lat": 34.4339721,
+"lon": 8.8206487,
+"tags": {
+"name": "قصر قفصة",
+"name:en": "Gafsa Palace",
+"name:ar": "قصر قفصة",
+"tourism": "hotel",
+"addr:city": "قفصة"
+}
+},
+{
+"osm": "way/94832643",
+"lat": 34.4342603,
+"lon": 8.8207128,
+"tags": {
+"name": "نزل قفصة بلاص",
+"name:ar": "نزل قفصة بلاص",
+"tourism": "hotel",
+"stars": "5"
+}
+},
+{
+"osm": "way/948726235",
+"lat": 36.1799451,
+"lon": 8.7062995,
+"tags": {
+"name": "دار عليسة",
+"tourism": "guest_house",
+"website": "https://www.facebook.com/ChambresDhotesDarAlyssa",
+"phone": "+216 97 926 051"
+}
+},
+{
+"osm": "way/96314447",
+"lat": 35.7635267,
+"lon": 10.7493615,
+"tags": {
+"name": "دسول بلا فيستا",
+"name:en": "Le Soleil Bella Vista",
+"name:ar": "دسول بلا فيستا",
+"tourism": "hotel",
+"stars": "4",
+"website": "http://www.bellavistatunisia.com/",
+"phone": "+216 73 520 555",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/96314451",
+"lat": 35.7639801,
+"lon": 10.7345502,
+"tags": {
+"name": "Amir Palace 5*",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/96314453",
+"lat": 35.7640875,
+"lon": 10.7263872,
+"tags": {
+"name": "Hôtel Club Tropicana & Spa Resort",
+"tourism": "hotel",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/96314456",
+"lat": 35.7635389,
+"lon": 10.7282653,
+"tags": {
+"name": "Sahara Beach Hotel",
+"tourism": "hotel",
+"stars": "3",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/96314458",
+"lat": 35.763712,
+"lon": 10.722001,
+"tags": {
+"name": "Nerolia Hotel & Spa",
+"tourism": "hotel",
+"stars": "4",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/96314464",
+"lat": 35.7636117,
+"lon": 10.7516407,
+"tags": {
+"name": "الشاطئ والمسبح هيليا",
+"name:en": "Helya Beach and Spa",
+"name:ar": "الشاطئ والمسبح هيليا",
+"tourism": "hotel",
+"stars": "3",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/96314466",
+"lat": 35.7686381,
+"lon": 10.720749,
+"tags": {
+"name": "Hôtel Neptunia Beach",
+"tourism": "hotel",
+"stars": "3",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/96314470",
+"lat": 35.7655575,
+"lon": 10.7562496,
+"tags": {
+"name": "Iberostar Selection Kuriat Palace",
+"tourism": "hotel",
+"stars": "5",
+"website": "https://www.iberostar.com/en/hotels/monastir/iberostar-kuriat-palace/",
+"phone": "+216 73 520 100",
+"addr:street": "RR 92",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/96314472",
+"lat": 35.7631688,
+"lon": 10.7400949,
+"tags": {
+"name": "One Resort Jockey",
+"tourism": "hotel",
+"stars": "4",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/96314489",
+"lat": 35.7673878,
+"lon": 10.7202345,
+"tags": {
+"name": "Ramada Liberty Resort",
+"tourism": "hotel",
+"stars": "4",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/96314490",
+"lat": 35.7703211,
+"lon": 10.7664512,
+"tags": {
+"name": "سكينز المسلسل",
+"name:en": "Skanes Serial",
+"name:ar": "سكينز المسلسل",
+"tourism": "hotel",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/96314491",
+"lat": 35.762723,
+"lon": 10.736879,
+"tags": {
+"name": "Dessole Ruspina",
+"tourism": "hotel",
+"stars": "4",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/96314492",
+"lat": 35.7717258,
+"lon": 10.7154062,
+"tags": {
+"name": "Thalassa Village Skanes",
+"tourism": "hotel",
+"addr:city": "المنستير"
+}
+},
+{
+"osm": "way/97965779",
+"lat": 36.951788,
+"lon": 8.7584485,
+"tags": {
+"name": "الميموزا",
+"name:en": "Hotel Les Mimosas",
+"name:ar": "الميموزا",
+"tourism": "hotel",
+"stars": "3",
+"website": "http://www.hotel-les-mimosas.com/",
+"addr:city": "طبرقة"
+}
+},
+{
+"osm": "way/97965912",
+"lat": 36.9526403,
+"lon": 8.763659,
+"tags": {
+"name": "فندق إتروبيكا",
+"name:en": "Hotel Itropika",
+"name:ar": "فندق إتروبيكا",
+"tourism": "hotel",
+"stars": "4",
+"addr:city": "طبرقة"
+}
+},
+{
+"osm": "way/97965940",
+"lat": 36.9538558,
+"lon": 8.761365,
+"tags": {
+"name": "سكن كورايل رويال شاطئ",
+"name:ar": "سكن كورايل رويال شاطئ",
+"tourism": "hotel",
+"addr:city": "طبرقة"
+}
+},
+{
+"osm": "way/98252357",
+"lat": 36.9058915,
+"lon": 10.3121921,
+"tags": {
+"name": "Golden Carthage",
+"tourism": "hotel",
+"stars": "5",
+"website": "https://www.goldencarthage.com/",
+"phone": "+216 71 913 000",
+"addr:street": "Avenue de la Promenade",
+"addr:city": "La Marsa"
+}
+}
+]
+}

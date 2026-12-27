@@ -1,0 +1,7803 @@
+{
+"source": "© OpenStreetMap contributors (ODbL), via Geofabrik",
+"hotels": [
+{
+"osm": "node/10083427017",
+"lat": 13.9355327,
+"lon": 45.7297394,
+"tags": {
+"name": "حنكة امبعير",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/10099471118",
+"lat": 15.4539813,
+"lon": 45.3198521,
+"tags": {
+"name": "فندق واستراحة ومنتزه افياء السياحي",
+"name:en": "Afyaa Hotel, Resort and Tourist Park",
+"name:ar": "فندق واستراحة ومنتزه افياء السياحي",
+"tourism": "hotel",
+"phone": "774050560",
+"addr:street": "شارع الاربعين"
+}
+},
+{
+"osm": "node/10159655744",
+"lat": 15.4010892,
+"lon": 44.1640073,
+"tags": {
+"name": "فندق",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10186086617",
+"lat": 15.4652968,
+"lon": 45.327009,
+"tags": {
+"name": "فندق الكويت",
+"name:en": "Kuwait Hotel",
+"name:ar": "فندق الكويت",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10549100009",
+"lat": 15.2535389,
+"lon": 50.1198679,
+"tags": {
+"name": "أبوعزيز علي عزيز الحداء",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/10558381361",
+"lat": 12.8658618,
+"lon": 44.9964865,
+"tags": {
+"name": "فندق كيان عدن",
+"tourism": "hotel",
+"addr:street": "الشيخ عثمان"
+}
+},
+{
+"osm": "node/10592274406",
+"lat": 15.1209896,
+"lon": 44.3996321,
+"tags": {
+"name": "عبداالسلام عبدالله",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/10624927367",
+"lat": 15.3423351,
+"lon": 44.1886236,
+"tags": {
+"name": "فندق واحة المسافر",
+"tourism": "hotel",
+"addr:street": "شارع عمان"
+}
+},
+{
+"osm": "node/10632742519",
+"lat": 15.3298443,
+"lon": 44.2258883,
+"tags": {
+"name": "فندق ستار صنعاء بلازا",
+"tourism": "hotel",
+"addr:street": "شارع ال45",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/10632742520",
+"lat": 15.3297685,
+"lon": 44.2256145,
+"tags": {
+"name": "فندق السعيد",
+"tourism": "hotel",
+"addr:street": "شارع ال45",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/10632742522",
+"lat": 15.3300997,
+"lon": 44.2243427,
+"tags": {
+"name": "فندق أورينت السياحي",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/10632742524",
+"lat": 15.3304564,
+"lon": 44.2242344,
+"tags": {
+"name": "فندق وأجنحة أبها",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/10632742526",
+"lat": 15.3298178,
+"lon": 44.2241893,
+"tags": {
+"name": "فندق كوين السياحي",
+"tourism": "hotel",
+"addr:street": "شارع ال45",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/10632742533",
+"lat": 15.3314445,
+"lon": 44.2238313,
+"tags": {
+"name": "فندق وأجنحة واي ستار",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/10632742536",
+"lat": 15.3324976,
+"lon": 44.2237328,
+"tags": {
+"name": "فندق ضفاف النيل",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/10632742537",
+"lat": 15.3325655,
+"lon": 44.2240413,
+"tags": {
+"name": "فندق تاج الأضواء",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/10632742543",
+"lat": 15.3348607,
+"lon": 44.2228107,
+"tags": {
+"name": "فندق النورس",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/10632742553",
+"lat": 15.3366304,
+"lon": 44.2219068,
+"tags": {
+"name": "فندق لندن",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/10632742565",
+"lat": 15.3373377,
+"lon": 44.2214522,
+"tags": {
+"name": "فندق عدن بلازا",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/10632742567",
+"lat": 15.3116696,
+"lon": 44.2328946,
+"tags": {
+"name": "فندق دروب هيلتون",
+"tourism": "hotel",
+"addr:street": "شارع تعز"
+}
+},
+{
+"osm": "node/10680926505",
+"lat": 15.2817133,
+"lon": 44.2257429,
+"tags": {
+"name": "فندق وشقق سماء الاصبحي",
+"tourism": "hotel",
+"addr:street": "شارع الشهيد مراد الحميدي"
+}
+},
+{
+"osm": "node/10688675606",
+"lat": 13.9370938,
+"lon": 44.1783412,
+"tags": {
+"name": "فندق اب كراون",
+"name:en": "IBB Crown",
+"tourism": "hotel",
+"addr:street": "طريق صنعاء تعز"
+}
+},
+{
+"osm": "node/10719752605",
+"lat": 12.8210814,
+"lon": 45.0439313,
+"tags": {
+"name": "فندق ماريوت عدن",
+"name:en": "Marriott Aden Hotel",
+"tourism": "hotel",
+"website": "https://marriottaden.com/",
+"phone": "+9672267662",
+"addr:street": "شارع ساحل ابين"
+}
+},
+{
+"osm": "node/10846826805",
+"lat": 16.3776329,
+"lon": 44.0859091,
+"tags": {
+"name": "خالد بصلان",
+"tourism": "hostel",
+"addr:street": "بصلان"
+}
+},
+{
+"osm": "node/10945891857",
+"lat": 14.7840945,
+"lon": 42.990194,
+"tags": {
+"name": "منتجع الواحه",
+"name:en": "Al-waha Resort",
+"name:ar": "منتجع الواحه",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10957027805",
+"lat": 15.5632244,
+"lon": 45.4256125,
+"tags": {
+"name": "ال حوام",
+"name:en": "Hawam",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/11016254205",
+"lat": 15.3860287,
+"lon": 44.1623703,
+"tags": {
+"name": "فندق ضواحي صنعاء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11022878805",
+"lat": 15.1769611,
+"lon": 44.6547355,
+"tags": {
+"name": "بيت صاروخ عبدالله احمد حميد الحاتمي",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/11025670005",
+"lat": 13.3171173,
+"lon": 43.2621363,
+"tags": {
+"name": "فندق الميناء السياحي - المخا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11069902005",
+"lat": 15.4624479,
+"lon": 45.3170971,
+"tags": {
+"name": "فندق اللوفر",
+"name:en": "Louver Hotel",
+"name:ar": "فندق اللوفر",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11079015836",
+"lat": 15.352646,
+"lon": 44.2059433,
+"tags": {
+"name": "فندق شهارة السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11079015837",
+"lat": 15.3528322,
+"lon": 44.2059734,
+"tags": {
+"name": "فندق أصل العرب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11079015838",
+"lat": 15.3528012,
+"lon": 44.2057824,
+"tags": {
+"name": "فندق البتول",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11079015844",
+"lat": 15.3516896,
+"lon": 44.2054391,
+"tags": {
+"name": "فندق المستقبل",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11084230605",
+"lat": 15.6651603,
+"lon": 43.9362708,
+"tags": {
+"name": "فندق قصر الصفا السياحي",
+"name:en": "Al Safa Palace Hotel",
+"name:ar": "فندق قصر الصفا السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11093813205",
+"lat": 15.5116216,
+"lon": 45.4086026,
+"tags": {
+"name": "ديرة آل محمد بن هادي",
+"name:en": "Deirat Al Muhammad bin Hadi",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/11134401505",
+"lat": 14.8018986,
+"lon": 42.935318,
+"tags": {
+"name": "فندق القدس",
+"tourism": "hotel",
+"website": "https://www.facebook.com/profile.php?id=100092633005857",
+"phone": "775 751 130",
+"addr:street": "شارع الكورنيش"
+}
+},
+{
+"osm": "node/11148573607",
+"lat": 13.8077378,
+"lon": 44.8512582,
+"tags": {
+"name": "مجلس بن شايف",
+"name:en": "Ali shaft's maqyal",
+"tourism": "guest_house",
+"addr:street": "اللكمة"
+}
+},
+{
+"osm": "node/11158104905",
+"lat": 14.5582644,
+"lon": 44.3906217,
+"tags": {
+"name": "هاي ستارز",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11235903140",
+"lat": 13.6415089,
+"lon": 44.1175734,
+"tags": {
+"name": "بيت غيلان المليكي",
+"name:en": "Ghilan Al-Maliki's house",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/11244652337",
+"lat": 15.9764609,
+"lon": 48.9290182,
+"tags": {
+"name:en": "بوكر",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/11265218790",
+"lat": 14.1097736,
+"lon": 48.7094558,
+"tags": {
+"name": "فندق ومطعم الخليج",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11286234669",
+"lat": 12.8505256,
+"lon": 44.9738462,
+"tags": {
+"name": "فندق روز أن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11390075869",
+"lat": 15.9579052,
+"lon": 48.3987979,
+"tags": {
+"name": "نوب ذياب",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/11422696369",
+"lat": 15.2974722,
+"lon": 44.2376694,
+"tags": {
+"name": "فندق ومنتجع نارسس",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/11435826669",
+"lat": 12.8493757,
+"lon": 44.9721103,
+"tags": {
+"name": "فندقي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11762771304",
+"lat": 15.2938657,
+"lon": 44.2351767,
+"tags": {
+"name": "فندق نيوسيتي",
+"name:en": "NewCity Hotel",
+"name:ar": "فندق نيوسيتي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11788916245",
+"lat": 15.2872999,
+"lon": 44.2398777,
+"tags": {
+"name": "فندق ومنتجع توليب صنعاء",
+"tourism": "hotel",
+"website": "https://tolipsanaa.com/",
+"phone": "780750710",
+"addr:street": "شارع المقالح",
+"addr:housenumber": "1"
+}
+},
+{
+"osm": "node/11868540471",
+"lat": 15.7900182,
+"lon": 46.9468492,
+"tags": {
+"name": "محل سالم برواس",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/11877059569",
+"lat": 15.3641568,
+"lon": 44.1935223,
+"tags": {
+"name": "فندق قصر غمدان",
+"tourism": "hotel",
+"addr:street": "شارع الحرية"
+}
+},
+{
+"osm": "node/11889198169",
+"lat": 15.6281305,
+"lon": 46.796445,
+"tags": {
+"name": "موقع زين عارين",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/11889819469",
+"lat": 15.5011605,
+"lon": 43.6286591,
+"tags": {
+"name": "المقبل",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/11944349869",
+"lat": 14.8622903,
+"lon": 47.5559921,
+"tags": {
+"name": "معمر احمد باسليمان",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/12006279169",
+"lat": 13.7646292,
+"lon": 44.1339366,
+"tags": {
+"name": "د/ عبدالاله اليوسفي",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/12007763469",
+"lat": 12.872447,
+"lon": 44.9742749,
+"tags": {
+"name": "فندق سمو العرب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12063847319",
+"lat": 15.3002863,
+"lon": 44.1925454,
+"tags": {
+"name": "فندق البستان كومفرت",
+"tourism": "hotel",
+"website": "www.albustansuites.net",
+"phone": "00967770666554",
+"addr:street": "شارع إيران",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12337960701",
+"lat": 15.4871476,
+"lon": 45.3115211,
+"tags": {
+"name": "فندق القصر الملكي",
+"name:en": "Royal Palace Hotel",
+"name:ar": "فندق القصر الملكي",
+"tourism": "hotel",
+"addr:street": "الروضة"
+}
+},
+{
+"osm": "node/12559109169",
+"lat": 15.2938803,
+"lon": 44.2034356,
+"tags": {
+"name": "فندق شهران",
+"tourism": "hotel",
+"addr:street": "شارع الخمسين",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12559109178",
+"lat": 15.2919324,
+"lon": 44.203466,
+"tags": {
+"name": "فندق جرين تاور",
+"tourism": "hotel",
+"addr:street": "شارع الخمسين",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12559596172",
+"lat": 15.3371783,
+"lon": 44.1984768,
+"tags": {
+"name": "فندق الكميم",
+"tourism": "hotel",
+"addr:street": "شارع حدة",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12561033289",
+"lat": 15.3981113,
+"lon": 44.1768725,
+"tags": {
+"name": "فندق سيتي يمن سيزنز",
+"tourism": "hotel",
+"addr:street": "شارع الستين",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12561033290",
+"lat": 15.3979673,
+"lon": 44.1767418,
+"tags": {
+"name": "فندق وأجنحة تاج أوسان",
+"tourism": "hotel",
+"addr:street": "شارع الستين",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12561033292",
+"lat": 15.3983903,
+"lon": 44.1771201,
+"tags": {
+"name": "فندق يمن ستار",
+"tourism": "hotel",
+"addr:street": "شارع الستين",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12561033295",
+"lat": 15.3958931,
+"lon": 44.1739127,
+"tags": {
+"name": "فندق بافليون صنعاء",
+"tourism": "hotel",
+"addr:street": "شارع الستين",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12561034808",
+"lat": 15.3782397,
+"lon": 44.1768416,
+"tags": {
+"name": "فندق برج العرب",
+"tourism": "hotel",
+"addr:street": "شارع الستين",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12561034816",
+"lat": 15.353262,
+"lon": 44.2064594,
+"tags": {
+"name": "فندق التحرير بلازا",
+"tourism": "hotel",
+"addr:street": "ميدان التحرير",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12561034829",
+"lat": 15.3605008,
+"lon": 44.1943898,
+"tags": {
+"name": "فندق الكويت",
+"tourism": "hotel",
+"addr:street": "شارع الكويت",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12561034843",
+"lat": 15.4006857,
+"lon": 44.2136553,
+"tags": {
+"name": "فندق وأجنحة العاصمة",
+"tourism": "hotel",
+"addr:street": "شارع المطار",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12561034851",
+"lat": 15.3499526,
+"lon": 44.2060841,
+"tags": {
+"name": "فندق سيئون",
+"tourism": "hotel",
+"addr:street": "جسر الصداقة",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12561034852",
+"lat": 15.3501094,
+"lon": 44.2061337,
+"tags": {
+"name": "فندق المهرة جراند",
+"tourism": "hotel",
+"addr:street": "جسر الصداقة",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12561034853",
+"lat": 15.350307,
+"lon": 44.2061605,
+"tags": {
+"name": "فندق عدن",
+"tourism": "hotel",
+"addr:street": "جسر الصداقة",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12561034854",
+"lat": 15.3502654,
+"lon": 44.2059621,
+"tags": {
+"name": "فندق وادي حضرموت",
+"tourism": "hotel",
+"addr:street": "جسر الصداقة",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12561034855",
+"lat": 15.3370325,
+"lon": 44.2216053,
+"tags": {
+"name": "فندق البحر الأحمر",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12561034861",
+"lat": 15.2866889,
+"lon": 44.2394724,
+"tags": {
+"name": "فندق وأجنحة ماريوت السياحي",
+"tourism": "hotel",
+"addr:street": "شارع الحربي",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12561034866",
+"lat": 15.3085939,
+"lon": 44.190929,
+"tags": {
+"name": "فندق رويال فاملي",
+"tourism": "hotel",
+"addr:street": "شارع حدة",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12561034869",
+"lat": 15.3074196,
+"lon": 44.1894728,
+"tags": {
+"name": "فرساي للشقق الفندقية",
+"tourism": "hotel",
+"addr:street": "شارع حدة",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12563189823",
+"lat": 15.2971062,
+"lon": 44.23859,
+"tags": {
+"name": "فندق ومطاعم وشقق هوليود",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12563189825",
+"lat": 15.2960221,
+"lon": 44.2386172,
+"tags": {
+"name": "فندق زهرة الربيع",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12563189826",
+"lat": 15.2955775,
+"lon": 44.2382721,
+"tags": {
+"name": "فندق وأجنحة ربوع السعيدة بلازا",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12563189827",
+"lat": 15.2953588,
+"lon": 44.2383781,
+"tags": {
+"name": "فندق القمرين بلازا",
+"tourism": "hotel",
+"addr:street": "شارع 22 مايو",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12563189829",
+"lat": 15.2944054,
+"lon": 44.2383362,
+"tags": {
+"name": "فندق البستان الأخضر السياحي",
+"tourism": "hotel",
+"addr:street": "شارع 22 مايو",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12563189830",
+"lat": 15.2943056,
+"lon": 44.2379868,
+"tags": {
+"name": "فندق البلاد السياحي",
+"tourism": "hotel",
+"addr:street": "شارع 22 مايو",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12563189831",
+"lat": 15.2940882,
+"lon": 44.2375196,
+"tags": {
+"name": "فندق ديفا",
+"tourism": "hotel",
+"addr:street": "شارع 22 مايو",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12573635341",
+"lat": 15.3217936,
+"lon": 44.2287465,
+"tags": {
+"name": "فندق وأجنحة أبراج الإمارات السياحي",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12573635348",
+"lat": 15.3215949,
+"lon": 44.2287239,
+"tags": {
+"name": "فندق درة الأندلس",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12573635353",
+"lat": 15.3495031,
+"lon": 44.2094477,
+"tags": {
+"name": "فندق يمن جراند",
+"tourism": "hotel",
+"addr:street": "شارع الزبيري",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12583232255",
+"lat": 15.3491156,
+"lon": 44.2189923,
+"tags": {
+"name": "فندق وأجنحة حضرموت",
+"tourism": "hotel",
+"addr:street": "شارع خولان",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12583232269",
+"lat": 15.3503155,
+"lon": 44.2195725,
+"tags": {
+"name": "فندق معين السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12593548842",
+"lat": 13.9530032,
+"lon": 44.1835968,
+"tags": {
+"name": "فندق الطيف الأخضر",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12599361321",
+"lat": 15.4014427,
+"lon": 44.201893,
+"tags": {
+"name": "فندق فور ستارز السياحي",
+"tourism": "hotel",
+"addr:street": "شارع التلفزيون",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12599361348",
+"lat": 15.3067112,
+"lon": 44.1954194,
+"tags": {
+"name": "فندق وشقق غلاديلاس",
+"tourism": "hotel",
+"addr:street": "شارع بيروت",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/12611904239",
+"lat": 15.9320009,
+"lon": 48.7989736,
+"tags": {
+"name": "فندق الرشيد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12615173321",
+"lat": 15.368329,
+"lon": 44.1905365,
+"tags": {
+"name": "فندق الجامعة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12622806174",
+"lat": 14.7892857,
+"lon": 42.9676514,
+"tags": {
+"name": "فندق الباشا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12622956023",
+"lat": 14.798834,
+"lon": 42.9569159,
+"tags": {
+"name": "فندق تاج الملوك",
+"tourism": "hotel",
+"addr:street": "شارع شمسان",
+"addr:city": "الحديدة"
+}
+},
+{
+"osm": "node/12622956035",
+"lat": 14.8005697,
+"lon": 42.9577881,
+"tags": {
+"name": "فندق واجنحة نوفمبيك الحديدة",
+"tourism": "hotel",
+"addr:street": "شارع موسى",
+"addr:city": "الحديدة"
+}
+},
+{
+"osm": "node/12622956048",
+"lat": 14.8106396,
+"lon": 42.9499633,
+"tags": {
+"name": "فندق وأجنحة النجم الذهبي",
+"tourism": "hotel",
+"addr:street": "شارع الميناء",
+"addr:city": "الحديدة"
+}
+},
+{
+"osm": "node/12622956080",
+"lat": 14.8061319,
+"lon": 42.9304004,
+"tags": {
+"name": "فندق فايف ستارز",
+"tourism": "hotel",
+"addr:street": "شارع الميناء",
+"addr:city": "الحديدة"
+}
+},
+{
+"osm": "node/12622956091",
+"lat": 14.7916128,
+"lon": 42.9417741,
+"tags": {
+"name": "فندق خيال",
+"tourism": "hotel",
+"addr:street": "شارع الميناء",
+"addr:city": "الحديدة"
+}
+},
+{
+"osm": "node/12622956093",
+"lat": 14.7910132,
+"lon": 42.9424821,
+"tags": {
+"name": "فندق روتانا",
+"tourism": "hotel",
+"addr:street": "شارع الميناء",
+"addr:city": "الحديدة"
+}
+},
+{
+"osm": "node/12622956096",
+"lat": 14.78906,
+"lon": 42.9438489,
+"tags": {
+"name": "فندق سكاي روز السياحي",
+"tourism": "hotel",
+"addr:street": "شارع الميناء",
+"addr:city": "الحديدة"
+}
+},
+{
+"osm": "node/12622956098",
+"lat": 14.7856654,
+"lon": 42.946952,
+"tags": {
+"name": "فندق وأجنحة الكرم",
+"tourism": "hotel",
+"addr:street": "شارع الميناء",
+"addr:city": "الحديدة"
+}
+},
+{
+"osm": "node/12622976802",
+"lat": 14.7807186,
+"lon": 42.9507851,
+"tags": {
+"name": "فندق ابراج الملوك السياحي",
+"tourism": "hotel",
+"addr:street": "شارع الميناء",
+"addr:city": "الحديدة"
+}
+},
+{
+"osm": "node/12622976803",
+"lat": 14.7813716,
+"lon": 42.9504593,
+"tags": {
+"name": "فندق وأجنة قلب اليمن السياحي",
+"tourism": "hotel",
+"addr:street": "شارع الميناء",
+"addr:city": "الحديدة"
+}
+},
+{
+"osm": "node/12723152790",
+"lat": 12.8293786,
+"lon": 45.0461856,
+"tags": {
+"name": "فندق فيرمونت عدن",
+"tourism": "hotel",
+"website": "fairmontaden.con",
+"phone": "+967779999979",
+"addr:street": "شارع ساحل ابين",
+"addr:city": "مدينة عدن"
+}
+},
+{
+"osm": "node/12728051401",
+"lat": 12.8712156,
+"lon": 44.9911804,
+"tags": {
+"name": "فندق الكرامة",
+"tourism": "motel",
+"website": "https://maps.app.goo.gl/ZWw1GtaBppqwmKz57",
+"phone": "02399244",
+"addr:street": "شارع الدرين"
+}
+},
+{
+"osm": "node/12893866801",
+"lat": 14.8018271,
+"lon": 42.9768954,
+"tags": {
+"name": "فندق 7 يوليو",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13051912901",
+"lat": 15.3917168,
+"lon": 44.2705601,
+"tags": {
+"name": "Mr Samsan house",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/13100974301",
+"lat": 15.2938167,
+"lon": 44.1900815,
+"tags": {
+"name": "صالة مون لايت",
+"tourism": "guest_house",
+"addr:street": "شارع الخمسين"
+}
+},
+{
+"osm": "node/13183713179",
+"lat": 12.861457,
+"lon": 45.0142806,
+"tags": {
+"name": "فندق ارت فيو",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13200918841",
+"lat": 15.396046,
+"lon": 44.1831794,
+"tags": {
+"name": "فندق إيلاف السياحي",
+"tourism": "hotel",
+"addr:street": "شارع صوفان"
+}
+},
+{
+"osm": "node/13267015501",
+"lat": 12.8870998,
+"lon": 44.9797361,
+"tags": {
+"name": "فندق نيو ماس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13320082301",
+"lat": 13.5912815,
+"lon": 44.049329,
+"tags": {
+"name": "فندق البرج الذهبي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13363741201",
+"lat": 15.5625056,
+"lon": 45.4255519,
+"tags": {
+"name": "مزرعه الـ حوام",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/13392347201",
+"lat": 15.3532473,
+"lon": 44.1766995,
+"tags": {
+"name": "صالة سما ازال. شارع عشرين",
+"tourism": "guest_house",
+"addr:street": "شارع 20"
+}
+},
+{
+"osm": "node/13433676226",
+"lat": 15.3932085,
+"lon": 44.1676489,
+"tags": {
+"name": "فندق ايسن السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13436435938",
+"lat": 15.374319,
+"lon": 44.2142388,
+"tags": {
+"name": "فندق وأجنحة تاج صنعاء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13436436039",
+"lat": 15.3742065,
+"lon": 44.1787425,
+"tags": {
+"name": "فندق جوهرة البلد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13437302933",
+"lat": 15.3290913,
+"lon": 44.228999,
+"tags": {
+"name": "فندق تكساس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13437302937",
+"lat": 15.3365024,
+"lon": 44.2262042,
+"tags": {
+"name": "فندق وأجنحة الغانم",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13437302953",
+"lat": 15.3315863,
+"lon": 44.2284773,
+"tags": {
+"name": "فندق الحرمين",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13437302959",
+"lat": 15.3311595,
+"lon": 44.2278282,
+"tags": {
+"name": "فندق لؤلؤة الكويت",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13437302962",
+"lat": 15.3301933,
+"lon": 44.2264456,
+"tags": {
+"name": "فندق دارمان السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13437302981",
+"lat": 15.3363129,
+"lon": 44.2181555,
+"tags": {
+"name": "فندق أتلانتك",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13437302983",
+"lat": 15.3364086,
+"lon": 44.2189756,
+"tags": {
+"name": "فندق الساري بلازا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13437302985",
+"lat": 15.3316341,
+"lon": 44.2240959,
+"tags": {
+"name": "فندق الفخري بلازا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13438632204",
+"lat": 15.3865915,
+"lon": 44.2083138,
+"tags": {
+"name": "فندق مكه",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13452127157",
+"lat": 15.2825654,
+"lon": 44.2372978,
+"tags": {
+"name": "فندق هاي كلاس الدولي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13452127162",
+"lat": 15.2864568,
+"lon": 44.2366688,
+"tags": {
+"name": "فندق قصر العرب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13452127171",
+"lat": 15.2874303,
+"lon": 44.2413419,
+"tags": {
+"name": "فندق ألف ليلة وليلة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13452127178",
+"lat": 15.2882446,
+"lon": 44.2422666,
+"tags": {
+"name": "فندق قرطبة للغرف والأجنحة المفروشة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13455410863",
+"lat": 15.3195937,
+"lon": 44.1993915,
+"tags": {
+"name": "فندق جراند حدة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13455410872",
+"lat": 15.3447214,
+"lon": 44.197994,
+"tags": {
+"name": "فندق بلادي للأجنحة والغرف المفروشة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13455410889",
+"lat": 15.3821835,
+"lon": 44.2308176,
+"tags": {
+"name": "فندق قصر المدينة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13455410890",
+"lat": 15.3824926,
+"lon": 44.23078,
+"tags": {
+"name": "فندق الفخامة جراند",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13455511204",
+"lat": 13.3769446,
+"lon": 44.2993976,
+"tags": {
+"name": "فندق يزن بلازا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13469713024",
+"lat": 15.2417588,
+"lon": 44.2537692,
+"tags": {
+"name": "فندق كاليفورنيا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13469713222",
+"lat": 15.2718509,
+"lon": 44.2193793,
+"tags": {
+"name": "فندق وأجنحة الصرح الذهبي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13518704607",
+"lat": 15.3186327,
+"lon": 44.2301282,
+"tags": {
+"name": "فندق وأجنحة النور",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13518704629",
+"lat": 15.3164235,
+"lon": 44.2263021,
+"tags": {
+"name": "فندق القصر الذهبي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13518704633",
+"lat": 15.3173347,
+"lon": 44.2287925,
+"tags": {
+"name": "فندق نجوم اوروبا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13518704641",
+"lat": 15.3164034,
+"lon": 44.230723,
+"tags": {
+"name": "فندق الأقاليم السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13518744807",
+"lat": 15.3097193,
+"lon": 44.2343554,
+"tags": {
+"name": "فندق ليالي دبي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13518744825",
+"lat": 15.3091152,
+"lon": 44.2333885,
+"tags": {
+"name": "فندق الدليل السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13518744864",
+"lat": 15.3104877,
+"lon": 44.2310858,
+"tags": {
+"name": "فندق وأجنحة بروكسل",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13518890298",
+"lat": 15.3488121,
+"lon": 44.2061064,
+"tags": {
+"name": "فندق آسيا السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13521156697",
+"lat": 15.3801495,
+"lon": 44.2178558,
+"tags": {
+"name": "فندق المسيلة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1362916322",
+"lat": 12.806373,
+"lon": 45.0285695,
+"tags": {
+"name": "فندق عدن",
+"name:en": "Aden Hotel",
+"name:ar": "فندق عدن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13743429593",
+"lat": 16.2219289,
+"lon": 43.9600505,
+"tags": {
+"name": "فندق تاج العرب السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13807610303",
+"lat": 12.8419539,
+"lon": 45.0490427,
+"tags": {
+"name": "فندق روز عدن 2",
+"name:ar": "فندق روز عدن 2",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13807610401",
+"lat": 12.8419585,
+"lon": 45.0490425,
+"tags": {
+"name": "Aden Rose 2 Hotel",
+"name:ar": "فندق روز عدن 2",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13816407401",
+"lat": 12.8444589,
+"lon": 44.9105816,
+"tags": {
+"name": "تيونز",
+"name:ar": "تيونز",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13816407501",
+"lat": 12.8446307,
+"lon": 44.9109963,
+"tags": {
+"name": "بونسيانا",
+"name:ar": "بونسيانا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13816407601",
+"lat": 12.8455513,
+"lon": 44.91146,
+"tags": {
+"name": "الاستثماري",
+"name:ar": "الاستثماري",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13872285502",
+"lat": 13.2150718,
+"lon": 44.2320659,
+"tags": {
+"name": "ديوان الشيخ /عبدالله  الشبوطي",
+"tourism": "guest_house",
+"addr:street": "طريق الأشبوط"
+}
+},
+{
+"osm": "node/13914302301",
+"lat": 15.4160201,
+"lon": 44.1928503,
+"tags": {
+"name": "قاعه كبار الضيوف للافراح والمناسبات",
+"tourism": "guest_house",
+"addr:street": "جولة عمران"
+}
+},
+{
+"osm": "node/13960206801",
+"lat": 15.634943,
+"lon": 48.1860022,
+"tags": {
+"name": "قصر المغتبقة للأفراح والمناسبات",
+"tourism": "guest_house",
+"addr:street": "طريق حريضة وادي عمد"
+}
+},
+{
+"osm": "node/14041916801",
+"lat": 12.8415291,
+"lon": 45.0494326,
+"tags": {
+"name": "فندق روز عدن2",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/14157962902",
+"lat": 12.6492705,
+"lon": 54.0188378,
+"tags": {
+"name": "Summer Land Hotel",
+"tourism": "hotel",
+"phone": "+967 777 400 473"
+}
+},
+{
+"osm": "node/14185236436",
+"lat": 14.5212616,
+"lon": 49.0886808,
+"tags": {
+"name": "فندق نستو",
+"name:en": "Nesto Hotel",
+"name:ar": "فندق نستو",
+"tourism": "hotel",
+"addr:street": "شارع الستين"
+}
+},
+{
+"osm": "node/14199066302",
+"lat": 13.5966448,
+"lon": 44.0658099,
+"tags": {
+"name": "فندق جراند تعز",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/14301317601",
+"lat": 13.9745176,
+"lon": 44.1612273,
+"tags": {
+"name": "فندق راديسوم",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/14339045901",
+"lat": 14.470578,
+"lon": 44.0870443,
+"tags": {
+"name": "ديوان المرحوم مجاهد علي السماوي",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/14403599501",
+"lat": 13.3172466,
+"lon": 43.2613456,
+"tags": {
+"name:en": "AlSkoon Grand Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/14403601101",
+"lat": 16.1790169,
+"lon": 52.2004689,
+"tags": {
+"name": "فندق لؤلؤة الغيظة",
+"name:en": "AlGhaida Pearl Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/14459572401",
+"lat": 15.4836481,
+"lon": 45.4210404,
+"tags": {
+"name": "الشيخ صالح بن حمد جرادان",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14465506101",
+"lat": 13.8819096,
+"lon": 45.8653555,
+"tags": {
+"name": "فندق المدينه",
+"tourism": "hotel",
+"addr:street": "طريق أبين البيضاء"
+}
+},
+{
+"osm": "node/14484666201",
+"lat": 12.869054,
+"lon": 44.9943148,
+"tags": {
+"name": "بيت الهاشمي",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/1771919090",
+"lat": 15.6051001,
+"lon": 47.8841725,
+"tags": {
+"name": "الزبارة",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/2346759495",
+"lat": 15.3434956,
+"lon": 44.2222215,
+"tags": {
+"name": "فندق زهرة الحياة",
+"name:en": "Zahrat Alhayat hotel",
+"name:ar": "فندق زهرة الحياة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2460838351",
+"lat": 13.3208432,
+"lon": 43.251889,
+"tags": {
+"name": "فندق الرشيد",
+"name:en": "Al-Rashid Hotel",
+"name:ar": "فندق الرشيد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/262468802",
+"lat": 15.3620638,
+"lon": 44.232374,
+"tags": {
+"name": "موفنبيك",
+"name:en": "Movenpick",
+"name:ar": "موفنبيك",
+"tourism": "hotel",
+"addr:street": "شارع نشوان الحميري"
+}
+},
+{
+"osm": "node/265967573",
+"lat": 15.2926044,
+"lon": 44.2034708,
+"tags": {
+"name": "فندق شهران",
+"name:en": "Shahran Hotel",
+"name:ar": "فندق شهران",
+"tourism": "hotel",
+"addr:street": "شارع الخمسين"
+}
+},
+{
+"osm": "node/265971858",
+"lat": 15.2941564,
+"lon": 44.237743,
+"tags": {
+"name": "قصر سبأ للشقق والأجنحة المفروشة",
+"name:ar": "قصر سبأ للشقق والأجنحة المفروشة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/305165031",
+"lat": 15.3522224,
+"lon": 44.2132635,
+"tags": {
+"name": "فندق بالاس صنعاء القديمة",
+"name:en": "Old Sanaa Palace Hotel",
+"name:ar": "فندق بالاس صنعاء القديمة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/305165467",
+"lat": 15.3564181,
+"lon": 44.2134829,
+"tags": {
+"name": "برج السلام",
+"name:en": "Burj Al Salam",
+"name:ar": "برج السلام",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3653316591",
+"lat": 15.6968031,
+"lon": 43.6012646,
+"tags": {
+"name": "فندق غمدان",
+"name:en": "Ghamdan Hotel",
+"name:ar": "فندق غمدان",
+"tourism": "hotel",
+"addr:street": "الدائري",
+"addr:city": "حجة"
+}
+},
+{
+"osm": "node/4109165694",
+"lat": 13.9685002,
+"lon": 44.1607472,
+"tags": {
+"name": "فندق الفخامه",
+"tourism": "hotel",
+"addr:street": "خط تعز صنعاء"
+}
+},
+{
+"osm": "node/4247663892",
+"lat": 12.7810003,
+"lon": 45.0339617,
+"tags": {
+"name": "فندق العامر",
+"name:ar": "فندق العامر",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4269255990",
+"lat": 14.5318798,
+"lon": 49.1260789,
+"tags": {
+"name": "فندق موج",
+"name:en": "Moj Hotel",
+"tourism": "hotel",
+"website": "http://mojhotelmuk.com",
+"phone": "+9675300559"
+}
+},
+{
+"osm": "node/4298020953",
+"lat": 14.53753,
+"lon": 49.125495,
+"tags": {
+"name": "فندق عدن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021096",
+"lat": 12.7997655,
+"lon": 45.0400901,
+"tags": {
+"name": "فندق الرويشان",
+"name:ar": "فندق الرويشان",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021119",
+"lat": 14.537573,
+"lon": 49.126435,
+"tags": {
+"name": "فندق العقبه",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021122",
+"lat": 15.9537873,
+"lon": 48.7842694,
+"tags": {
+"name": "فندق الاحقاف",
+"tourism": "hotel",
+"addr:street": "شارع المطار"
+}
+},
+{
+"osm": "node/4298021125",
+"lat": 14.548044,
+"lon": 49.120774,
+"tags": {
+"name": "فندق الاحقاف",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021180",
+"lat": 14.471741,
+"lon": 49.036274,
+"tags": {
+"name": "فندق العمودي",
+"name:en": "Al-Amoudi Hotel",
+"name:ar": "فندق العمودي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021240",
+"lat": 14.8049102,
+"lon": 42.9428107,
+"tags": {
+"name": "فندق الباشا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021252",
+"lat": 14.799952,
+"lon": 42.9439893,
+"tags": {
+"name": "Alboreg Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021253",
+"lat": 14.538646,
+"lon": 49.118671,
+"tags": {
+"name": "فندق البروج",
+"name:en": "Al-Buruj Hotel",
+"name:ar": "فندق البروج",
+"tourism": "hotel",
+"addr:street": "خط فوه"
+}
+},
+{
+"osm": "node/4298021257",
+"lat": 14.5487975,
+"lon": 49.1251287,
+"tags": {
+"name": "فندق البستان",
+"name:en": "Albustan Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021273",
+"lat": 14.790258,
+"lon": 42.957616,
+"tags": {
+"name": "فندق الكرنيش",
+"tourism": "hotel",
+"addr:street": "شارع جمال"
+}
+},
+{
+"osm": "node/4298021289",
+"lat": 12.7900856,
+"lon": 45.0220538,
+"tags": {
+"name": "فندق الضيافة",
+"name:en": "Al Dheyafa Hotel",
+"name:ar": "فندق الضيافة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021299",
+"lat": 14.7616179,
+"lon": 49.6077873,
+"tags": {
+"name": "فندق الاخوين",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021309",
+"lat": 14.8136046,
+"lon": 42.9659795,
+"tags": {
+"name": "فندق الامبراطور",
+"tourism": "hotel",
+"addr:street": "شارع الخمسين"
+}
+},
+{
+"osm": "node/4298021339",
+"lat": 12.8809864,
+"lon": 44.9817423,
+"tags": {
+"name": "فندق الفهد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021343",
+"lat": 14.540019,
+"lon": 49.127898,
+"tags": {
+"name": "فندق الفرات",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021353",
+"lat": 14.537058,
+"lon": 49.12468,
+"tags": {
+"name": "Algalaâ€™A Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021360",
+"lat": 15.841985,
+"lon": 48.454771,
+"tags": {
+"name": "فندق القطن السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021428",
+"lat": 13.587942,
+"lon": 44.042773,
+"tags": {
+"name": "فندق الحجاجي",
+"name:en": "Alhgagi Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021443",
+"lat": 14.780216,
+"lon": 42.952638,
+"tags": {
+"name": "فندق الحمراء السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021478",
+"lat": 12.8631305,
+"lon": 44.9820998,
+"tags": {
+"name": "اليزيدي ميترا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021689",
+"lat": 14.543409,
+"lon": 49.124465,
+"tags": {
+"name": "فندق الجابري",
+"name:en": "Al-Jabri Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021713",
+"lat": 13.587427,
+"lon": 44.0414,
+"tags": {
+"name": "فندق الجولان",
+"name:en": "Aljolan Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021730",
+"lat": 14.5379296,
+"lon": 49.1280334,
+"tags": {
+"name": "فندق الخيل",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021735",
+"lat": 12.8840346,
+"lon": 44.9800367,
+"tags": {
+"name": "Alkheiam Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021740",
+"lat": 14.8047299,
+"lon": 42.9321444,
+"tags": {
+"name": "فندق الخوخة بلازا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021893",
+"lat": 14.537616,
+"lon": 49.125323,
+"tags": {
+"name": "فندق المجد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021895",
+"lat": 15.3510629,
+"lon": 44.2032875,
+"tags": {
+"name": "فندق الملكة أروى",
+"name:en": "Almaleka Arwa Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021903",
+"lat": 14.537187,
+"lon": 49.125409,
+"tags": {
+"name": "فندق الماسه",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021904",
+"lat": 14.537401,
+"lon": 49.125495,
+"tags": {
+"name": "فندق الماسه",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021932",
+"lat": 15.3519346,
+"lon": 44.2058973,
+"tags": {
+"name": "فندق المخا",
+"name:en": "Almkha Hotel",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/4298021939",
+"lat": 14.7907505,
+"lon": 42.957742,
+"tags": {
+"name": "فندق المنامة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021942",
+"lat": 12.8934125,
+"lon": 44.9789553,
+"tags": {
+"name": "فندق المنارة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021943",
+"lat": 13.587341,
+"lon": 44.041185,
+"tags": {
+"name": "فندق المنيف",
+"name:en": "Almnif Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021971",
+"lat": 12.8899662,
+"lon": 44.9791897,
+"tags": {
+"name": "Almothdon Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298021980",
+"lat": 14.55152,
+"lon": 49.128327,
+"tags": {
+"name": "فندق المسيلة",
+"name:en": "Al-Maseela Hotel",
+"name:ar": "فندق المسيلة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022217",
+"lat": 15.9482108,
+"lon": 48.7751595,
+"tags": {
+"name": "Alnkheel Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022243",
+"lat": 12.8960906,
+"lon": 44.9812833,
+"tags": {
+"name": "فندق الأمراء السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022251",
+"lat": 13.586011,
+"lon": 44.038396,
+"tags": {
+"name": "فندق وضيافة القصر",
+"name:en": "Alqaser Hotel And Suites",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022252",
+"lat": 15.315757,
+"lon": 44.231043,
+"tags": {
+"name": "Alqaser Hotel",
+"name:en": "Alqaser Hotel",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/4298022259",
+"lat": 13.590431,
+"lon": 44.048567,
+"tags": {
+"name": "فندق القدس",
+"tourism": "hotel",
+"addr:street": "طريق تعز الحوبان"
+}
+},
+{
+"osm": "node/4298022268",
+"lat": 14.537315,
+"lon": 49.125538,
+"tags": {
+"name": "فندق الرافدين",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022276",
+"lat": 12.8870279,
+"lon": 44.9796477,
+"tags": {
+"name": "Alrbia Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022416",
+"lat": 14.784122,
+"lon": 42.954869,
+"tags": {
+"name": "فندق الروم",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022462",
+"lat": 15.946913,
+"lon": 48.78715,
+"tags": {
+"name": "فندق السعيدة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022477",
+"lat": 14.537015,
+"lon": 49.126911,
+"tags": {
+"name": "فندق السلطان",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022479",
+"lat": 12.8947803,
+"lon": 44.9797839,
+"tags": {
+"name": "Alser Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022487",
+"lat": 14.543624,
+"lon": 49.124422,
+"tags": {
+"name": "Alsfa Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022602",
+"lat": 14.8130044,
+"lon": 42.9398132,
+"tags": {
+"name": "فندق أرماني",
+"tourism": "hotel",
+"addr:street": "شارع الميناء",
+"addr:city": "الحديدة"
+}
+},
+{
+"osm": "node/4298022606",
+"lat": 14.8029824,
+"lon": 42.936349,
+"tags": {
+"name": "فندق وأجنحة الشامي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022607",
+"lat": 12.806153,
+"lon": 45.029268,
+"tags": {
+"name": "Alshami Hotel",
+"name:en": "Alshami Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022610",
+"lat": 14.53414,
+"lon": 49.12365,
+"tags": {
+"name": "فندق تونس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022642",
+"lat": 14.539289,
+"lon": 49.126225,
+"tags": {
+"name": "فندق الشروق",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022645",
+"lat": 12.79079,
+"lon": 44.986997,
+"tags": {
+"name": "فندق الصخرة",
+"name:en": "The Rock Hotel",
+"name:ar": "فندق الصخرة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022654",
+"lat": 14.8057271,
+"lon": 42.9308092,
+"tags": {
+"name": "فندق السلام",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022655",
+"lat": 12.8127032,
+"lon": 45.040903,
+"tags": {
+"name": "فندق السلام",
+"name:ar": "فندق السلام",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022656",
+"lat": 14.528475,
+"lon": 49.136867,
+"tags": {
+"name": "فندق السلامة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022657",
+"lat": 15.94996,
+"lon": 48.800282,
+"tags": {
+"name": "فندق السلام",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022916",
+"lat": 14.53753,
+"lon": 49.126182,
+"tags": {
+"name": "فندق الثريا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022954",
+"lat": 14.542122,
+"lon": 49.125366,
+"tags": {
+"name": "Alwazeri Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022961",
+"lat": 12.781726,
+"lon": 45.03276,
+"tags": {
+"name": "فندق الوفاء",
+"name:ar": "فندق الوفاء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022962",
+"lat": 15.951891,
+"lon": 48.784275,
+"tags": {
+"name": "فندق الوفاء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022968",
+"lat": 12.8923382,
+"lon": 44.9786857,
+"tags": {
+"name": "فندق الوسام",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022979",
+"lat": 12.780876,
+"lon": 45.034461,
+"tags": {
+"name": "فندق الجزيرة",
+"name:ar": "فندق الجزيره",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022980",
+"lat": 15.945582,
+"lon": 48.785348,
+"tags": {
+"name": "فندق الجزيرة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022986",
+"lat": 14.800344,
+"lon": 42.945342,
+"tags": {
+"name": "فندق الجزيرة السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022987",
+"lat": 13.5852518,
+"lon": 43.9848456,
+"tags": {
+"name": "Alzhra Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022994",
+"lat": 14.529548,
+"lon": 49.136438,
+"tags": {
+"name": "فندق ام القرى",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298022997",
+"lat": 14.7816249,
+"lon": 42.9668484,
+"tags": {
+"name": "Amein Mogbel Hosting City",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4298023001",
+"lat": 14.534998,
+"lon": 49.12425,
+"tags": {
+"name": "فندق عمان",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023013",
+"lat": 15.320306,
+"lon": 44.229369,
+"tags": {
+"name": "فندق الخليج العربي",
+"name:en": "Arab Gulf Hotel",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/4298023014",
+"lat": 14.5528858,
+"lon": 49.1799518,
+"tags": {
+"name": "فندق بحر العرب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023016",
+"lat": 14.5354208,
+"lon": 49.1236849,
+"tags": {
+"name": "فندق برج العرب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023035",
+"lat": 14.5528417,
+"lon": 49.1318798,
+"tags": {
+"name": "فندق أوسان",
+"name:en": "Awsan Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023047",
+"lat": 14.530406,
+"lon": 49.13352,
+"tags": {
+"name": "فندق ازال",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023080",
+"lat": 12.787657,
+"lon": 45.02914,
+"tags": {
+"name": "فندق باب عدن",
+"name:ar": "فندق باب عدن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023274",
+"lat": 15.344295,
+"lon": 44.185596,
+"tags": {
+"name": "فندق بانوراما",
+"name:en": "Banorama Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023279",
+"lat": 12.894548,
+"lon": 44.9795538,
+"tags": {
+"name": "فندق باريس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023354",
+"lat": 15.315242,
+"lon": 44.231257,
+"tags": {
+"name": "فندق برلين",
+"name:en": "Berlin Hotel",
+"name:ar": "فندق برلين",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023440",
+"lat": 14.761891,
+"lon": 49.607563,
+"tags": {
+"name": "فندق بن سعدون",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023474",
+"lat": 15.9266758,
+"lon": 48.7317118,
+"tags": {
+"name": "Bmc Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023627",
+"lat": 14.7556143,
+"lon": 49.5967457,
+"tags": {
+"name": "فندق المدينه",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023631",
+"lat": 14.537444,
+"lon": 49.125152,
+"tags": {
+"name": "فندق ستي بلازا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023669",
+"lat": 14.530277,
+"lon": 49.1341194,
+"tags": {
+"name": "فندق كورنيش المكلا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023682",
+"lat": 15.9323846,
+"lon": 48.7947848,
+"tags": {
+"name": "فندق دار الضيافة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023702",
+"lat": 14.534783,
+"lon": 49.12322,
+"tags": {
+"name": "فندق دجله",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023703",
+"lat": 13.577514,
+"lon": 44.011874,
+"tags": {
+"name": "Deluxe Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023746",
+"lat": 12.788515,
+"lon": 44.985323,
+"tags": {
+"name": "فندق السفير",
+"name:en": "Ambassador Hotel",
+"name:ar": "فندق السفير",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023748",
+"lat": 13.60558,
+"lon": 44.080281,
+"tags": {
+"name": "فندق الامارات",
+"tourism": "hotel",
+"addr:street": "طريق تعز الحوبان"
+}
+},
+{
+"osm": "node/4298023755",
+"lat": 15.3603958,
+"lon": 44.1877618,
+"tags": {
+"name": "فندق إيوان",
+"name:en": "Ewan Hotel",
+"tourism": "hotel",
+"addr:street": "شارع الرباط"
+}
+},
+{
+"osm": "node/4298023781",
+"lat": 15.3094966,
+"lon": 44.1929949,
+"tags": {
+"name": "فندق برج حدة",
+"name:en": "Borj Hadda Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023789",
+"lat": 12.8949665,
+"lon": 44.9800581,
+"tags": {
+"name": "فندق المستقبل",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023819",
+"lat": 12.769847,
+"lon": 44.991331,
+"tags": {
+"name": "فندق غولدمور شيراتون",
+"name:en": "Goldmore Sheraton Hotel",
+"name:ar": "فندق غولدمور شيراتون",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023853",
+"lat": 12.7814968,
+"lon": 45.0329589,
+"tags": {
+"name": "فندق خليج عدن",
+"name:ar": "فندق خليج عدن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023855",
+"lat": 14.539418,
+"lon": 49.126225,
+"tags": {
+"name": "فندق الخليج",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023860",
+"lat": 15.303783,
+"lon": 44.184351,
+"tags": {
+"name": "Hadda Hotel",
+"name:en": "Hadda Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023883",
+"lat": 14.539032,
+"lon": 49.126225,
+"tags": {
+"name": "فندق هاف مون",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023896",
+"lat": 14.8029104,
+"lon": 42.9339309,
+"tags": {
+"name": "فندق هاواي",
+"tourism": "hotel",
+"addr:street": "شارع الميناء"
+}
+},
+{
+"osm": "node/4298023913",
+"lat": 15.3582,
+"lon": 44.205337,
+"tags": {
+"name": "Hilltown Hotel",
+"name:en": "Hilltown Hotel",
+"name:ar": "فندق هلتاون",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023919",
+"lat": 14.5311493,
+"lon": 49.1300074,
+"tags": {
+"name": "فندق حوف",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023925",
+"lat": 14.7999613,
+"lon": 42.9438965,
+"tags": {
+"name": "فندق البحر الاحمر",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023926",
+"lat": 12.806797,
+"lon": 45.040684,
+"tags": {
+"name": "Hotel",
+"name:en": "Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023928",
+"lat": 14.537058,
+"lon": 49.12498,
+"tags": {
+"name": "فندق",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298023944",
+"lat": 13.5857546,
+"lon": 43.9837564,
+"tags": {
+"name": "Iazen Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024192",
+"lat": 14.536328,
+"lon": 49.124293,
+"tags": {
+"name": "فندق كنده",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024193",
+"lat": 16.0520064,
+"lon": 48.9954042,
+"tags": {
+"name": "فندق كيميا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024202",
+"lat": 15.3506405,
+"lon": 44.2061508,
+"tags": {
+"name": "فندق خليج عمان",
+"name:en": "Khaleig Amman Hotel",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/4298024207",
+"lat": 14.541178,
+"lon": 49.125881,
+"tags": {
+"name": "فندق خور المكلا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024223",
+"lat": 12.790661,
+"lon": 44.985366,
+"tags": {
+"name": "فندق الهلال",
+"name:en": "Al Hilal Hotel",
+"name:ar": "فندق الهلال",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024230",
+"lat": 15.30211,
+"lon": 44.18242,
+"tags": {
+"name": "فندق لازورد",
+"name:en": "Lazored Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024232",
+"lat": 15.298419,
+"lon": 44.237866,
+"tags": {
+"name": "Lelat Omer Hotel",
+"name:en": "Lelat Omer Hotel",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/4298024242",
+"lat": 13.58717,
+"lon": 44.040885,
+"tags": {
+"name": "فندق ليالي الشام",
+"name:en": "Lyali Alsham Hotel And Hall",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024246",
+"lat": 12.786884,
+"lon": 45.030084,
+"tags": {
+"name": "فندق ليالي اليمن",
+"name:ar": "فندق ليالي اليمن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024258",
+"lat": 14.5907283,
+"lon": 49.2191736,
+"tags": {
+"name": "فندق مكه",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/4298024262",
+"lat": 14.7995158,
+"lon": 42.9475037,
+"tags": {
+"name": "فندق مالك الابراج السياحي",
+"tourism": "hotel",
+"addr:street": "شارع صنعاء"
+}
+},
+{
+"osm": "node/4298024273",
+"lat": 12.885718,
+"lon": 44.988499,
+"tags": {
+"name": "مسعود بلازا",
+"name:en": "Masood Plaza Hotel",
+"name:ar": "مسعود بلازا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024286",
+"lat": 15.3444436,
+"lon": 44.191768,
+"tags": {
+"name": "فندق مركيور",
+"name:en": "Mercure Hotel",
+"tourism": "hotel",
+"stars": "5",
+"addr:street": "شارع الزبيري"
+}
+},
+{
+"osm": "node/4298024510",
+"lat": 14.537616,
+"lon": 49.127984,
+"tags": {
+"name": "فندق نجم الخليج",
+"name:en": "Njoom Alkhaleg Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024511",
+"lat": 15.331249,
+"lon": 44.224348,
+"tags": {
+"name": "فندق نجران",
+"name:en": "Njran Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024513",
+"lat": 12.776499,
+"lon": 45.035534,
+"tags": {
+"name": "فندق نخلة عدن",
+"name:en": "Nkhlet Aden Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024519",
+"lat": 14.537444,
+"lon": 49.125452,
+"tags": {
+"name": "فندق نواف",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024540",
+"lat": 14.5368,
+"lon": 49.124465,
+"tags": {
+"name": "فندق بانوراما",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024545",
+"lat": 14.537745,
+"lon": 49.125366,
+"tags": {
+"name": "Peim Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024656",
+"lat": 15.9334065,
+"lon": 48.7957461,
+"tags": {
+"name": "فندق بلازا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024657",
+"lat": 14.537616,
+"lon": 49.125023,
+"tags": {
+"name": "فندق بلازا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024690",
+"lat": 12.8918229,
+"lon": 44.9787127,
+"tags": {
+"name": "Qaser Alemirat Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024692",
+"lat": 15.9046454,
+"lon": 48.6851759,
+"tags": {
+"name": "Hawta Palace Hotel",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://hawtaPalaceHotel.com",
+"phone": "+9675425010",
+"addr:street": "Qaru Distrect",
+"addr:city": "Seiyun"
+}
+},
+{
+"osm": "node/4298024694",
+"lat": 14.787641,
+"lon": 42.9691318,
+"tags": {
+"name": "فندق قصر الملكة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024696",
+"lat": 14.533925,
+"lon": 49.125195,
+"tags": {
+"name": "فندق قصر النعيم",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024699",
+"lat": 15.945539,
+"lon": 48.784146,
+"tags": {
+"name": "فندق قصر الطويلة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024702",
+"lat": 15.215249,
+"lon": 48.3863064,
+"tags": {
+"name": "Qaser Khela Tourism Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024703",
+"lat": 15.946054,
+"lon": 48.783503,
+"tags": {
+"name": "فندق قصر سيئون",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024714",
+"lat": 12.777786,
+"lon": 45.039568,
+"tags": {
+"name": "Rambo Hotel",
+"name:en": "Rambo Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024715",
+"lat": 14.5425232,
+"lon": 49.1216395,
+"tags": {
+"name": "فندق ريبون سيتي",
+"name:en": "Riboon City Hotel",
+"tourism": "hotel",
+"addr:street": "خط فوه"
+}
+},
+{
+"osm": "node/4298024720",
+"lat": 12.7824893,
+"lon": 45.0322487,
+"tags": {
+"name": "فندق البحر الاحمر",
+"name:ar": "فندق البحر الاحمر",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024724",
+"lat": 14.465818,
+"lon": 49.032197,
+"tags": {
+"name": "فندق ريدان",
+"name:en": "Redan Hotel",
+"name:ar": "فندق ريدان",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024770",
+"lat": 14.7880055,
+"lon": 42.9716001,
+"tags": {
+"name": "فندق رويال",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024776",
+"lat": 13.587255,
+"lon": 44.0414,
+"tags": {
+"name": "فندق وضيافة روما",
+"name:en": "Roma Hotel And Suites",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024780",
+"lat": 15.325112,
+"lon": 44.226623,
+"tags": {
+"name": "فندق رويال صنعاء",
+"name:en": "Royal Sana'a Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024826",
+"lat": 15.3582434,
+"lon": 44.2069076,
+"tags": {
+"name": "فندق مدينة سام",
+"name:en": "Sam City hotel",
+"tourism": "hotel",
+"addr:street": "شارع علي عبدالمغني",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/4298024830",
+"lat": 12.8634035,
+"lon": 44.9719846,
+"tags": {
+"name": "Samer Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024849",
+"lat": 15.946097,
+"lon": 48.783674,
+"tags": {
+"name": "فندق مدينة صنعاء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024850",
+"lat": 14.540234,
+"lon": 49.128027,
+"tags": {
+"name": "فندق صنعاء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024855",
+"lat": 14.5353004,
+"lon": 49.1258973,
+"tags": {
+"name": "Sas Plazza Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024856",
+"lat": 15.2985331,
+"lon": 44.2372465,
+"tags": {
+"name": "Sateh Alqamer Hotel",
+"name:en": "Sateh Alqamer Hotel",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/4298024886",
+"lat": 15.349145,
+"lon": 44.209414,
+"tags": {
+"name": "فندق سندباد",
+"name:ar": "فندق سندباد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024899",
+"lat": 15.3121109,
+"lon": 44.195459,
+"tags": {
+"name": "فندق وأجنحة شمر",
+"name:en": "Shamer Hotel",
+"tourism": "hotel",
+"addr:street": "شارع حدة"
+}
+},
+{
+"osm": "node/4298024903",
+"lat": 15.3216324,
+"lon": 44.2288834,
+"tags": {
+"name": "فندق وأجنحة الشهاب",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/4298024904",
+"lat": 14.535255,
+"lon": 49.123478,
+"tags": {
+"name": "فندق شرم الشيخ",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024930",
+"lat": 14.551821,
+"lon": 49.129143,
+"tags": {
+"name": "فندق صلاله",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024936",
+"lat": 15.953736,
+"lon": 48.813629,
+"tags": {
+"name": "Smah Seiyun Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024938",
+"lat": 15.94923,
+"lon": 48.798695,
+"tags": {
+"name": "فندق سمارا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298024973",
+"lat": 13.601761,
+"lon": 44.073415,
+"tags": {
+"name": "فندق تعز بلازا",
+"tourism": "hotel",
+"addr:street": "طريق تعز الحوبان"
+}
+},
+{
+"osm": "node/4298024974",
+"lat": 12.8953319,
+"lon": 44.9804709,
+"tags": {
+"name": "فندق تاج العرب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298025000",
+"lat": 14.538002,
+"lon": 49.125238,
+"tags": {
+"name": "فندق طيف",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298025006",
+"lat": 14.8001431,
+"lon": 42.9447023,
+"tags": {
+"name": "فندث تهامة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298025018",
+"lat": 12.8212554,
+"lon": 45.0441057,
+"tags": {
+"name": "فندق ريدان السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298025020",
+"lat": 14.53414,
+"lon": 49.123177,
+"tags": {
+"name": "فندق تونس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298025044",
+"lat": 13.587556,
+"lon": 44.041657,
+"tags": {
+"name": "Venice Plaza Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298025045",
+"lat": 15.3073177,
+"lon": 44.1898141,
+"tags": {
+"name": "فندق تاج صيرة",
+"tourism": "hotel",
+"addr:street": "شارع حدة",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/4298025052",
+"lat": 15.838723,
+"lon": 48.437219,
+"tags": {
+"name": "فندق وادي حضرموت السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298025062",
+"lat": 15.937686,
+"lon": 48.79921,
+"tags": {
+"name": "Yata Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298025093",
+"lat": 15.942664,
+"lon": 48.788609,
+"tags": {
+"name": "فندق اليمن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298025106",
+"lat": 15.3434304,
+"lon": 44.1905064,
+"tags": {
+"name": "فندق سبأ لاند",
+"name:en": "Yemen Sport Center",
+"tourism": "hotel",
+"addr:street": "الخط الدائري"
+}
+},
+{
+"osm": "node/4298025125",
+"lat": 13.590388,
+"lon": 44.048352,
+"tags": {
+"name": "فندق زهرة الخليج",
+"tourism": "hotel",
+"addr:street": "طريق تعز الحوبان"
+}
+},
+{
+"osm": "node/4298025126",
+"lat": 12.8913479,
+"lon": 44.97885,
+"tags": {
+"name": "فندق زهرة المدائن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4298025319",
+"lat": 14.7781518,
+"lon": 42.9519818,
+"tags": {
+"name": "فندق 22 مايو السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4305533689",
+"lat": 15.9515545,
+"lon": 48.7840362,
+"tags": {
+"name": "فندق الواحة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4320716194",
+"lat": 14.495019,
+"lon": 49.0590286,
+"tags": {
+"name": "فندق الابراج",
+"name:en": "Towers Hotel",
+"name:ar": "فندق الابراج",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4322827953",
+"lat": 12.8226118,
+"lon": 45.0444599,
+"tags": {
+"name": "فندق أوركيد عدن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4322827954",
+"lat": 12.8207786,
+"lon": 45.0440081,
+"tags": {
+"name": "فندق الدوحتين",
+"name:ar": "فندق الدوحتين",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4322827955",
+"lat": 12.8205768,
+"lon": 45.043906,
+"tags": {
+"name": "فندق الزهيري",
+"name:ar": "فندق الزهيري",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4322827956",
+"lat": 12.816617,
+"lon": 45.0427691,
+"tags": {
+"name": "فندق مفتاح عدن",
+"name:ar": "فندق مفتاح عدن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4322827957",
+"lat": 12.8166787,
+"lon": 45.0421206,
+"tags": {
+"name": "فندق تاج الوفاء",
+"name:ar": "فندق تاج الوفاء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4322827960",
+"lat": 12.8113423,
+"lon": 45.0429352,
+"tags": {
+"name": "Lotus Hotel & Resort",
+"name:en": "Lotus Hotel & Resort",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4322827962",
+"lat": 12.8083424,
+"lon": 45.0411795,
+"tags": {
+"name": "فندق سماء الامارات",
+"name:en": "Emirates Sky Hotel",
+"name:ar": "فندق سماء الامارات",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4322827963",
+"lat": 12.8083578,
+"lon": 45.0418517,
+"tags": {
+"name": "فندق جراند عدن",
+"name:ar": "فندق جراند عدن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4323043830",
+"lat": 12.8071801,
+"lon": 45.027704,
+"tags": {
+"name": "فندق كورال",
+"name:en": "Kural Hotel",
+"name:ar": "فندق كورال",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4323054115",
+"lat": 12.8101007,
+"lon": 45.0222255,
+"tags": {
+"name": "فندق ومنتجع فينيسا السياحي",
+"name:ar": "فندق ومنتجع فينيسا السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4323234154",
+"lat": 12.867072,
+"lon": 44.997689,
+"tags": {
+"name": "فندق نجوم امريكا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4323300878",
+"lat": 12.8695298,
+"lon": 44.9900352,
+"tags": {
+"name": "فندق زايد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4324725972",
+"lat": 12.8668565,
+"lon": 44.9705061,
+"tags": {
+"name": "فندق الفرسان",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4324765606",
+"lat": 12.8601035,
+"lon": 44.9747521,
+"tags": {
+"name": "فندق نجوم العرب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4324765607",
+"lat": 12.8597761,
+"lon": 44.9729571,
+"tags": {
+"name": "فندق رويال كونكورد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4324773637",
+"lat": 12.8535494,
+"lon": 44.9738607,
+"tags": {
+"name": "فندق الهيمالايا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4325220255",
+"lat": 12.7940179,
+"lon": 45.0229006,
+"tags": {
+"name": "فندق الكهالي",
+"name:en": "Al-Kahali Hotel",
+"name:ar": "فندق الكهالي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4325220259",
+"lat": 12.7906004,
+"lon": 45.0146987,
+"tags": {
+"name": "فندق تاج كينيا",
+"name:en": "Taj Kenya Hotel",
+"name:ar": "فندق تاج كينيا",
+"tourism": "hotel",
+"addr:street": "الشارع الرئيسي"
+}
+},
+{
+"osm": "node/4325289471",
+"lat": 12.7914054,
+"lon": 45.0086501,
+"tags": {
+"name": "فندق وشقق المعلا بلازا",
+"name:en": "Al Maalla Plaza Hotel & Apartments",
+"name:ar": "فندق وشقق المعلا بلازا",
+"tourism": "hotel",
+"addr:street": "الشارع الرئيسي"
+}
+},
+{
+"osm": "node/4325557692",
+"lat": 15.307776,
+"lon": 44.190423,
+"tags": {
+"name": "تاج صيده",
+"name:en": "Taj Saidah",
+"name:ar": "تاج صيده",
+"tourism": "hotel",
+"addr:street": "شارع حدة"
+}
+},
+{
+"osm": "node/4327604500",
+"lat": 15.9440916,
+"lon": 48.7863651,
+"tags": {
+"name": "فندق ريبون",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4328693563",
+"lat": 16.0518074,
+"lon": 49.005259,
+"tags": {
+"name": "فندق باحجاج",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4329438690",
+"lat": 16.2051315,
+"lon": 52.1860924,
+"tags": {
+"name": "فندق الطاهر",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4329444090",
+"lat": 16.2113927,
+"lon": 52.1875385,
+"tags": {
+"name": "الغيضة جراند",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4329448851",
+"lat": 16.2083792,
+"lon": 52.179398,
+"tags": {
+"name": "فندق الرياض",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4329448852",
+"lat": 16.2077714,
+"lon": 52.1785504,
+"tags": {
+"name": "فندق تاج العرب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4329448854",
+"lat": 16.210316,
+"lon": 52.180149,
+"tags": {
+"name": "فندق الاسد السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4336478432",
+"lat": 14.5306222,
+"lon": 49.1325464,
+"tags": {
+"name": "مدائن الجزيرة للأجنحة الفندقية والشقق المفروشة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4336601615",
+"lat": 14.5310131,
+"lon": 49.1306192,
+"tags": {
+"name": "فندق و أجنحة الحمراء الفاخرة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4336604422",
+"lat": 14.5357524,
+"lon": 49.1276732,
+"tags": {
+"name": "فندق أبراج الدوحتين",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4337051465",
+"lat": 14.5315132,
+"lon": 49.1187672,
+"tags": {
+"name": "فندق شاطئ الراحة",
+"name:en": "Beach Comfort Hotel",
+"name:ar": "فندق شاطئ الراحة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4337057870",
+"lat": 14.5361582,
+"lon": 49.1142309,
+"tags": {
+"name": "فندق واجنحة السرور",
+"name:en": "Al-Suroor Hotel & Suites",
+"name:ar": "فندق واجنحة السرور",
+"tourism": "hotel",
+"addr:street": "خط فوه"
+}
+},
+{
+"osm": "node/4347793702",
+"lat": 12.7860735,
+"lon": 45.0305609,
+"tags": {
+"name": "فندق كريتر بالاس",
+"name:ar": "فندق كريتر بالاس",
+"tourism": "hotel",
+"addr:street": "اروى",
+"addr:city": "Aden"
+}
+},
+{
+"osm": "node/4347793703",
+"lat": 12.7885811,
+"lon": 45.0261478,
+"tags": {
+"name": "أستراحة أروى",
+"name:ar": "أستراحة أروى",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4356805695",
+"lat": 16.2120673,
+"lon": 52.1936642,
+"tags": {
+"name": "فندق الرافدين",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4367212297",
+"lat": 15.3727659,
+"lon": 44.2309584,
+"tags": {
+"name": "المدينة السياحية",
+"name:ar": "المدينة السياحية",
+"tourism": "hotel",
+"addr:street": "شارع الشيخ زايد"
+}
+},
+{
+"osm": "node/4370452489",
+"lat": 15.3836093,
+"lon": 44.1759299,
+"tags": {
+"name": "فندق بحر الأحلام",
+"name:ar": "فندق بحر الأحلام",
+"tourism": "motel",
+"addr:street": "شارع الستين"
+}
+},
+{
+"osm": "node/4371120689",
+"lat": 15.3370375,
+"lon": 44.2091024,
+"tags": {
+"name": "الهيئة العامة لشؤون القبايل",
+"tourism": "hostel",
+"phone": "507599"
+}
+},
+{
+"osm": "node/4375746892",
+"lat": 13.968491,
+"lon": 44.1698851,
+"tags": {
+"name": "فندق الملكة أروى",
+"name:en": "Queen Arwa Hotel",
+"name:ar": "فندق الملكه أروئ",
+"tourism": "hotel",
+"addr:street": "شارع الملكه اروئ"
+}
+},
+{
+"osm": "node/4388528990",
+"lat": 15.3308831,
+"lon": 44.2240503,
+"tags": {
+"name": "فندق برج الرياض السياحي",
+"name:ar": "فندق برج الرياض السياحي",
+"tourism": "hotel",
+"addr:street": "Ta'izz road"
+}
+},
+{
+"osm": "node/4394744794",
+"lat": 15.3796228,
+"lon": 44.2053692,
+"tags": {
+"name": "شواطئ اليمن",
+"name:ar": "شواطئ اليمن",
+"tourism": "hotel",
+"addr:street": "شارع القيادة"
+}
+},
+{
+"osm": "node/4396154689",
+"lat": 15.3844473,
+"lon": 44.2213634,
+"tags": {
+"name": "فندق واجنحة قصر الكرامة بلازا",
+"name:en": "Gassr Alsaadah hotel",
+"name:ar": "فندق واجنحه قصر الكرامة بلازا",
+"tourism": "hotel",
+"phone": "+٩٦٧٧٣٣٣٣٥٧١٢",
+"addr:street": "شارع الشيخ زايد",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/4398135591",
+"lat": 14.80537,
+"lon": 42.986005,
+"tags": {
+"name": "القمه",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4401924490",
+"lat": 12.8493724,
+"lon": 44.9721217,
+"tags": {
+"name": "فندق الاشبط",
+"name:ar": "فندق الاشبط",
+"tourism": "hotel",
+"addr:street": "طريق البريقة"
+}
+},
+{
+"osm": "node/4402052189",
+"lat": 12.807762,
+"lon": 45.029664,
+"tags": {
+"name": "فندق الذيباني بلازا",
+"name:ar": "فندق الذيباني بلازا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4402924492",
+"lat": 15.3530571,
+"lon": 44.2066967,
+"tags": {
+"name": "فندق وادي حضرموت السياحي",
+"name:ar": "فندق وادي حضرموت السياحي التحرير",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4402924493",
+"lat": 15.3362876,
+"lon": 44.2183525,
+"tags": {
+"name": "فندق اتلانتك",
+"name:en": "Atlantic Hotel",
+"name:ar": "فندق اتلانتك",
+"tourism": "hotel",
+"addr:street": "شارع أبو ظبي"
+}
+},
+{
+"osm": "node/4403151089",
+"lat": 15.2865915,
+"lon": 44.2373654,
+"tags": {
+"name": "الفصول الأربعة",
+"name:en": "Four Seasons Hotel",
+"name:ar": "فندق الفصول الأربعة",
+"tourism": "hotel",
+"addr:street": "شارع تعز"
+}
+},
+{
+"osm": "node/4406517393",
+"lat": 13.9770466,
+"lon": 44.1829398,
+"tags": {
+"name": "فندق وغرف خليج سرت",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4406543489",
+"lat": 13.968988,
+"lon": 44.1822163,
+"tags": {
+"name": "فندق واجنحه ٢٢ مايو السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4406573697",
+"lat": 13.9701028,
+"lon": 44.1601497,
+"tags": {
+"name": "فندق النور السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4406587092",
+"lat": 13.973199,
+"lon": 44.1670181,
+"tags": {
+"name": "فندق الحمدي السياحي",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/4406593998",
+"lat": 13.9637669,
+"lon": 44.1883147,
+"tags": {
+"name": "فندق ومنتزه تاج اب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4406594099",
+"lat": 13.957333,
+"lon": 44.181186,
+"tags": {
+"name": "فندق الانوار السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4406594290",
+"lat": 13.9638853,
+"lon": 44.1885312,
+"tags": {
+"name": "فندق ومنتزه الامبراطور",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4406601691",
+"lat": 13.9738319,
+"lon": 44.1607598,
+"tags": {
+"name": "فندق واجنحه اب بلازا 2",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4406601692",
+"lat": 13.9807297,
+"lon": 44.1591485,
+"tags": {
+"name": "فندق الوان اب السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4406608289",
+"lat": 13.9678817,
+"lon": 44.1823395,
+"tags": {
+"name": "فندق واجنحه عرش بلقيس السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4406608290",
+"lat": 13.9753338,
+"lon": 44.1728483,
+"tags": {
+"name": "فندق وأجنحة الدوحة السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4406608389",
+"lat": 13.9742726,
+"lon": 44.1705365,
+"tags": {
+"name": "فندق نشوان السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4406611893",
+"lat": 13.964733,
+"lon": 44.1646376,
+"tags": {
+"name": "فندق وأجنحة إب بلازا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4407131496",
+"lat": 13.9718177,
+"lon": 44.1619816,
+"tags": {
+"name": "فندق سام السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4408063389",
+"lat": 13.971452,
+"lon": 44.1628947,
+"tags": {
+"name": "فندق وأجنحة قصر غمدان السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4408419891",
+"lat": 14.7836642,
+"lon": 42.9906448,
+"tags": {
+"name": "منتجع الواحة",
+"name:ar": "منتجع الواحة",
+"tourism": "hotel",
+"addr:street": "Sana'a St"
+}
+},
+{
+"osm": "node/4411472798",
+"lat": 14.7862453,
+"lon": 42.9683552,
+"tags": {
+"name": "روابي طيبة",
+"name:ar": "روابي طيبة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4411829089",
+"lat": 13.7873391,
+"lon": 45.1840296,
+"tags": {
+"name": "قرية دار الجهاور",
+"name:ar": "قرية دار الجهاور",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4426827394",
+"lat": 14.7845597,
+"lon": 42.9843361,
+"tags": {
+"name": "فندق بيت الرفاهيه",
+"tourism": "hotel",
+"phone": "03261765",
+"addr:street": "جوله يمن موبايل",
+"addr:housenumber": "03261765"
+}
+},
+{
+"osm": "node/4444942689",
+"lat": 14.608698,
+"lon": 49.246149,
+"tags": {
+"name": "السكن الجامعي",
+"name:ar": "السكن الجامعي",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4452295393",
+"lat": 14.7919526,
+"lon": 44.2943005,
+"tags": {
+"name": "مطعم الشرق",
+"name:en": "al sharq restaurant",
+"name:ar": "مطعم الشرق السياحي",
+"tourism": "hotel",
+"addr:street": "خط تعز صنعاء"
+}
+},
+{
+"osm": "node/4452406889",
+"lat": 14.7921572,
+"lon": 44.2935978,
+"tags": {
+"name": "فندق أيلول",
+"name:en": "ilol hotel",
+"name:ar": "فندق أيلول",
+"tourism": "hotel",
+"addr:street": "خط تعز صنعاء"
+}
+},
+{
+"osm": "node/4472737997",
+"lat": 15.3575235,
+"lon": 44.169733,
+"tags": {
+"name": "سكن رقم 3 خاص بجامعة العلوم والتكنولوجيا",
+"name:en": "Motel #3 of university of science and technology",
+"name:ar": "سكن رقم 3 خاص بجامعة العلوم والتكنولوجيا",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/4510370396",
+"lat": 14.7797332,
+"lon": 42.9496984,
+"tags": {
+"name": "فندق الكورنيش",
+"name:ar": "فندق الكورنيش",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4512130492",
+"lat": 15.3351391,
+"lon": 44.1870023,
+"tags": {
+"name": "فندق الدوحتين",
+"name:en": "Aldawhateen Hotel",
+"name:ar": "فندق الدوحتين",
+"tourism": "motel",
+"addr:street": "شارع الجزائر"
+}
+},
+{
+"osm": "node/4534129891",
+"lat": 14.8000145,
+"lon": 42.9440572,
+"tags": {
+"name": "فندق الاخوة، الجزيرة",
+"name:en": "Tourism hotels",
+"name:ar": "فندق الاخوه،الجزيره،",
+"tourism": "hotel",
+"addr:street": "شارع صنعاء"
+}
+},
+{
+"osm": "node/4574348689",
+"lat": 14.795653,
+"lon": 42.9553252,
+"tags": {
+"name": "فندق واجنحة قصر الملوك السياحي",
+"name:ar": "فندق واجنحة قصر الملوك السياحي",
+"tourism": "hotel",
+"addr:street": "شارع شمسان"
+}
+},
+{
+"osm": "node/4610049291",
+"lat": 16.0547325,
+"lon": 48.9966245,
+"tags": {
+"name": "فندق الغناء",
+"name:en": "Alghanna Hotel",
+"name:ar": "فندق الغناء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4672295692",
+"lat": 15.3421371,
+"lon": 44.2276186,
+"tags": {
+"name": "مون لايت",
+"name:ar": "مون لايت",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4677880805",
+"lat": 15.9512944,
+"lon": 48.7769338,
+"tags": {
+"name": "فندق وادي النخيل (Palms valley hotel)",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4690507791",
+"lat": 14.7909158,
+"lon": 42.9638521,
+"tags": {
+"name": "تاج اوسان",
+"name:en": "Taj ausan",
+"name:ar": "تاج اوسان",
+"tourism": "hotel",
+"addr:street": "شارع صنعاء",
+"addr:city": "الحديدة"
+}
+},
+{
+"osm": "node/4696005679",
+"lat": 12.8204531,
+"lon": 45.0438897,
+"tags": {
+"name": "فندق البحر الاحمر",
+"name:ar": "فندق البحر الاحمر",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4708939890",
+"lat": 13.7948976,
+"lon": 44.3147754,
+"tags": {
+"name": "رباط الحجرية السبرة",
+"name:en": "rebat alhagriah",
+"name:ar": "رباط الحجرية السبرة",
+"tourism": "hostel",
+"addr:housenumber": "735729729"
+}
+},
+{
+"osm": "node/4713499093",
+"lat": 12.8944911,
+"lon": 45.0416061,
+"tags": {
+"name": "مدائن عدن",
+"name:ar": "مدائن عدن",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4723949792",
+"lat": 15.3360042,
+"lon": 44.2152351,
+"tags": {
+"name": "فندق زهرة اليمن",
+"name:ar": "فندق زهرة الخليج",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4727440503",
+"lat": 12.830013,
+"lon": 44.9520001,
+"tags": {
+"name": "فندق القصر",
+"name:en": "Al Qasr Hotel",
+"name:ar": "فندق القصر",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4730132891",
+"lat": 14.7829731,
+"lon": 42.9905398,
+"tags": {
+"name": "املاك سليم ونجيب الراشد",
+"name:en": "Saleem & Najeeb land",
+"name:ar": "املاك سليم ونجيب الراشد",
+"tourism": "guest_house",
+"phone": "777827777"
+}
+},
+{
+"osm": "node/4735276221",
+"lat": 15.2923111,
+"lon": 44.239374,
+"tags": {
+"name": "فندق فور سيزون",
+"name:en": "4 SEASONS HOTEL",
+"name:ar": "فندق فور سيزون",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/4741334721",
+"lat": 15.3868608,
+"lon": 44.1745431,
+"tags": {
+"name": "فندق رويال هوس",
+"name:en": "Royal House Hotel",
+"name:ar": "فندق رويال هوس",
+"tourism": "hotel",
+"addr:street": "شارع الستين"
+}
+},
+{
+"osm": "node/4764713221",
+"lat": 15.3141702,
+"lon": 44.2380011,
+"tags": {
+"name": "فندق البندقية السياحي",
+"name:en": "al-bondokia Hotel",
+"name:ar": "فندق البندقية السياحي",
+"tourism": "hotel",
+"phone": "01636038",
+"addr:street": "شارع السفينة"
+}
+},
+{
+"osm": "node/4811139721",
+"lat": 15.3420334,
+"lon": 44.2228716,
+"tags": {
+"name": "فندق قصر الاحلام",
+"name:en": "Kassr Alahlam hotel",
+"name:ar": "فندق قصر الاحلام",
+"tourism": "hotel",
+"addr:street": "شارع خولان"
+}
+},
+{
+"osm": "node/4811140026",
+"lat": 13.579561,
+"lon": 44.0130112,
+"tags": {
+"name": "لوكندة الشباب",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4835500722",
+"lat": 14.127562,
+"lon": 44.6078402,
+"tags": {
+"name": "قهلان",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4846638549",
+"lat": 15.3012283,
+"lon": 44.2371588,
+"tags": {
+"name": "النبلاء السياحي",
+"name:en": "Alnobalaa Hotel",
+"name:ar": "فندق النبلاء السياحي",
+"tourism": "hotel",
+"addr:street": "شارع تعز"
+}
+},
+{
+"osm": "node/4846638550",
+"lat": 15.303565,
+"lon": 44.2354376,
+"tags": {
+"name": "فندق عمان السياحي",
+"name:en": "Oman Tourism Hotel",
+"name:ar": "فندق عمان السياحي",
+"tourism": "hotel",
+"addr:street": "شارع تعز"
+}
+},
+{
+"osm": "node/4846638553",
+"lat": 15.3062535,
+"lon": 44.2344255,
+"tags": {
+"name": "فندق العامر",
+"name:ar": "فندق العامر",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4846638623",
+"lat": 15.2962274,
+"lon": 44.2381048,
+"tags": {
+"name": "فندق المسيلة",
+"name:en": "Almasilah Hotel",
+"tourism": "hotel",
+"addr:street": "شارع تعز"
+}
+},
+{
+"osm": "node/4846638833",
+"lat": 14.7922303,
+"lon": 44.2983903,
+"tags": {
+"name": "فندق واجنحه برج العرب",
+"name:ar": "فندق واجنحه برج العرب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4846638834",
+"lat": 15.3021714,
+"lon": 44.2358672,
+"tags": {
+"name": "فندق برافو السياحي",
+"name:en": "Pravo Hotel",
+"name:ar": "فندق برافو السياحي",
+"tourism": "hotel",
+"addr:street": "شارع تعز"
+}
+},
+{
+"osm": "node/4856295023",
+"lat": 14.5411588,
+"lon": 44.3985271,
+"tags": {
+"name": "فندق الاهرام",
+"name:ar": "فندق الاهرام",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4862506521",
+"lat": 14.5409124,
+"lon": 44.3984155,
+"tags": {
+"name": "فندق ليالي دبي",
+"name:ar": "فندق ليالي دبي",
+"tourism": "hotel",
+"addr:street": "خط تعز صنعاء"
+}
+},
+{
+"osm": "node/4876104122",
+"lat": 13.9693281,
+"lon": 44.1774741,
+"tags": {
+"name": "صالة سباء سبورت",
+"name:en": "Saba Sport Guest House",
+"tourism": "guest_house",
+"addr:street": "شارع المحافظة"
+}
+},
+{
+"osm": "node/4876549921",
+"lat": 14.5420459,
+"lon": 44.3973992,
+"tags": {
+"name": "فندق الأمراء",
+"name:en": "Al omara hotel",
+"name:ar": "فندق الأمراء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4908198023",
+"lat": 14.5416965,
+"lon": 44.3983698,
+"tags": {
+"name": "فندق ريماس السياحي",
+"name:ar": "فندق ريماس السياحي - ذمار",
+"tourism": "hotel",
+"addr:street": "خط تعز صنعاء"
+}
+},
+{
+"osm": "node/4922954221",
+"lat": 12.8691165,
+"lon": 44.9885099,
+"tags": {
+"name": "فندق المسافرين",
+"name:ar": "فندق المسافرين",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4973708423",
+"lat": 12.8073562,
+"lon": 45.0292123,
+"tags": {
+"name": "سكن إتحاد طلاب حضرموت / عدن",
+"name:en": "Students’ Union Residence",
+"name:ar": "سكن إتحاد طلاب حضرموت / عدن",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4990834427",
+"lat": 15.3030531,
+"lon": 44.1914255,
+"tags": {
+"name": "شقق بن عزيز",
+"name:en": "Bin Aziz Apartments",
+"name:ar": "شقق بن عزيز",
+"tourism": "hotel",
+"addr:street": "شارع إيران"
+}
+},
+{
+"osm": "node/4991220221",
+"lat": 14.5381333,
+"lon": 46.8332403,
+"tags": {
+"name": "الشارقة بلازا",
+"name:en": "Sharjah Plaza",
+"name:ar": "الشارقة بلازا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5018126722",
+"lat": 15.3157104,
+"lon": 44.2260766,
+"tags": {
+"name": "فندق سيتي ون بلازا",
+"name:en": "City one Plaza hotel",
+"name:ar": "فندق سيتي ون بلازا",
+"tourism": "hotel",
+"addr:street": "60 meters St"
+}
+},
+{
+"osm": "node/5035135121",
+"lat": 13.8334368,
+"lon": 44.8637062,
+"tags": {
+"name": "بريد علوي",
+"tourism": "hotel",
+"addr:street": "شارع الميدان"
+}
+},
+{
+"osm": "node/5042334324",
+"lat": 12.8915854,
+"lon": 44.9788042,
+"tags": {
+"name": "فندق العمدة بلازا",
+"name:en": "Alomda Plaza hotel",
+"name:ar": "فندق العمدة بلازا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5076141421",
+"lat": 16.1344357,
+"lon": 44.8809988,
+"tags": {
+"name": "جر  العميسان",
+"name:ar": "جر  العميسان",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/5079942634",
+"lat": 15.3758903,
+"lon": 44.1717752,
+"tags": {
+"name": "فندق المصباح",
+"name:en": "Hotel Almosbah",
+"name:ar": "فندق المصباح",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5106448423",
+"lat": 16.2089942,
+"lon": 52.1807247,
+"tags": {
+"name": "فندق دبي بلازا",
+"name:en": "Dubai plaza hotel",
+"name:ar": "فندق دبي بلازا",
+"tourism": "hotel",
+"addr:street": "شارع خلفي السوق العام"
+}
+},
+{
+"osm": "node/5124149129",
+"lat": 14.8089341,
+"lon": 42.93087,
+"tags": {
+"name": "فندق الساحل الغربي",
+"tourism": "hotel",
+"addr:street": "شارع الميناء",
+"addr:city": "الحديدة"
+}
+},
+{
+"osm": "node/5136302023",
+"lat": 15.3438001,
+"lon": 44.168755,
+"tags": {
+"name": "فندق ريتاج",
+"name:en": "Reetaj hotel",
+"name:ar": "فندق ريتاج",
+"tourism": "hotel",
+"addr:street": "شارع الستين متر"
+}
+},
+{
+"osm": "node/5151105321",
+"lat": 12.8672562,
+"lon": 44.9864107,
+"tags": {
+"name": "فندق جوهرة عدن السياحي",
+"name:ar": "فندق جوهرة عدن السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5155288822",
+"lat": 13.9726378,
+"lon": 44.1599711,
+"tags": {
+"name:en": "Algasr Almalaki Hotel",
+"name:ar": "فندق القصر الملكي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5188496821",
+"lat": 13.5930566,
+"lon": 44.019332,
+"tags": {
+"name": "فندق سبأ ستار",
+"name:ar": "فندق سبأ ستار",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5206863221",
+"lat": 15.362405,
+"lon": 44.1885098,
+"tags": {
+"name": "فندق مرسيليا",
+"name:en": "Marseilia hotel",
+"name:ar": "فندق مرسيليا",
+"tourism": "hotel",
+"addr:street": "الخط الدائري"
+}
+},
+{
+"osm": "node/5206955421",
+"lat": 13.5885803,
+"lon": 44.0164743,
+"tags": {
+"name": "فندق سنان السياحي",
+"name:en": "Sinan Hotel",
+"tourism": "hotel",
+"addr:street": "شارع التحرير"
+}
+},
+{
+"osm": "node/5214676822",
+"lat": 13.881395,
+"lon": 45.8675619,
+"tags": {
+"name": "فندق لودر",
+"name:en": "Laudar Hotel",
+"name:ar": "فندق لودر",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5217524822",
+"lat": 12.8758689,
+"lon": 44.975949,
+"tags": {
+"name": "فندق اليمامة",
+"name:ar": "فندق اليمامة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5254178121",
+"lat": 14.8019953,
+"lon": 42.9369902,
+"tags": {
+"name": "فندق الكازار",
+"name:en": "AlCazar hotel",
+"tourism": "hotel",
+"addr:street": "شارع الحمدي",
+"addr:city": "الحديدة"
+}
+},
+{
+"osm": "node/5278540621",
+"lat": 12.8663776,
+"lon": 44.9706255,
+"tags": {
+"name": "فندق درة عدن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5291862222",
+"lat": 15.3692374,
+"lon": 44.190992,
+"tags": {
+"name": "فندق ايجل",
+"name:ar": "فندق ايجل",
+"tourism": "hotel",
+"addr:street": "شارع القاهرة"
+}
+},
+{
+"osm": "node/5320261322",
+"lat": 12.8697481,
+"lon": 44.9899024,
+"tags": {
+"name": "فندق الريان",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5327322022",
+"lat": 13.5659649,
+"lon": 44.000495,
+"tags": {
+"name": "سكن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5390727121",
+"lat": 14.8063413,
+"lon": 42.9791224,
+"tags": {
+"name": "جراند إنتركونتيننتال",
+"name:ar": "جراند إنتركونتيننتال",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5391399421",
+"lat": 14.8051943,
+"lon": 42.9853772,
+"tags": {
+"name": "فندق جميرا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5429457521",
+"lat": 15.4671574,
+"lon": 45.3260814,
+"tags": {
+"name": "فندق ميلانو بلازا",
+"name:en": "Milano Plaza Hotel",
+"name:ar": "فندق ميلانو بلازا",
+"tourism": "hotel",
+"addr:street": "خط صنعاء - مارب"
+}
+},
+{
+"osm": "node/5449135721",
+"lat": 14.8170899,
+"lon": 42.9634345,
+"tags": {
+"name": "فندق المنيف",
+"name:en": "Almuneef",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5455397621",
+"lat": 14.7971712,
+"lon": 42.940144,
+"tags": {
+"name": "فندق فور سيزون",
+"tourism": "hotel",
+"addr:street": "شارع الميناء"
+}
+},
+{
+"osm": "node/5455397722",
+"lat": 15.287288,
+"lon": 44.2415245,
+"tags": {
+"name": "فندق ألف ليلة وليلة",
+"name:ar": "فندق الف ليله وليله",
+"tourism": "hotel",
+"addr:street": "شارع الحربي"
+}
+},
+{
+"osm": "node/5472063054",
+"lat": 12.8129412,
+"lon": 45.043275,
+"tags": {
+"name": "فندق رويال عدن",
+"name:ar": "فندق رويال عدن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5625437421",
+"lat": 13.9686039,
+"lon": 44.1387825,
+"tags": {
+"name": "فندق سماء إب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5631392923",
+"lat": 15.6811764,
+"lon": 43.939987,
+"tags": {
+"name": "ديوان.. الشيخ علي صالح الاشول",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5644556021",
+"lat": 15.3172972,
+"lon": 44.1985112,
+"tags": {
+"name": "فندق لؤلؤة حدة",
+"name:en": "luluat Haddah hotel",
+"name:ar": "فندق لؤلؤة حدة",
+"tourism": "hostel",
+"addr:street": "شارع حدة"
+}
+},
+{
+"osm": "node/5651682321",
+"lat": 15.341719,
+"lon": 44.1837553,
+"tags": {
+"name": "فندق التاج الملكي",
+"name:en": "Royal Crown Hotel",
+"name:ar": "فندق التاج الملكي",
+"tourism": "hotel",
+"addr:street": "شارع بغداد"
+}
+},
+{
+"osm": "node/5694539824",
+"lat": 14.7924775,
+"lon": 44.2963174,
+"tags": {
+"name": "فندق مكة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5694545522",
+"lat": 14.7934427,
+"lon": 44.2975307,
+"tags": {
+"name": "فندق واجنحة برج المدينة السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5747787123",
+"lat": 13.7596393,
+"lon": 44.134664,
+"tags": {
+"name": "فندق النخلة",
+"name:en": "Al-Nakhla Hotel",
+"tourism": "hotel",
+"addr:street": "خط تعز صنعاء"
+}
+},
+{
+"osm": "node/5753657821",
+"lat": 12.8206037,
+"lon": 45.0437831,
+"tags": {
+"name": "كراون عدن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5763229611",
+"lat": 15.3885069,
+"lon": 44.2068567,
+"tags": {
+"name": "فندق وأجنحة برج الرشيد",
+"tourism": "hotel",
+"addr:street": "شارع التلفزيون",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/5786621154",
+"lat": 15.3274344,
+"lon": 44.2260678,
+"tags": {
+"name": "فندق ون سيزون",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/5786621456",
+"lat": 15.292898,
+"lon": 44.2309632,
+"tags": {
+"name": "فندق وشقق المارينا",
+"name:en": "Marina Hotel & Apartments",
+"tourism": "hotel",
+"addr:street": "شارع 22 مايو"
+}
+},
+{
+"osm": "node/5789881554",
+"lat": 14.4717453,
+"lon": 49.0363084,
+"tags": {
+"name": "العمودي",
+"name:ar": "العمودي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5816242956",
+"lat": 13.5768971,
+"lon": 44.0129006,
+"tags": {
+"name": "فندق قصر حمير",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5835775785",
+"lat": 14.480625,
+"lon": 49.0401266,
+"tags": {
+"name": "فندق برج الصفاء",
+"name:en": "Burj Al-Safa Hotel",
+"name:ar": "فندق برج الصفاء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5842407589",
+"lat": 13.9667309,
+"lon": 44.1625366,
+"tags": {
+"name": "فندق قراند اب",
+"name:en": "Grand Ibb Hotel",
+"tourism": "hotel",
+"addr:street": "الدائري"
+}
+},
+{
+"osm": "node/5842420487",
+"lat": 13.9343281,
+"lon": 44.1781313,
+"tags": {
+"name": "فندق برج النمر السياحي",
+"name:en": "Porj Alnamer Hotel",
+"tourism": "hotel",
+"addr:street": "شارع جبله"
+}
+},
+{
+"osm": "node/5844390885",
+"lat": 13.9539658,
+"lon": 44.1665332,
+"tags": {
+"name": "فندق الثلاثين",
+"name:en": "30 Hotel",
+"tourism": "hotel",
+"addr:street": "شارع الثلاثين"
+}
+},
+{
+"osm": "node/5855915005",
+"lat": 14.8072238,
+"lon": 42.9788448,
+"tags": {
+"name": "شواطئ المارينا",
+"name:en": "Showati Marina",
+"tourism": "hotel",
+"phone": "03260818"
+}
+},
+{
+"osm": "node/5859013285",
+"lat": 15.4298856,
+"lon": 44.2127332,
+"tags": {
+"name": "فندق أبراج المطار",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5875416583",
+"lat": 15.3932221,
+"lon": 44.1719248,
+"tags": {
+"name": "فندق هوازن",
+"tourism": "hotel",
+"addr:street": "شارع الستين",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/5875416889",
+"lat": 15.3847909,
+"lon": 44.1754697,
+"tags": {
+"name": "فندق وأجنحة ليالينا السياحي",
+"tourism": "hotel",
+"addr:street": "شارع الستين",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/5875416892",
+"lat": 15.3766708,
+"lon": 44.1774441,
+"tags": {
+"name": "فندق فايف ستارز",
+"tourism": "hotel",
+"addr:street": "شارع الستين",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/5875416893",
+"lat": 15.3763491,
+"lon": 44.1774901,
+"tags": {
+"name": "فندق 5 ستار",
+"tourism": "hotel",
+"addr:street": "شارع الستين",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/5875416950",
+"lat": 15.3549488,
+"lon": 44.17345,
+"tags": {
+"name": "فندق لاجون",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5875416951",
+"lat": 15.3557081,
+"lon": 44.1734647,
+"tags": {
+"name": "فندق نوارة الستين",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5875416952",
+"lat": 15.3540375,
+"lon": 44.1750853,
+"tags": {
+"name": "فندق الاحلام",
+"tourism": "hotel",
+"addr:street": "شارع الستين",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/5878121455",
+"lat": 15.3245981,
+"lon": 44.1904168,
+"tags": {
+"name": "فندق سيتي ستار",
+"name:en": "City Star Hotel",
+"tourism": "hotel",
+"addr:street": "شارع الستين"
+}
+},
+{
+"osm": "node/5878121463",
+"lat": 15.3185001,
+"lon": 44.1994262,
+"tags": {
+"name": "فندق المعالي",
+"name:en": "Almaali Hotel",
+"tourism": "hotel",
+"addr:street": "شارع حدة"
+}
+},
+{
+"osm": "node/5895667759",
+"lat": 15.3687652,
+"lon": 44.1931548,
+"tags": {
+"name": "فندق النزهة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5895667761",
+"lat": 15.3681315,
+"lon": 44.1902768,
+"tags": {
+"name": "فندق نجد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5934489789",
+"lat": 13.9521116,
+"lon": 44.1788635,
+"tags": {
+"name": "فندق مزايا",
+"tourism": "hotel",
+"addr:street": "شارع تعز"
+}
+},
+{
+"osm": "node/5935411972",
+"lat": 15.3977539,
+"lon": 44.1764586,
+"tags": {
+"name": "فندق سيتي إن بلس",
+"tourism": "hotel",
+"phone": "777712971",
+"addr:street": "شارع الستين",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/5978227685",
+"lat": 15.3520809,
+"lon": 44.2062865,
+"tags": {
+"name": "فندق اشبيليا",
+"tourism": "hotel",
+"addr:street": "ميدان التحرير"
+}
+},
+{
+"osm": "node/5994083264",
+"lat": 15.3993184,
+"lon": 44.2130819,
+"tags": {
+"name": "فندق وأجنحة ليبرتي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6000008488",
+"lat": 12.8875669,
+"lon": 44.9795166,
+"tags": {
+"name": "فندق الزهرة الربيع",
+"name:ar": "فندق الزهرة الربيع",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6028250171",
+"lat": 15.3461231,
+"lon": 44.1890321,
+"tags": {
+"name": "فندق كمفورت صنعاء",
+"tourism": "hotel",
+"addr:street": "الخط الدائري"
+}
+},
+{
+"osm": "node/6028250176",
+"lat": 15.3452449,
+"lon": 44.1862884,
+"tags": {
+"name": "فندق الضيافة",
+"tourism": "hotel",
+"addr:street": "شارع هائل"
+}
+},
+{
+"osm": "node/6028250901",
+"lat": 15.3624711,
+"lon": 44.1887222,
+"tags": {
+"name": "فندق تاج اليونان",
+"tourism": "hotel",
+"addr:street": "الخط الدائري"
+}
+},
+{
+"osm": "node/6045098595",
+"lat": 14.8011332,
+"lon": 42.9906064,
+"tags": {
+"name": "الإتحاد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6045099286",
+"lat": 14.7959722,
+"lon": 42.9608893,
+"tags": {
+"name": "دار الضيافة.. جامعة الحديدة",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6109044473",
+"lat": 14.792475,
+"lon": 44.2963935,
+"tags": {
+"name": "فندق الشارقة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6112742592",
+"lat": 15.0584488,
+"lon": 43.2843392,
+"tags": {
+"name": "فندق و أجنحة الشرق الأوسط",
+"name:en": "Middle East Hotel & Suites",
+"name:ar": "فندق و أجنحة الشرق الأوسط",
+"tourism": "hotel",
+"addr:street": "الشارع العام شارع صنعاء الحديده"
+}
+},
+{
+"osm": "node/6116360306",
+"lat": 13.5852548,
+"lon": 44.0129337,
+"tags": {
+"name": "فندق المختار",
+"name:en": "Hotel Al Mukhtara",
+"tourism": "hotel",
+"addr:street": "شارع التحرير"
+}
+},
+{
+"osm": "node/6140834888",
+"lat": 15.2784427,
+"lon": 44.219425,
+"tags": {
+"name": "فندق تاور ماجيستك",
+"name:en": "Majestic Tower Hotel",
+"tourism": "hotel",
+"phone": "01670777",
+"addr:street": "شارع الاربعين"
+}
+},
+{
+"osm": "node/6153888987",
+"lat": 15.3515759,
+"lon": 44.2028541,
+"tags": {
+"name": "فندق الملكة اروى",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6170995385",
+"lat": 14.0814778,
+"lon": 44.1030603,
+"tags": {
+"name": "محمد بن احمد ابوحليقه",
+"name:en": "m.abuholiqa",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6172842491",
+"lat": 13.6993152,
+"lon": 44.7297353,
+"tags": {
+"name": "فندق النورس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6172842500",
+"lat": 13.7080409,
+"lon": 44.728894,
+"tags": {
+"name": "فندق الحريري",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6172846487",
+"lat": 13.7034175,
+"lon": 44.7312264,
+"tags": {
+"name": "فندق أوسان السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6276193286",
+"lat": 14.627078,
+"lon": 44.3472044,
+"tags": {
+"name": "المدينة السكنية لموظفي هيئة البحوث الزراعية",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/6295928986",
+"lat": 15.2982206,
+"lon": 44.1782169,
+"tags": {
+"name": "فندق لامار",
+"name:en": "Lamar Hotel",
+"tourism": "hotel",
+"phone": "01424620",
+"addr:street": "شارع حدة"
+}
+},
+{
+"osm": "node/6335705269",
+"lat": 15.396974,
+"lon": 44.2053779,
+"tags": {
+"name": "فندق نوازي صنعاء",
+"tourism": "hotel",
+"addr:street": "شارع التلفزيون"
+}
+},
+{
+"osm": "node/6337923225",
+"lat": 15.3861929,
+"lon": 44.209147,
+"tags": {
+"name": "فندق وأجنحة نوفتيل صنعاء",
+"tourism": "hotel",
+"addr:street": "شارع التلفزيون",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/6345399320",
+"lat": 15.3588618,
+"lon": 44.1745099,
+"tags": {
+"name": "فندق تاج آزال",
+"tourism": "hotel",
+"addr:street": "شارع الستين"
+}
+},
+{
+"osm": "node/6360251912",
+"lat": 12.7870481,
+"lon": 45.0299028,
+"tags": {
+"name": "فندق نجوم اليمن السياحي",
+"name:ar": "فندق نجوم اليمن السياحي",
+"tourism": "hotel",
+"stars": "4",
+"addr:street": "شارع أروى"
+}
+},
+{
+"osm": "node/6363603328",
+"lat": 17.7855107,
+"lon": 52.515744,
+"tags": {
+"name": "مجمع خيمة سباء السياحي2",
+"tourism": "hotel",
+"phone": "05630610",
+"addr:street": "شحن - خط الجمارك",
+"addr:housenumber": "967713555411"
+}
+},
+{
+"osm": "node/6370050191",
+"lat": 15.3126042,
+"lon": 44.2320018,
+"tags": {
+"name": "فندق ظفار",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/6382904586",
+"lat": 14.2879365,
+"lon": 43.4691143,
+"tags": {
+"name": "قرية الضاحي",
+"tourism": "guest_house",
+"addr:street": "طريق المدن"
+}
+},
+{
+"osm": "node/6382904587",
+"lat": 14.2904827,
+"lon": 43.4755024,
+"tags": {
+"name": "قرية صنيف العجمي",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6382904588",
+"lat": 14.2865956,
+"lon": 43.4599332,
+"tags": {
+"name": "قرية الدمنة",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6382904785",
+"lat": 14.269012,
+"lon": 43.4644903,
+"tags": {
+"name": "بيت الجماعي",
+"tourism": "guest_house",
+"addr:street": "طريق المدن"
+}
+},
+{
+"osm": "node/6404974987",
+"lat": 13.6517434,
+"lon": 44.1292049,
+"tags": {
+"name": "فندق ريمان السياحي",
+"name:en": "Riman Hotel",
+"tourism": "hotel",
+"addr:street": "طريق صنعاء تعز"
+}
+},
+{
+"osm": "node/6404985185",
+"lat": 13.5822141,
+"lon": 44.0126123,
+"tags": {
+"name": "فندق آسيا السياحي",
+"name:en": "Asia Hotel",
+"tourism": "hotel",
+"addr:street": "شارع التحرير"
+}
+},
+{
+"osm": "node/6405033286",
+"lat": 14.5502335,
+"lon": 49.1720507,
+"tags": {
+"name": "شقة9عمارة2 عمائر الصالح",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6418186990",
+"lat": 12.8348557,
+"lon": 44.9514019,
+"tags": {
+"name": "فندق القصر",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6418981390",
+"lat": 12.8504045,
+"lon": 44.9736618,
+"tags": {
+"name": "فندق قلب عدن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6419106891",
+"lat": 14.5310621,
+"lon": 44.4000626,
+"tags": {
+"name": "فندق قصر غمدان",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6419118756",
+"lat": 14.5394373,
+"lon": 44.3988113,
+"tags": {
+"name": "فندق برج العرب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6431661785",
+"lat": 15.3600925,
+"lon": 44.1744221,
+"tags": {
+"name": "قصر ازال",
+"name:ar": "فندق قصر ازال",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6476679287",
+"lat": 15.3053677,
+"lon": 44.2008329,
+"tags": {
+"name": "فندق ماجك ستار",
+"name:en": "Magic Star Hotel",
+"tourism": "hotel",
+"phone": "01435666",
+"addr:street": "شارع 14 أكتوبر",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/6503382587",
+"lat": 14.2728664,
+"lon": 43.4127101,
+"tags": {
+"name": "بيت الصياد",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/6510656588",
+"lat": 14.3051069,
+"lon": 43.7369832,
+"tags": {
+"name": "IbrahimAlHaj",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/6510668390",
+"lat": 14.5202532,
+"lon": 43.9710525,
+"tags": {
+"name": "المهلالة",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/6515821693",
+"lat": 15.947558,
+"lon": 43.4358711,
+"tags": {
+"name": "بيت بشير",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6515843887",
+"lat": 14.8376181,
+"lon": 42.9518431,
+"tags": {
+"name": "سكن الشركه السنابل",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6516544287",
+"lat": 12.8668582,
+"lon": 44.9709772,
+"tags": {
+"name": "فندق رمال",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6518580188",
+"lat": 15.9685778,
+"lon": 48.9968707,
+"tags": {
+"name": "بيت شوقي باجبير المهندس",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6532425185",
+"lat": 15.4686711,
+"lon": 43.5449042,
+"tags": {
+"name": "فندق الماجد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6542201787",
+"lat": 12.7027329,
+"lon": 43.753725,
+"tags": {
+"name": "فندق مضيق باب المندب",
+"name:ar": "فندق مضيق باب المندب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6548055285",
+"lat": 14.7901746,
+"lon": 42.9428339,
+"tags": {
+"name": "فندق الفخامة",
+"tourism": "hotel",
+"addr:street": "شارع الميناء"
+}
+},
+{
+"osm": "node/6560953690",
+"lat": 13.9696242,
+"lon": 44.1541212,
+"tags": {
+"name": "التاج الملكي",
+"name:en": "Al shapi",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6567280143",
+"lat": 12.8676295,
+"lon": 44.9954765,
+"tags": {
+"name": "فندق واستراحة الهاشمي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6580428186",
+"lat": 13.4548058,
+"lon": 44.1768942,
+"tags": {
+"name": "فندق دريم بلازا",
+"tourism": "hotel",
+"addr:street": "طريق عدن - تعز"
+}
+},
+{
+"osm": "node/6597092186",
+"lat": 13.9698664,
+"lon": 44.1540883,
+"tags": {
+"name": "القصر الملكي ( sh )",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6597095885",
+"lat": 13.4520761,
+"lon": 44.1796589,
+"tags": {
+"name": "فندق المياس",
+"tourism": "hotel",
+"addr:street": "طريق جعفر قحفة الكسير"
+}
+},
+{
+"osm": "node/6604549612",
+"lat": 13.6853029,
+"lon": 44.7253862,
+"tags": {
+"name": "قرية الدرجة",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/6641069740",
+"lat": 15.3160083,
+"lon": 44.2319092,
+"tags": {
+"name": "فندق سكاي سيتي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6648268930",
+"lat": 12.8634678,
+"lon": 44.9821431,
+"tags": {
+"name": "الإخوان",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6662964952",
+"lat": 12.8783814,
+"lon": 44.9784726,
+"tags": {
+"name": "فندق السفينة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6670056186",
+"lat": 15.3070539,
+"lon": 44.1890398,
+"tags": {
+"name": "سكاي لاين السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6695205585",
+"lat": 15.2947311,
+"lon": 44.2375693,
+"tags": {
+"name": "فندق الشذروان",
+"name:en": "ALSHATHRWAN HOTEL",
+"tourism": "hotel",
+"addr:street": "شارع 22 أيار"
+}
+},
+{
+"osm": "node/6697665885",
+"lat": 14.7995009,
+"lon": 42.9570115,
+"tags": {
+"name": "فندق عزيز",
+"name:en": "Aziz Hotel",
+"tourism": "hotel",
+"addr:street": "شارع شمسان"
+}
+},
+{
+"osm": "node/6710777285",
+"lat": 16.2115859,
+"lon": 52.1889059,
+"tags": {
+"name": "فندق القصر",
+"name:en": "hotel alqaser",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6715168985",
+"lat": 16.6303602,
+"lon": 53.0214231,
+"tags": {
+"name": "فندق باب السلام",
+"name:en": "Bab alsam hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6720046792",
+"lat": 13.9612462,
+"lon": 44.1880424,
+"tags": {
+"name": "صالة الغزالي",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/6762153789",
+"lat": 15.3027738,
+"lon": 44.2256381,
+"tags": {
+"name": "النبيل",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6762153790",
+"lat": 15.383117,
+"lon": 44.2179466,
+"tags": {
+"name": "فندق خليجي عشرين",
+"name:en": "Hotel Gulf Twenty",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6776901387",
+"lat": 12.8689806,
+"lon": 44.9714667,
+"tags": {
+"name": "العاصمة عدن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6796109885",
+"lat": 15.4616102,
+"lon": 45.3263939,
+"tags": {
+"name": "فندق وأجنحة الأسطورة",
+"name:en": "Ostura Hotel & Suites",
+"name:ar": "فندق واجنحة الاسطوره",
+"tourism": "hotel",
+"website": "https://jamal-alrufaid.blogspot.com/2019/09/blog-post.html?m=1",
+"phone": "06 305326",
+"addr:street": "بداية شارع 26"
+}
+},
+{
+"osm": "node/6851828493",
+"lat": 17.7816916,
+"lon": 52.4914825,
+"tags": {
+"name": "فندق هوليدي ان",
+"name:en": "holly dean hotel",
+"tourism": "hotel",
+"addr:street": "طريق شحن - سيئون"
+}
+},
+{
+"osm": "node/6872484985",
+"lat": 15.9466044,
+"lon": 48.7839311,
+"tags": {
+"name": "فندق دبي سيتي",
+"name:en": "hotel",
+"tourism": "hotel",
+"addr:street": "شارع القصر"
+}
+},
+{
+"osm": "node/6879066885",
+"lat": 15.459872,
+"lon": 45.3255406,
+"tags": {
+"name": "فندق اللوتس مأرب",
+"name:en": "Lotus Hotel Marib",
+"name:ar": "فندق اللوتس مأرب",
+"tourism": "hotel",
+"addr:street": "شارع 26"
+}
+},
+{
+"osm": "node/691671319",
+"lat": 13.5922812,
+"lon": 44.0413062,
+"tags": {
+"name": "فندق سوفيتل",
+"name:en": "Al Saeed Hotel (destroyed)",
+"name:ar": "سوفيتل",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6917303985",
+"lat": 15.3499517,
+"lon": 44.2067407,
+"tags": {
+"name": "فندق الشامي بلازا",
+"name:ar": "فندق الشميري بلازا",
+"tourism": "hotel",
+"phone": "+967771919475",
+"addr:street": "جسر الصداقة",
+"addr:housenumber": "01279100"
+}
+},
+{
+"osm": "node/692135957",
+"lat": 15.3014589,
+"lon": 44.1816904,
+"tags": {
+"name": "فندق كراون سويت",
+"name:en": "Crown Suite Hotel",
+"name:ar": "فندق كراون سويت",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/692135970",
+"lat": 15.3082177,
+"lon": 44.1911253,
+"tags": {
+"name": "فندق إسطنبول",
+"name:en": "Istanbul Hotel",
+"name:ar": "فندق إسطنبول",
+"tourism": "hotel",
+"addr:street": "شارع حدة",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/6924082885",
+"lat": 15.988222,
+"lon": 43.9619842,
+"tags": {
+"name": "فندق السلام-خمر",
+"name:en": "Al Salam Hotel - Wine",
+"name:ar": "فندق السلام-خمر",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937218318",
+"lat": 14.547632,
+"lon": 49.120545,
+"tags": {
+"name": "فندق الأحقاف",
+"name:en": "Funduq al Ahqaf",
+"name:ar": "فندق الأحقاف",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937218377",
+"lat": 15.355769,
+"lon": 44.194555,
+"tags": {
+"name": "فندق دار الحمد",
+"name:en": "Funduq Dar al Hamad",
+"name:ar": "فندق دار الحمد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224209",
+"lat": 14.798411,
+"lon": 42.94859,
+"tags": {
+"name": "فندق الحديدة",
+"name:en": "Funduq al Hudaydah",
+"name:ar": "فندق الحديدة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224215",
+"lat": 14.800029,
+"lon": 42.944719,
+"tags": {
+"name": "فندق الأخوة",
+"name:en": "Funduq al Ikhwah",
+"name:ar": "فندق الأخوة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224221",
+"lat": 15.304067,
+"lon": 44.183645,
+"tags": {
+"name": "فندق رمادا حدة",
+"name:en": "Funduq Ramada Haddah",
+"name:ar": "فندق رمادا حدة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224308",
+"lat": 15.349368,
+"lon": 44.20591,
+"tags": {
+"name": "فندق تاج سبأ السياحي",
+"name:en": "Funduq Saba'",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224340",
+"lat": 16.209573,
+"lon": 52.180459,
+"tags": {
+"name": "فندق الجند",
+"name:en": "Funduq al Jund",
+"name:ar": "فندق الجند",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224343",
+"lat": 14.799999,
+"lon": 42.94439,
+"tags": {
+"name": "فندق البرج",
+"name:en": "Funduq al Burj",
+"name:ar": "فندق البرج",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224346",
+"lat": 14.795814,
+"lon": 42.953912,
+"tags": {
+"name": "فندق الروضة",
+"name:en": "Funduq ar Rawdah",
+"name:ar": "فندق الروضة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224358",
+"lat": 14.515335,
+"lon": 49.154956,
+"tags": {
+"name": "فندق حضرموت",
+"name:en": "Funduq Hadramawt",
+"name:ar": "فندق حضرموت",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224472",
+"lat": 15.344513,
+"lon": 44.18553,
+"tags": {
+"name": "فندق بانوراما صنعاء",
+"name:en": "Funduq Banurama San`a'",
+"name:ar": "فندق بانوراما صنعاء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224483",
+"lat": 15.458749,
+"lon": 45.32697,
+"tags": {
+"name": "فندق أرض الجنتين",
+"name:en": "Garden Land Hotel",
+"name:ar": "فندق أرض الجنتين",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224484",
+"lat": 14.548834,
+"lon": 49.12764,
+"tags": {
+"name": "فندق الشعب",
+"name:en": "People's Hotel",
+"name:ar": "فندق الشعب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224490",
+"lat": 12.790739,
+"lon": 44.987113,
+"tags": {
+"name": "فندق 26 سبتمبر",
+"name:en": "26th September Hotel",
+"name:ar": "فندق 26 سبتمبر",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224494",
+"lat": 16.210142,
+"lon": 52.181276,
+"tags": {
+"name": "فندق الغيضة",
+"name:en": "Funduq al Ghaydah",
+"name:ar": "فندق الغيضة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224495",
+"lat": 12.78103,
+"lon": 45.034645,
+"tags": {
+"name": "فندق قصر الجزيرة",
+"name:en": "Funduq Qasr al Jazirah",
+"name:ar": "فندق قصر الجزيرة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224587",
+"lat": 14.799907,
+"lon": 42.943982,
+"tags": {
+"name": "فندق البحر الأحمر",
+"name:en": "Funduq al Bahr al Ahmar",
+"name:ar": "فندق البحر الأحمر",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224621",
+"lat": 14.800033,
+"lon": 42.944939,
+"tags": {
+"name": "فندق بريستول",
+"name:en": "Funduq Bristul",
+"name:ar": "فندق بريستول",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224622",
+"lat": 14.792239,
+"lon": 42.96131,
+"tags": {
+"name": "فندق ومنتجع إمباسادور",
+"name:en": "Imbasadur Hotel",
+"tourism": "hotel",
+"addr:street": "شارع صنعاء",
+"addr:city": "الحديدة"
+}
+},
+{
+"osm": "node/6937224624",
+"lat": 14.789017,
+"lon": 42.967161,
+"tags": {
+"name": "فندق تاج أوسان",
+"name:en": "Funduq Taj Awsan",
+"name:ar": "فندق تاج أوسان",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224625",
+"lat": 14.805711,
+"lon": 42.9417488,
+"tags": {
+"name": "فندق الميناء",
+"name:en": "Funduq al Mina'",
+"name:ar": "فندق الميناء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224626",
+"lat": 14.805376,
+"lon": 42.932157,
+"tags": {
+"name": "فندق الساحل",
+"name:en": "Funduq as Sahil",
+"name:ar": "فندق الساحل",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224635",
+"lat": 12.772009,
+"lon": 44.994666,
+"tags": {
+"name": "موتيل شمس",
+"name:en": "Shams Motel",
+"name:ar": "موتيل شمس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6937224636",
+"lat": 12.790652,
+"lon": 44.985729,
+"tags": {
+"name": "فندق الهلال",
+"name:en": "Al Hilal Hotel",
+"name:ar": "فندق الهلال",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6940289685",
+"lat": 15.9335441,
+"lon": 48.7956789,
+"tags": {
+"name": "فندق سيون بلازا",
+"name:en": "Seiyun Plaza Hotel",
+"tourism": "hotel",
+"addr:housenumber": "+9675400791/2/3"
+}
+},
+{
+"osm": "node/694537261",
+"lat": 13.5848984,
+"lon": 44.0355501,
+"tags": {
+"name": "فندق أسكر للسياحة",
+"name:en": "Askor Tourism Hotel and Suites",
+"name:ar": "فندق أسكر للسياحة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6945375986",
+"lat": 14.5582717,
+"lon": 44.3906062,
+"tags": {
+"name": "فندق هاي ستار",
+"name:en": "High Star Hotel",
+"tourism": "hotel",
+"addr:street": "طريق صنعاء تعز"
+}
+},
+{
+"osm": "node/695827035",
+"lat": 13.5860715,
+"lon": 44.0381438,
+"tags": {
+"name": "فندق القصر السياحي",
+"name:en": "Al Kasr Tourist Hotel and Suites",
+"name:ar": "فندق القصر السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/695827039",
+"lat": 13.586966,
+"lon": 44.0416832,
+"tags": {
+"name": "فندق روما السياحي",
+"name:en": "Roma Tourism Suites Hotel",
+"name:ar": "فندق روما السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/695827044",
+"lat": 13.586849,
+"lon": 44.0413479,
+"tags": {
+"name": "فندق باريس",
+"name:en": "Paris Hotel and Suites",
+"name:ar": "فندق باريس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/695827051",
+"lat": 13.5878921,
+"lon": 44.0420975,
+"tags": {
+"name": "فندق الأندلس السياحي",
+"name:en": "Al Andalus Suites and Hotel",
+"name:ar": "فندق الأندلس السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/695827054",
+"lat": 13.5876015,
+"lon": 44.0430878,
+"tags": {
+"name": "فندق الحجاجي السياحي",
+"name:en": "Al Hagagi Tourism Hotel",
+"name:ar": "فندق الحجاجي السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6967364785",
+"lat": 14.5427435,
+"lon": 49.1268795,
+"tags": {
+"name": "Grand Yemen Hotel",
+"tourism": "hotel",
+"addr:street": "شارع الخور"
+}
+},
+{
+"osm": "node/697093464",
+"lat": 13.5842668,
+"lon": 44.0354439,
+"tags": {
+"name": "Mio East Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6987028085",
+"lat": 12.8141044,
+"lon": 45.0425857,
+"tags": {
+"name": "فندق القصر الملكي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6988071896",
+"lat": 15.30553,
+"lon": 44.2338603,
+"tags": {
+"name": "فندق نبلاء اليمن",
+"tourism": "motel",
+"addr:street": "شارع بينون"
+}
+},
+{
+"osm": "node/699025797",
+"lat": 12.7690599,
+"lon": 44.9903977,
+"tags": {
+"name": "فندق الساحل الذهبي",
+"name:en": "Gold Mohur Hotel",
+"name:ar": "فندق الساحل الذهبي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/700247447",
+"lat": 13.5751811,
+"lon": 44.0062038,
+"tags": {
+"name": "فندق رشيد تاور",
+"name:en": "Rashid Tower Hotel",
+"name:ar": "فندق رشيد تاور",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/700247450",
+"lat": 13.5747786,
+"lon": 44.0102711,
+"tags": {
+"name": "فندق تاج شمسان",
+"name:en": "Taj Shamsan Hotel",
+"name:ar": "فندق تاج شمسان",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7015381811",
+"lat": 16.9379768,
+"lon": 43.7547973,
+"tags": {
+"name": "الشارقة مول للمواد الغذائية",
+"name:en": "Sharjah Mall for Foodstuffs",
+"name:ar": "الشارقة مول للمواد الغذائية",
+"tourism": "hotel",
+"phone": "+967751294",
+"addr:street": "Mufrat At Tahl"
+}
+},
+{
+"osm": "node/702295205",
+"lat": 13.5762502,
+"lon": 44.0117414,
+"tags": {
+"name": "فندق اليمن السياحي",
+"name:en": "Yemen Tourist Hotel",
+"name:ar": "فندق اليمن السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/702295207",
+"lat": 13.5765341,
+"lon": 44.0116031,
+"tags": {
+"name": "فندق الوليد",
+"name:en": "Al Walid Hotel",
+"name:ar": "فندق الوليد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/702295208",
+"lat": 13.5787829,
+"lon": 44.012419,
+"tags": {
+"name": "فندق الشريف السياحي",
+"name:en": "Al Shareef Tourist Hotel",
+"name:ar": "فندق الشريف السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/702330464",
+"lat": 16.2094821,
+"lon": 52.1812466,
+"tags": {
+"name": "فندق تاج بلازا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/702352472",
+"lat": 14.5284498,
+"lon": 49.1368942,
+"tags": {
+"name": "Al Salama Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/703550764",
+"lat": 15.948617,
+"lon": 48.7916686,
+"tags": {
+"name": "Tower Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/703550765",
+"lat": 15.9497998,
+"lon": 48.8001819,
+"tags": {
+"name": "فندق السلامه",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/703604776",
+"lat": 12.7816637,
+"lon": 45.032908,
+"tags": {
+"name": "Gulf Hotel",
+"name:en": "Gulf Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/703619318",
+"lat": 13.5779345,
+"lon": 44.0048871,
+"tags": {
+"name": "فندق رويال",
+"name:en": "Royal Hotel",
+"name:ar": "فندق رويال",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/704275924",
+"lat": 15.3487195,
+"lon": 44.2046816,
+"tags": {
+"name": "فندق الإخوة",
+"name:en": "Al Ikhwa Hotel",
+"name:ar": "فندق الإخوة",
+"tourism": "hotel",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/7049943786",
+"lat": 16.2094485,
+"lon": 52.1821953,
+"tags": {
+"name": "فندق الخليج",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7090689886",
+"lat": 15.2979467,
+"lon": 44.2379119,
+"tags": {
+"name": "فندق برجايا",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/7146562588",
+"lat": 15.3157161,
+"lon": 44.2311584,
+"tags": {
+"name": "فندق سكاي سيتي",
+"name:en": "Sky city",
+"tourism": "hotel",
+"addr:street": "شارع تعز"
+}
+},
+{
+"osm": "node/7212838685",
+"lat": 14.7928781,
+"lon": 42.9598407,
+"tags": {
+"name": "فندق وأجنحة الشرق الأوسط",
+"name:en": "AL-SHARQ HOTEL",
+"tourism": "hotel",
+"addr:street": "طريق المطار",
+"addr:city": "الحديدة"
+}
+},
+{
+"osm": "node/7245316085",
+"lat": 12.8272176,
+"lon": 45.0455234,
+"tags": {
+"name": "فندق جبال الهملايا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7245938685",
+"lat": 12.8290644,
+"lon": 45.0463199,
+"tags": {
+"name": "فندق جبال الهملايا السياحي",
+"tourism": "hotel",
+"addr:street": "ساحل ابين"
+}
+},
+{
+"osm": "node/7246999285",
+"lat": 14.9325,
+"lon": 45.4992611,
+"tags": {
+"name": "فندق حريب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7256301985",
+"lat": 12.8705342,
+"lon": 44.9879358,
+"tags": {
+"name": "فندق الحسين رويال",
+"name:en": "ALHUSSEIN ROYAL HOTEL",
+"tourism": "hotel",
+"addr:street": "دوار القاهرة"
+}
+},
+{
+"osm": "node/7271204285",
+"lat": 15.4019894,
+"lon": 44.1807786,
+"tags": {
+"name": "مطعم وأجنحة رافلز إن",
+"tourism": "hotel",
+"addr:street": "شارع الستين",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/7431337485",
+"lat": 15.4567475,
+"lon": 45.3254471,
+"tags": {
+"name": "فندق السلطان",
+"name:en": "Sultan Hotel",
+"name:ar": "فندق السلطان",
+"tourism": "hotel",
+"addr:street": "شارع المؤسسة الاقتصادية"
+}
+},
+{
+"osm": "node/7445083689",
+"lat": 15.3358565,
+"lon": 44.2166239,
+"tags": {
+"name": "فندق نايس بلازا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/760287614",
+"lat": 15.3142522,
+"lon": 44.2391884,
+"tags": {
+"name": "فندق ريجنسي",
+"name:en": "Regenssy hotel",
+"name:ar": "فندق ريجنسي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/761134875",
+"lat": 15.3123177,
+"lon": 44.2334474,
+"tags": {
+"name": "فندق السفينة",
+"name:ar": "فندق السفينة",
+"tourism": "hotel",
+"addr:street": "شارع السفينة"
+}
+},
+{
+"osm": "node/761134983",
+"lat": 15.311169,
+"lon": 44.2330933,
+"tags": {
+"name": "فندق الشام",
+"name:en": "Sham Hotel",
+"name:ar": "فندق الشام",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/761135861",
+"lat": 15.3133526,
+"lon": 44.2355717,
+"tags": {
+"name": "فندق تونس الحديث",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/761135942",
+"lat": 15.3134766,
+"lon": 44.2360116,
+"tags": {
+"name": "فندق جدة",
+"name:ar": "فندق جدة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/761993223",
+"lat": 15.3123512,
+"lon": 44.2339948,
+"tags": {
+"name": "فندق دمشق",
+"name:ar": "فندق دمشق",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/765805086",
+"lat": 15.3027793,
+"lon": 44.2358129,
+"tags": {
+"name": "فندق الاستقبال",
+"name:en": "Alestqbal Hotel",
+"name:ar": "فندق الاستقبال",
+"tourism": "hotel",
+"addr:street": "شارع تعز"
+}
+},
+{
+"osm": "node/7668041903",
+"lat": 15.3691712,
+"lon": 44.1908246,
+"tags": {
+"name": "فندق كمفورت",
+"name:en": "Comfort Hotel",
+"name:ar": "فندق كمفورت",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7669718688",
+"lat": 15.3141086,
+"lon": 44.2384004,
+"tags": {
+"name": "فندق قصر المسافر السياحي",
+"name:en": "ALMOUSAFER HOTEL",
+"tourism": "hotel",
+"addr:street": "شارع السفينة"
+}
+},
+{
+"osm": "node/7684326793",
+"lat": 15.6980501,
+"lon": 43.6087473,
+"tags": {
+"name": "فندق حجة السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7685177274",
+"lat": 15.6932867,
+"lon": 43.6024472,
+"tags": {
+"name": "فندق الواحة الخضراء",
+"name:en": "Green Oasis Hotel",
+"name:ar": "فندق الواحة الخضراء",
+"tourism": "hotel",
+"addr:street": "الشارع العام",
+"addr:city": "حجة"
+}
+},
+{
+"osm": "node/7685186824",
+"lat": 15.6934962,
+"lon": 43.6034398,
+"tags": {
+"name": "فندق الشرفين",
+"name:en": "Al Sharafeen Hotel",
+"name:ar": "فندق الشرفين",
+"tourism": "hotel",
+"addr:street": "الدائري",
+"addr:city": "حجة"
+}
+},
+{
+"osm": "node/7687163419",
+"lat": 13.96756,
+"lon": 44.17852,
+"tags": {
+"name": "فندق الحي الراقي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7690860995",
+"lat": 15.6931533,
+"lon": 43.605354,
+"tags": {
+"name": "فندق السويدي",
+"name:en": "Swedish Hotel",
+"name:ar": "فندق السويدي",
+"tourism": "hotel",
+"addr:street": "الشارع العام",
+"addr:city": "حجة"
+}
+},
+{
+"osm": "node/7730273440",
+"lat": 15.3491114,
+"lon": 44.2081997,
+"tags": {
+"name": "فندق وأجنحة الديرة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7803127366",
+"lat": 16.6669025,
+"lon": 53.0963888,
+"tags": {
+"name": "فندق استراحة الفيصل",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/7803135151",
+"lat": 16.2105075,
+"lon": 52.1813823,
+"tags": {
+"name": "فندق الوفاء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7838723685",
+"lat": 12.8861928,
+"lon": 44.979686,
+"tags": {
+"name": "فندق الماسه",
+"name:en": "Al-Masah Hotel",
+"tourism": "hotel",
+"addr:street": "N1"
+}
+},
+{
+"osm": "node/7916813629",
+"lat": 14.0641577,
+"lon": 47.9948269,
+"tags": {
+"name": "فندق مجمع النجار",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/7924258485",
+"lat": 13.3237632,
+"lon": 43.2662006,
+"tags": {
+"name": "فندق المخاء",
+"name:en": "Al-Mukha Hotel",
+"name:ar": "فندق المخاء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8018667585",
+"lat": 15.2927282,
+"lon": 44.2348996,
+"tags": {
+"name": "فندق ذوريدان",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8026160887",
+"lat": 15.28902,
+"lon": 44.2408664,
+"tags": {
+"name": "فندق بوديل السياحي",
+"tourism": "hotel",
+"addr:street": "شارع تعز",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/8059190587",
+"lat": 15.7253826,
+"lon": 43.0304371,
+"tags": {
+"name": "بيت الحكمي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8059190588",
+"lat": 15.7261505,
+"lon": 43.0304589,
+"tags": {
+"name": "ابراهيم عابد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8059190685",
+"lat": 15.7254029,
+"lon": 43.03048,
+"tags": {
+"name": "الحكمي",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/8069002485",
+"lat": 13.2164875,
+"lon": 44.115259,
+"tags": {
+"name:en": "الشمايتين",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8075672917",
+"lat": 14.8137443,
+"lon": 42.9593858,
+"tags": {
+"name": "فندق الضيافة",
+"name:en": "Diafa Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8093876519",
+"lat": 15.2997802,
+"lon": 44.2524823,
+"tags": {
+"name": "فندق وأجنحة الفيصلية",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8234802917",
+"lat": 14.7982019,
+"lon": 42.9524411,
+"tags": {
+"name": "ابراج الشرق",
+"tourism": "motel",
+"addr:street": "شارع الحكيمي"
+}
+},
+{
+"osm": "node/8242468917",
+"lat": 15.3380181,
+"lon": 44.2188947,
+"tags": {
+"name": "فندق لؤلؤة صنعاء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8243253917",
+"lat": 16.2086071,
+"lon": 52.1921194,
+"tags": {
+"name": "فندق نجوم الخليج",
+"name:en": "Gulf Stars Hotel",
+"tourism": "hotel",
+"phone": "+967712749933",
+"addr:street": "شارع الزعفران، الغيضه"
+}
+},
+{
+"osm": "node/8244225917",
+"lat": 14.8025018,
+"lon": 42.9434555,
+"tags": {
+"name": "فندق الإخوة",
+"name:en": "Alikhwa Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8273964017",
+"lat": 15.3024672,
+"lon": 44.2646531,
+"tags": {
+"name": "صاله احمد غالب الحمزي",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/8329204318",
+"lat": 12.8371527,
+"lon": 45.0470265,
+"tags": {
+"name": "فندق صن شاين",
+"name:en": "Sunshine Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8331316918",
+"lat": 15.4621642,
+"lon": 45.321602,
+"tags": {
+"name": "فندق اليمامة",
+"name:en": "Al Yamamah Hotel",
+"name:ar": "فندق اليمامة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8337159317",
+"lat": 15.4691052,
+"lon": 45.3263812,
+"tags": {
+"name": "فندق الرمال الذهبية",
+"tourism": "hotel",
+"addr:street": "طريق صنعاء - مارب"
+}
+},
+{
+"osm": "node/8360737719",
+"lat": 14.0802621,
+"lon": 44.6717409,
+"tags": {
+"name": "فندق الشريف",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8360738417",
+"lat": 15.3572398,
+"lon": 44.1710728,
+"tags": {
+"name": "سكن احمد عبدة الفظل جامعة العلوم",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/8383195026",
+"lat": 15.3006543,
+"lon": 44.2316626,
+"tags": {
+"name": "صالة السيادة",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/8390293917",
+"lat": 13.5747743,
+"lon": 44.0102811,
+"tags": {
+"name": "فندق شمسان",
+"name:en": "Shamsan Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8397323646",
+"lat": 15.4546481,
+"lon": 45.3214578,
+"tags": {
+"name": "فندق مأرب جاردن",
+"name:en": "Marib Garden Hotel",
+"name:ar": "فندق مأرب جاردن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8403643309",
+"lat": 15.4597035,
+"lon": 45.3210641,
+"tags": {
+"name": "فندق مارينا",
+"name:en": "Marina Hotel",
+"name:ar": "فندق مارينا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8454042017",
+"lat": 12.8129803,
+"lon": 45.0434979,
+"tags": {
+"name": "فندق رويال ان",
+"name:en": "Royal inn",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8466633817",
+"lat": 13.2163337,
+"lon": 44.1157011,
+"tags": {
+"name": "فندق وأجنحة الشمايتين",
+"name:en": "Shamaiatain hotel",
+"tourism": "hotel",
+"addr:street": "التربة"
+}
+},
+{
+"osm": "node/8507690018",
+"lat": 15.4663022,
+"lon": 44.2381436,
+"tags": {
+"name": "ايمن المصري",
+"tourism": "hostel",
+"addr:street": "شارع الخمسين"
+}
+},
+{
+"osm": "node/8514256918",
+"lat": 13.4485476,
+"lon": 44.1845485,
+"tags": {
+"name": "الحجوف",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/8533752817",
+"lat": 15.4235242,
+"lon": 44.198256,
+"tags": {
+"name": "فندق ليالي رويال",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8554744718",
+"lat": 13.9719378,
+"lon": 44.1753728,
+"tags": {
+"name": "فندق فلسطين",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8564858417",
+"lat": 13.782662,
+"lon": 45.1306794,
+"tags": {
+"name": "ديوان الشيخ عبدالرحمن الدغفلي",
+"name:en": "Office of Sheikh Abdul Rahman Al-Daghafli",
+"tourism": "guest_house",
+"addr:street": "قرية الزمعر"
+}
+},
+{
+"osm": "node/8574290517",
+"lat": 12.8224186,
+"lon": 45.0442719,
+"tags": {
+"name": "فندق اللؤلؤة",
+"tourism": "hotel",
+"addr:street": "ساحل ابين"
+}
+},
+{
+"osm": "node/8611488217",
+"lat": 15.3827452,
+"lon": 44.2266161,
+"tags": {
+"name": "فندق لمسات",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8613400817",
+"lat": 13.9339717,
+"lon": 43.822593,
+"tags": {
+"name": "الشعب",
+"name:en": "alshiab",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/8633702717",
+"lat": 15.3882213,
+"lon": 44.232819,
+"tags": {
+"name": "عمارة محمد الحبيشي",
+"tourism": "hostel",
+"addr:street": "شارع النصر"
+}
+},
+{
+"osm": "node/8681170717",
+"lat": 13.6589009,
+"lon": 44.1582826,
+"tags": {
+"name": "منزل",
+"name:en": "Home",
+"tourism": "hostel",
+"addr:street": "Alhoban St"
+}
+},
+{
+"osm": "node/8681210521",
+"lat": 13.658884,
+"lon": 44.1582845,
+"tags": {
+"name": "منزل عبدالحق سعيد العريقي",
+"name:en": "Abdulhaq Saeed Alariki Home",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/8703670720",
+"lat": 15.6987854,
+"lon": 44.0659347,
+"tags": {
+"name": "ذيفان بني عدوان",
+"name:en": "defan adwan",
+"tourism": "hostel",
+"phone": "772520007",
+"addr:street": "شارع بني عدوان",
+"addr:housenumber": "772520007"
+}
+},
+{
+"osm": "node/8707574618",
+"lat": 14.0805368,
+"lon": 44.1025208,
+"tags": {
+"name": "مُحمَّد   أبوحُليقَـــــــهْ",
+"name:en": "Mohammed abuholiqa",
+"tourism": "guest_house",
+"phone": "770008652"
+}
+},
+{
+"osm": "node/8750095103",
+"lat": 15.321367,
+"lon": 44.2244539,
+"tags": {
+"name": "فندق برج الحياة",
+"tourism": "hotel",
+"addr:street": "شارع 17",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/8755025618",
+"lat": 13.832789,
+"lon": 45.2309753,
+"tags": {
+"name": "فندق معبسي",
+"tourism": "hotel",
+"phone": "712287767",
+"addr:housenumber": "738093529"
+}
+},
+{
+"osm": "node/8809437917",
+"lat": 15.3088714,
+"lon": 44.2406988,
+"tags": {
+"name": "فندق واجنحة دار المضيف",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8829389117",
+"lat": 14.0876583,
+"lon": 44.6675591,
+"tags": {
+"name": "بابل",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8830571217",
+"lat": 12.8113924,
+"lon": 45.0427104,
+"tags": {
+"name": "فندق الواتس ( Sh )",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8832037817",
+"lat": 12.8738633,
+"lon": 44.9752519,
+"tags": {
+"name": "فندق مدينه عدن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8868892017",
+"lat": 15.3087561,
+"lon": 44.1919814,
+"tags": {
+"name": "فندق روز هوليدي إن",
+"name:en": "Rose Holiday Inn",
+"tourism": "hotel",
+"website": "http://holiday in.net",
+"phone": "01420002",
+"addr:street": "شارع حدة",
+"addr:housenumber": "005",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/8882598617",
+"lat": 15.3254052,
+"lon": 44.2266539,
+"tags": {
+"name": "فندق مدينة ازال",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8893469020",
+"lat": 12.8218627,
+"lon": 45.0442243,
+"tags": {
+"name": "فندق الكورنيش",
+"name:en": "hotel alkornich",
+"tourism": "hotel",
+"phone": "+670 227 6816",
+"addr:street": "ساحل ابين",
+"addr:housenumber": "044"
+}
+},
+{
+"osm": "node/8895605417",
+"lat": 12.8961216,
+"lon": 44.9828435,
+"tags": {
+"name": "فندق النخيل السياحي 2",
+"name:en": "alnkile hotel 2",
+"tourism": "hotel",
+"phone": "+967 2307355",
+"addr:street": "جولة دار سعد",
+"addr:housenumber": "005"
+}
+},
+{
+"osm": "node/8930159618",
+"lat": 15.3938221,
+"lon": 44.1349476,
+"tags": {
+"name": "أرضية في حارة زينب 3لبن على ش14 بطول 14",
+"tourism": "guest_house",
+"addr:housenumber": "14"
+}
+},
+{
+"osm": "node/8936242717",
+"lat": 15.4678482,
+"lon": 43.5427965,
+"tags": {
+"name": "فندق المحويت",
+"name:en": "Almahweet Hotel",
+"tourism": "hotel",
+"addr:street": "901"
+}
+},
+{
+"osm": "node/8948739618",
+"lat": 12.8654142,
+"lon": 44.999086,
+"tags": {
+"name": "فندق جمانة رويال",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/8999521218",
+"lat": 15.3420549,
+"lon": 44.2187127,
+"tags": {
+"name": "فندق تاج حضرموت",
+"tourism": "hotel",
+"addr:street": "شارع تعز"
+}
+},
+{
+"osm": "node/9001393417",
+"lat": 15.8777587,
+"lon": 48.6465244,
+"tags": {
+"name": "منزل عبدالله طالب",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/9029904617",
+"lat": 15.3421558,
+"lon": 44.2190276,
+"tags": {
+"name": "فندق قصر الضيافة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9093539617",
+"lat": 12.8207297,
+"lon": 45.043969,
+"tags": {
+"name": "Aden Rose",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9283477635",
+"lat": 13.3189311,
+"lon": 43.2485792,
+"tags": {
+"name": "فندق بن سيف",
+"name:en": "Bin Saif Hotel",
+"name:ar": "فندق بن سيف",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9286596718",
+"lat": 15.4015309,
+"lon": 44.1811922,
+"tags": {
+"name": "فندق كوينز لاند",
+"tourism": "hotel",
+"addr:street": "شارع الستين",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "node/9287123817",
+"lat": 12.8078361,
+"lon": 45.0295424,
+"tags": {
+"name": "فندق الذيباني ( Sh )",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9417665403",
+"lat": 15.3885525,
+"lon": 44.1741955,
+"tags": {
+"name": "المركز الطبي النموذجي الاول",
+"tourism": "hostel",
+"addr:street": "شارع الستين",
+"addr:city": "المدينة الليبية"
+}
+},
+{
+"osm": "node/9431617646",
+"lat": 15.4162562,
+"lon": 44.1860161,
+"tags": {
+"name": "فندق تاج ذهبان",
+"name:ar": "فندق تاج ذهبان",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9500856232",
+"lat": 15.3808072,
+"lon": 44.2451127,
+"tags": {
+"name": "فندق نورماس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9538478617",
+"lat": 14.0796721,
+"lon": 44.1038632,
+"tags": {
+"name": "مُحمَّد بن احمد  أبوحُليقَـــــــهْ",
+"name:en": "Mohammed abuholiqa",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/9559249445",
+"lat": 15.9868516,
+"lon": 43.9626784,
+"tags": {
+"name": "فندق ارض السعيدة",
+"name:en": "Happy Land Hotel",
+"name:ar": "فندق ارض السعيدة",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/9712386531",
+"lat": 13.3207976,
+"lon": 43.2543342,
+"tags": {
+"name": "فندق اضواء اليمن",
+"name:en": "Adwaa Al Yemen Hotel",
+"name:ar": "فندق اضواء اليمن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9722604817",
+"lat": 13.9698307,
+"lon": 44.1540514,
+"tags": {
+"name": "فندق القصر الملكي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/991557327",
+"lat": 14.7822189,
+"lon": 42.9761283,
+"tags": {
+"name": "Hodeidah Land Resort",
+"tourism": "hotel",
+"phone": "03230512"
+}
+},
+{
+"osm": "node/9921556818",
+"lat": 14.8009108,
+"lon": 42.9425095,
+"tags": {
+"name": "فندق سلفر مون",
+"name:en": "Silver Moon Hotel",
+"tourism": "hotel",
+"addr:street": "حديقة الشعب"
+}
+},
+{
+"osm": "node/9935625117",
+"lat": 15.3055964,
+"lon": 44.2334233,
+"tags": {
+"name": "فندق سما دبي",
+"name:en": "Sama dubi Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9954863148",
+"lat": 12.8583358,
+"lon": 45.0022659,
+"tags": {
+"name": "فندق الأحلام السياحي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9966394020",
+"lat": 13.8318575,
+"lon": 45.2302298,
+"tags": {
+"name": "فندق المحمل",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9977288818",
+"lat": 15.3084674,
+"lon": 44.2341135,
+"tags": {
+"name": "فندق رافال",
+"name:en": "Rafal hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9977288917",
+"lat": 15.3121631,
+"lon": 44.233584,
+"tags": {
+"name": "فندق القصر الأبيض",
+"name:en": "White Palace Hotel",
+"tourism": "hotel",
+"phone": "777223110",
+"addr:street": "شارع السفينة",
+"addr:housenumber": "10"
+}
+},
+{
+"osm": "node/998980089",
+"lat": 15.3824331,
+"lon": 44.2298293,
+"tags": {
+"name": "فندق وأجنحة أم القرى",
+"tourism": "hotel",
+"addr:street": "شارع النصر"
+}
+},
+{
+"osm": "node/998984042",
+"lat": 15.3829254,
+"lon": 44.2293451,
+"tags": {
+"name": "فندق انوار المدينة",
+"tourism": "hotel",
+"addr:street": "شارع الجامعة العربية",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "way/1001836833",
+"lat": 14.7616201,
+"lon": 49.6078042,
+"tags": {
+"name": "فندق الأخوين",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1041727947",
+"lat": 13.8750029,
+"lon": 45.2433904,
+"tags": {
+"name": "فندق السلام",
+"name:en": "Salam Hotel",
+"name:ar": "فندق السلام",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1256844130",
+"lat": 15.4593203,
+"lon": 45.3111071,
+"tags": {
+"name": "فندق بلقيس",
+"name:en": "Balqis Hotel",
+"name:ar": "فندق بلقيس",
+"tourism": "hotel",
+"stars": "5"
+}
+},
+{
+"osm": "way/1360667481",
+"lat": 12.9003005,
+"lon": 44.9804496,
+"tags": {
+"name": "فندق تاور زون",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1468843845",
+"lat": 13.3390797,
+"lon": 43.2580228,
+"tags": {
+"name": "hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/151235185",
+"lat": 15.3851214,
+"lon": 44.2303017,
+"tags": {
+"name": "فندق ازال",
+"name:en": "Azal Hotel",
+"name:ar": "فندق ازال",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/173088504",
+"lat": 12.8063665,
+"lon": 45.0284755,
+"tags": {
+"name": "Golden Tulip Aden",
+"name:en": "Golden Tulip Aden",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/173088505",
+"lat": 12.7915357,
+"lon": 45.0392229,
+"tags": {
+"name": "فندق ميركور",
+"name:en": "Mercure Hotel",
+"name:ar": "فندق ميركور",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/173088529",
+"lat": 12.8072439,
+"lon": 45.027754,
+"tags": {
+"name": "فندق كورال",
+"name:ar": "فندق كورال",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/173342508",
+"lat": 14.4953595,
+"lon": 49.0619089,
+"tags": {
+"name": "فندق مكه",
+"name:en": "Makkah Hotel",
+"name:ar": "فندق مكه",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/173342525",
+"lat": 14.5226982,
+"lon": 49.1666201,
+"tags": {
+"name": "Ramada Almukalla",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/173342529",
+"lat": 14.5283411,
+"lon": 49.1655505,
+"tags": {
+"name": "Hadhramaut Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/173342533",
+"lat": 14.5153446,
+"lon": 49.1550013,
+"tags": {
+"name": "Hadhramaut Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/173342540",
+"lat": 14.5530802,
+"lon": 49.1798767,
+"tags": {
+"name": "فندق بحر العرب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/173342541",
+"lat": 14.5300695,
+"lon": 49.1670779,
+"tags": {
+"name": "Ramada Almukalla",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/173342543",
+"lat": 14.5275719,
+"lon": 49.1670564,
+"tags": {
+"name": "Ramada Almukalla",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/205284488",
+"lat": 15.9257355,
+"lon": 48.6281506,
+"tags": {
+"name": "Shibam hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/232722875",
+"lat": 14.5332568,
+"lon": 49.1264927,
+"tags": {
+"name": "فندق دار السلام",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/237754334",
+"lat": 15.362055,
+"lon": 44.2323502,
+"tags": {
+"name": "فندق موفنبيك",
+"name:ar": "فندق موفنبيك",
+"tourism": "hotel",
+"addr:street": "شارع نشوان الحميري"
+}
+},
+{
+"osm": "way/238005696",
+"lat": 15.349478,
+"lon": 44.2058696,
+"tags": {
+"name": "فندق تاج سبا",
+"name:en": "Hotel Taj Sheba",
+"name:ar": "فندق تاج سبا",
+"tourism": "hotel",
+"addr:street": "التحرير"
+}
+},
+{
+"osm": "way/336740857",
+"lat": 15.3003073,
+"lon": 44.1925827,
+"tags": {
+"name": "Albustan Luxurious Suites",
+"name:en": "Al Bustan Hotel",
+"name:ar": "فندق البستان",
+"tourism": "hotel",
+"website": "http://www.albustansuites.net",
+"phone": "009671433200",
+"addr:street": "شارع إيران"
+}
+},
+{
+"osm": "way/422375304",
+"lat": 14.5319475,
+"lon": 49.1259651,
+"tags": {
+"name": "فندق موج",
+"name:en": "Wave Hotel",
+"name:ar": "فندق موج",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/427003017",
+"lat": 12.8076755,
+"lon": 45.0293416,
+"tags": {
+"name": "الذيباني بلازا",
+"name:ar": "الذيباني بلازا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/721921928",
+"lat": 15.2867443,
+"lon": 44.2407738,
+"tags": {
+"name": "الأندلس رويال",
+"name:en": "Alandalus Royal",
+"name:ar": "الأندلس رويال",
+"tourism": "hotel",
+"addr:street": "شارع الحربي",
+"addr:city": "صنعاء"
+}
+},
+{
+"osm": "way/820349367",
+"lat": 14.9125904,
+"lon": 49.983458,
+"tags": {
+"name": "فندق سدرة",
+"name:en": "Seadra Hotel",
+"tourism": "hotel",
+"stars": "3"
+}
+},
+{
+"osm": "way/898072902",
+"lat": 14.8069538,
+"lon": 42.9414022,
+"tags": {
+"name": "فندق حديدة إن",
+"name:en": "Hudaydah Inn Hotel",
+"name:ar": "فندق حديده إن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/913242632",
+"lat": 15.3694458,
+"lon": 44.2287786,
+"tags": {
+"name": "شيراتون صنعاء",
+"name:en": "Sheraton Sana'a",
+"name:ar": "شيراتون صنعاء",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/98378727",
+"lat": 14.5419555,
+"lon": 49.1713405,
+"tags": {
+"name": "Ramada Al Mukalla (Holiday Inn) فندق رمادا",
+"tourism": "hotel"
+}
+}
+]
+}

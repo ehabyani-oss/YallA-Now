@@ -1,0 +1,4202 @@
+{
+"source": "© OpenStreetMap contributors (ODbL), via Geofabrik",
+"hotels": [
+{
+"osm": "node/10127478828",
+"lat": 33.4445722,
+"lon": 35.3941991,
+"tags": {
+"name": "Dar Zefta",
+"name:en": "Dar Zefta",
+"tourism": "guest_house",
+"contact:website": "www.darzefta.com",
+"addr:street": "الزهراني - النبطية أوتوستراد",
+"addr:city": "Nabatieh"
+}
+},
+{
+"osm": "node/10204527416",
+"lat": 34.0180571,
+"lon": 35.632959,
+"tags": {
+"name": "Opera Hotel",
+"name:en": "Opera Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10204531523",
+"lat": 34.021802,
+"lon": 35.629393,
+"tags": {
+"name": "Senator Hotel",
+"name:en": "Senator Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10275984412",
+"lat": 34.2510734,
+"lon": 36.0129995,
+"tags": {
+"name": "View Lodge Bcharre",
+"name:en": "View Lodge Bcharre",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/10607699462",
+"lat": 33.946732,
+"lon": 35.5979426,
+"tags": {
+"name": "Hotel Le Noble",
+"name:en": "Hotel Le Noble",
+"tourism": "hotel",
+"contact:website": "https://hotellenoble.com/",
+"contact:phone": "+961 4 542 750"
+}
+},
+{
+"osm": "node/10716774406",
+"lat": 33.8951159,
+"lon": 35.4821315,
+"tags": {
+"name": "فندق سلطان بالاس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10719306795",
+"lat": 34.018783,
+"lon": 35.6315951,
+"tags": {
+"name": "Aphrodite Hotel",
+"name:en": "Aphrodite Hotel",
+"tourism": "hotel",
+"contact:phone": "+961 9 850 400"
+}
+},
+{
+"osm": "node/10719336014",
+"lat": 34.0194722,
+"lon": 35.6318405,
+"tags": {
+"name": "Romance Hotel",
+"name:en": "Romance Hotel",
+"tourism": "hotel",
+"contact:phone": "+961 9 855 258"
+}
+},
+{
+"osm": "node/10764228316",
+"lat": 33.9663436,
+"lon": 35.6094226,
+"tags": {
+"name": "Grand Gabriel Hotel",
+"name:en": "Grand Gabriel Hotel",
+"tourism": "hotel",
+"contact:phone": "+9619215222"
+}
+},
+{
+"osm": "node/11055378315",
+"lat": 33.8971534,
+"lon": 35.4801724,
+"tags": {
+"name": "Hotel Mayflower",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11057212714",
+"lat": 33.8962877,
+"lon": 35.4857336,
+"tags": {
+"name": "فندق ويكند",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11180964137",
+"lat": 33.5637712,
+"lon": 35.3716527,
+"tags": {
+"name": "أوتيل الشرق",
+"name:en": "Orient Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11199459623",
+"lat": 33.9824228,
+"lon": 35.6269825,
+"tags": {
+"name": "بل أزور",
+"name:en": "Bel Azur",
+"name:ar": "بل أزور",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11225580337",
+"lat": 33.6656627,
+"lon": 35.6704742,
+"tags": {
+"name": "Al Fundok Hotel",
+"tourism": "hotel",
+"website": "http://alfundok.com/",
+"addr:street": "Masser El Chouf"
+}
+},
+{
+"osm": "node/11228679215",
+"lat": 33.8048873,
+"lon": 35.6606325,
+"tags": {
+"name": "Al Sheikh",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11229671839",
+"lat": 34.241752,
+"lon": 35.9691727,
+"tags": {
+"name": "Valley View Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11343897941",
+"lat": 33.9286896,
+"lon": 35.5888191,
+"tags": {
+"name": "Louis V Hotel",
+"name:en": "Louis V Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11442948271",
+"lat": 33.9990306,
+"lon": 35.6442713,
+"tags": {
+"name": "شقتي انا وسهيل في جونيه",
+"tourism": "hotel",
+"addr:street": "تقاطع ساحل علما"
+}
+},
+{
+"osm": "node/11949752029",
+"lat": 33.6683837,
+"lon": 35.6701895,
+"tags": {
+"name": "La Casa Antigua",
+"tourism": "guest_house",
+"website": "https://www.airbnb.fr/rooms/31164624?check_in=2024-07-22&check_out=2024-07-27&guests=1&adults=1&s=67"
+}
+},
+{
+"osm": "node/12104792513",
+"lat": 33.8873739,
+"lon": 35.4759794,
+"tags": {
+"name": "Rawsheh 51",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12214438499",
+"lat": 34.4537916,
+"lon": 35.8096871,
+"tags": {
+"name": "Via Mina",
+"tourism": "hotel",
+"website": "https://www.viamina.com"
+}
+},
+{
+"osm": "node/12304344598",
+"lat": 34.5249747,
+"lon": 36.2907945,
+"tags": {
+"name": "Haykal Al Chambouk",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/12670513383",
+"lat": 34.0157672,
+"lon": 35.6637496,
+"tags": {
+"name": "Beit Wadih",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/12928072707",
+"lat": 34.1057096,
+"lon": 35.9016515,
+"tags": {
+"name": "Guita bed&bloom",
+"tourism": "guest_house",
+"website": "http://www.guita.co/"
+}
+},
+{
+"osm": "node/12928075004",
+"lat": 33.6723143,
+"lon": 35.6712455,
+"tags": {
+"name": "The Donkey Farm Guesthouse",
+"name:en": "The Donkey Farm Guesthouse",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/12928075502",
+"lat": 33.698683,
+"lon": 35.5892115,
+"tags": {
+"name": "بيوتي",
+"name:en": "Bouyouti",
+"tourism": "hotel",
+"website": "https://www.bouyouti.com/",
+"addr:housenumber": "+9613310200"
+}
+},
+{
+"osm": "node/13058055701",
+"lat": 34.1493891,
+"lon": 36.1354912,
+"tags": {
+"name": "Bechwat Motel",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/13273569501",
+"lat": 33.890888,
+"lon": 35.7408349,
+"tags": {
+"name": "بيت ضيافة المتين",
+"name:en": "Mtein Guest House",
+"tourism": "guest_house",
+"addr:street": "Mtein Square"
+}
+},
+{
+"osm": "node/13326190301",
+"lat": 33.9337524,
+"lon": 35.7239819,
+"tags": {
+"name": "SevenOaks Treehouses",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/13428044601",
+"lat": 33.8953507,
+"lon": 35.5191991,
+"tags": {
+"name": "Beit Toureef",
+"name:en": "Beit Toureef",
+"tourism": "hotel",
+"website": "https://beittoureef.com/",
+"contact:phone": "+961 1 443 495"
+}
+},
+{
+"osm": "node/13429058202",
+"lat": 34.243829,
+"lon": 36.0411368,
+"tags": {
+"name": "Le Cedrus Hotel",
+"name:en": "Le Cedrus Hotel",
+"tourism": "hotel",
+"stars": "4",
+"contact:website": "https://www.lecedrus.com/",
+"contact:phone": "+961 6 678 777"
+}
+},
+{
+"osm": "node/1360692028",
+"lat": 33.8966863,
+"lon": 35.4802065,
+"tags": {
+"name": "أوتيل ماربل تاور",
+"name:en": "Hôtel Marble Tower",
+"name:ar": "أوتيل ماربل تاور",
+"tourism": "hotel",
+"stars": "3",
+"contact:website": "http://www.marbletowerhotel.com",
+"contact:phone": "+9611354586",
+"addr:street": "شارع نعمة يافت"
+}
+},
+{
+"osm": "node/13646777301",
+"lat": 34.0124639,
+"lon": 35.8240135,
+"tags": {
+"name:en": "Hotel Al Bader",
+"name:ar": "اوتيل البدر",
+"tourism": "hotel",
+"phone": "+9613749999",
+"addr:street": "Lebanon,keserwan,faraya"
+}
+},
+{
+"osm": "node/13646777401",
+"lat": 34.0121192,
+"lon": 35.8243073,
+"tags": {
+"name:en": "Hotel Al Bader",
+"name:ar": "اوتيل البدر",
+"tourism": "hotel",
+"phone": "+9613749999",
+"addr:street": "Lebanon, keserwan , Faraya roundabout"
+}
+},
+{
+"osm": "node/14075089402",
+"lat": 34.2563933,
+"lon": 35.7087224,
+"tags": {
+"name": "Ô Batoun Guest House",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14104685939",
+"lat": 34.2927658,
+"lon": 35.9461555,
+"tags": {
+"name": "Ridge Hotel Ehden",
+"tourism": "hotel",
+"website": "http://ridgeehden.com/",
+"phone": "+96181456466",
+"addr:street": "Ain Tourine",
+"addr:city": "Ehden - Lebanon"
+}
+},
+{
+"osm": "node/14133105712",
+"lat": 33.9279331,
+"lon": 35.5870765,
+"tags": {
+"name": "The Stay Furnished Apartments",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/14436105968",
+"lat": 34.1243868,
+"lon": 35.7597412,
+"tags": {
+"name": "CASADAR Guesthouse",
+"tourism": "guest_house",
+"website": "https://www.casadarlb.com",
+"phone": "+961 3 019 059",
+"addr:city": "Hjoula"
+}
+},
+{
+"osm": "node/1891610174",
+"lat": 33.8945801,
+"lon": 35.4844286,
+"tags": {
+"name": "Rooms 35",
+"name:en": "35 Rooms",
+"name:ar": "35 رومز",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/1966577128",
+"lat": 33.7020285,
+"lon": 35.5045585,
+"tags": {
+"name": "القرية البيئية",
+"name:en": "Ecovillage Chouf",
+"tourism": "hostel",
+"website": "https://www.ecoecovillage.com/"
+}
+},
+{
+"osm": "node/2101716827",
+"lat": 33.8965982,
+"lon": 35.4814967,
+"tags": {
+"name": "أمباسي هوتيل",
+"name:en": "Embassy Hotel",
+"name:ar": "أمباسي هوتيل",
+"tourism": "hotel",
+"contact:website": "https://embassyhotellebanon.com/",
+"addr:street": "شارع المقدسي"
+}
+},
+{
+"osm": "node/2101716830",
+"lat": 33.8950779,
+"lon": 35.4796908,
+"tags": {
+"name": "كورال سويتس الحمرا",
+"name:en": "Coral Beirut Al Hamra",
+"name:ar": "كورال سويتس الحمرا",
+"tourism": "hotel",
+"addr:street": "Rue de Baalbek",
+"addr:city": "بيروت"
+}
+},
+{
+"osm": "node/2115086403",
+"lat": 33.8934871,
+"lon": 35.5048648,
+"tags": {
+"name": "Hôtel Markazia Monroe",
+"name:en": "Markazia Monroe Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2214678960",
+"lat": 33.9015855,
+"lon": 35.4910599,
+"tags": {
+"name": "أوتيل بيفيو",
+"name:en": "Bayview Hotel",
+"name:ar": "أوتيل بيفيو",
+"tourism": "hotel",
+"contact:phone": "+9611373090"
+}
+},
+{
+"osm": "node/2214945777",
+"lat": 34.123963,
+"lon": 35.6481661,
+"tags": {
+"name": "Byblos Comfort Hotel",
+"name:en": "Byblos Comfort Hotel",
+"tourism": "hotel",
+"contact:phone": "+9619942200",
+"addr:city": "جبيل"
+}
+},
+{
+"osm": "node/2214945969",
+"lat": 34.1154615,
+"lon": 35.6494931,
+"tags": {
+"name": "Edde Sands Resort",
+"name:en": "Edde Sands Resort",
+"tourism": "hotel",
+"addr:city": "جبيل",
+"addr:country": "LB"
+}
+},
+{
+"osm": "node/2215963980",
+"lat": 33.7427236,
+"lon": 35.7004859,
+"tags": {
+"name": "Al Zoghby",
+"name:en": "Al Zoghby",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2219308483",
+"lat": 33.6671352,
+"lon": 35.6716396,
+"tags": {
+"name": "نزل مار ميخائيل",
+"name:en": "Auberge St. Michel",
+"name:ar": "نزل مار ميخائيل",
+"tourism": "hostel",
+"contact:phone": "+961 5 350451;+961 5 350452",
+"addr:city": "معاصر الشوف"
+}
+},
+{
+"osm": "node/2219308488",
+"lat": 33.7123376,
+"lon": 35.6902985,
+"tags": {
+"name": "فندق الباروك بالاس",
+"name:en": "El Barouk Palace Hotel",
+"tourism": "hotel",
+"contact:phone": "+961 5 240251"
+}
+},
+{
+"osm": "node/2221631567",
+"lat": 33.5407869,
+"lon": 35.5846962,
+"tags": {
+"name": "فندق إيريس فلور",
+"name:en": "Iris Flower Hotel",
+"name:ar": "فندق إيريس فلور",
+"tourism": "hotel",
+"stars": "3",
+"contact:phone": "+961 7 781999",
+"addr:city": "Jezzine"
+}
+},
+{
+"osm": "node/2221787302",
+"lat": 33.5433333,
+"lon": 35.583911,
+"tags": {
+"name": "هوتيل أوبيرج",
+"name:en": "Hôtel Auberge",
+"name:ar": "هوتيل أوبيرج",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2234982418",
+"lat": 33.8340624,
+"lon": 35.7364979,
+"tags": {
+"name": "مودرن",
+"name:en": "Modern Hotel",
+"name:ar": "مودرن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/2234982631",
+"lat": 33.8361609,
+"lon": 35.7396675,
+"tags": {
+"name": "الرامي",
+"name:en": "Hotel el Rami",
+"name:ar": "الرامي",
+"tourism": "hotel",
+"contact:phone": "+961 5 531694"
+}
+},
+{
+"osm": "node/2885083443",
+"lat": 33.8947929,
+"lon": 35.5280982,
+"tags": {
+"name": "هستل بيروت",
+"name:en": "Hostel Beirut",
+"name:ar": "هستل بيروت",
+"tourism": "hostel",
+"contact:website": "http://hostelbeirut.com",
+"addr:street": "شارع 56",
+"addr:city": "الجعيتاوي"
+}
+},
+{
+"osm": "node/3061167900",
+"lat": 33.8161886,
+"lon": 35.8520262,
+"tags": {
+"name": "نايت كليب ماسه",
+"name:en": "Masabki",
+"name:ar": "نايت كليب ماسه",
+"tourism": "hotel",
+"addr:city": "شتورا"
+}
+},
+{
+"osm": "node/3061167919",
+"lat": 33.8190989,
+"lon": 35.8468334,
+"tags": {
+"name": "chtoura park hotel",
+"name:en": "chtoura park hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3070837439",
+"lat": 33.8847423,
+"lon": 35.636261,
+"tags": {
+"name": "برينتانيا",
+"name:en": "Printania",
+"name:ar": "برينتانيا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3080344516",
+"lat": 34.0201825,
+"lon": 35.6306266,
+"tags": {
+"name": "Hotel Bouery",
+"name:en": "Hotel Bouery",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3144989580",
+"lat": 33.8980962,
+"lon": 35.4879423,
+"tags": {
+"name": "جفينور روتانا",
+"name:en": "Gefinor Rotana",
+"name:ar": "جفينور روتانا",
+"tourism": "hotel",
+"contact:phone": "+9611371888"
+}
+},
+{
+"osm": "node/3190436679",
+"lat": 33.994658,
+"lon": 35.6422228,
+"tags": {
+"name": "Vista del Mar",
+"name:en": "Vista del Mar",
+"tourism": "hotel",
+"contact:phone": "+9619639799"
+}
+},
+{
+"osm": "node/3191434618",
+"lat": 33.9948826,
+"lon": 35.6424052,
+"tags": {
+"name": "Princessa",
+"name:en": "Princessa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3193383596",
+"lat": 33.9906951,
+"lon": 35.6398823,
+"tags": {
+"name": "Reston",
+"name:en": "Reston",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3193383610",
+"lat": 33.9911317,
+"lon": 35.6419894,
+"tags": {
+"name": "West House",
+"name:en": "West House",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3193383611",
+"lat": 33.9926748,
+"lon": 35.641951,
+"tags": {
+"name": "Queens Land",
+"name:en": "Queens Land",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3193390104",
+"lat": 33.9881368,
+"lon": 35.6394025,
+"tags": {
+"name": "Madisson",
+"name:en": "Madisson",
+"name:ar": "ماديسون",
+"tourism": "hotel",
+"addr:city": "حارة صخر"
+}
+},
+{
+"osm": "node/3193395915",
+"lat": 33.9914977,
+"lon": 35.6414817,
+"tags": {
+"name": "Al Murjan Palace Hotel",
+"name:en": "Al Murjan Palace Hotel",
+"tourism": "hotel",
+"contact:phone": "+9619832199",
+"addr:country": "LB"
+}
+},
+{
+"osm": "node/3197272216",
+"lat": 33.9984325,
+"lon": 35.6442372,
+"tags": {
+"name": "Blue Beach",
+"name:en": "Blue Beach",
+"tourism": "hotel",
+"addr:country": "LB"
+}
+},
+{
+"osm": "node/3197272328",
+"lat": 34.0053073,
+"lon": 35.6449173,
+"tags": {
+"name": "فور ستارز",
+"name:en": "Four Stars",
+"name:ar": "فور ستارز",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3197272623",
+"lat": 34.0012458,
+"lon": 35.6447467,
+"tags": {
+"name": "سنست",
+"name:en": "Sunset",
+"name:ar": "سنست",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3200121932",
+"lat": 33.9854268,
+"lon": 35.6339476,
+"tags": {
+"name": "Holiday Suites",
+"name:en": "Holiday Suites",
+"tourism": "hotel",
+"addr:country": "LB"
+}
+},
+{
+"osm": "node/3300159980",
+"lat": 34.018442,
+"lon": 35.6485142,
+"tags": {
+"name": "Regency Palace",
+"name:en": "Regency Palace",
+"tourism": "hotel",
+"contact:phone": "+961 9 854 000;+961 9 854 854"
+}
+},
+{
+"osm": "node/3335777096",
+"lat": 34.0068141,
+"lon": 35.649525,
+"tags": {
+"name": "سيتي بلاس",
+"name:en": "City Palace",
+"name:ar": "سيتي بلاس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3336060751",
+"lat": 34.0606236,
+"lon": 35.6511009,
+"tags": {
+"name": "river side",
+"name:en": "river side",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3336163326",
+"lat": 33.9581917,
+"lon": 35.6001066,
+"tags": {
+"name": "Holiday Beach",
+"name:en": "Holiday Beach",
+"tourism": "hotel",
+"addr:country": "LB"
+}
+},
+{
+"osm": "node/3353524528",
+"lat": 33.8079235,
+"lon": 35.6026661,
+"tags": {
+"name": "el riad",
+"name:en": "el riad",
+"tourism": "hotel",
+"addr:city": "Aley"
+}
+},
+{
+"osm": "node/3476014734",
+"lat": 33.8971357,
+"lon": 35.4800474,
+"tags": {
+"name": "فندق نابليون",
+"name:en": "Hôtel Napoléon",
+"name:ar": "فندق نابليون",
+"tourism": "hotel",
+"website": "https://www.napoleonbeirut.com/",
+"contact:phone": "+9611340013",
+"addr:street": "شارع نعمة يافت",
+"addr:city": "بيروت"
+}
+},
+{
+"osm": "node/3559190411",
+"lat": 33.8971008,
+"lon": 35.4834235,
+"tags": {
+"name": "MidTown Hotel & Suites",
+"name:en": "MidTown Hotel & Suites",
+"tourism": "hotel",
+"contact:phone": "+961 1 347 555",
+"addr:street": "شارع صوراتي",
+"addr:housenumber": "483",
+"addr:city": "Beyrouth"
+}
+},
+{
+"osm": "node/3675038350",
+"lat": 33.8770925,
+"lon": 35.6241206,
+"tags": {
+"name": "Grand Hills",
+"name:en": "Grand Hills",
+"tourism": "hotel",
+"contact:website": "https://www.marriott.com/hotels/travel/beylc-grand-hills-a-luxury-collection-hotel-and-spa-broumana/",
+"contact:phone": "+961 4 868 888",
+"addr:street": "Charkieh Main Road",
+"addr:city": "Broumana"
+}
+},
+{
+"osm": "node/3700757934",
+"lat": 33.9478819,
+"lon": 35.5949631,
+"tags": {
+"name": "Le Royal",
+"name:en": "Le Royal",
+"tourism": "hotel",
+"stars": "5",
+"contact:website": "http://www.leroyalbeirut.com",
+"addr:city": "ضبيه",
+"addr:country": "LB"
+}
+},
+{
+"osm": "node/3706016919",
+"lat": 34.0151476,
+"lon": 35.8036336,
+"tags": {
+"name": "سان جورجيو",
+"name:en": "St Georgio",
+"name:ar": "سان جورجيو",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3720031022",
+"lat": 33.9491476,
+"lon": 35.593779,
+"tags": {
+"name": "Résidence de France",
+"name:en": "Résidence de France",
+"tourism": "hotel",
+"contact:phone": "+9614540797",
+"addr:housenumber": "27",
+"addr:country": "LB"
+}
+},
+{
+"osm": "node/3749549803",
+"lat": 33.9976363,
+"lon": 35.6490573,
+"tags": {
+"name": "Platea",
+"name:en": "Platea",
+"name:ar": "Platea",
+"tourism": "hotel",
+"contact:phone": "+9619831666",
+"addr:country": "LB"
+}
+},
+{
+"osm": "node/3814085619",
+"lat": 33.7352987,
+"lon": 35.9410458,
+"tags": {
+"name": "ليالي الشمس",
+"name:en": "Layali Al Shams",
+"name:ar": "ليالي الشمس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3947954476",
+"lat": 33.8956447,
+"lon": 35.486542,
+"tags": {
+"name": "Hotel Cavalier",
+"name:en": "Hotel Cavalier",
+"tourism": "hotel",
+"addr:street": "شارع محمد عبد الباقي",
+"addr:city": "بيروث"
+}
+},
+{
+"osm": "node/4107240896",
+"lat": 33.9626918,
+"lon": 35.6583633,
+"tags": {
+"name": "Chantal",
+"name:en": "Chantal",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4107257193",
+"lat": 34.549472,
+"lon": 36.0836911,
+"tags": {
+"name": "Home Chmel",
+"name:en": "Home Chmel",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4111120793",
+"lat": 34.5561309,
+"lon": 36.0838174,
+"tags": {
+"name": "Home Fouad",
+"name:en": "Home Fouad",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4127528878",
+"lat": 33.8972759,
+"lon": 35.483553,
+"tags": {
+"name": "غولدن توليب",
+"name:en": "Golden Tulip",
+"name:ar": "غولدن توليب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4127534351",
+"lat": 33.8962531,
+"lon": 35.4839547,
+"tags": {
+"name": "Golden Tulip",
+"name:en": "Golden Tulip Serenada",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4227140932",
+"lat": 34.2527694,
+"lon": 36.0106757,
+"tags": {
+"name": "Tiger House",
+"name:en": "Tiger House",
+"tourism": "hostel",
+"website": "https://www.booking.com/hotel/lb/tiger-house.de.html"
+}
+},
+{
+"osm": "node/4228748490",
+"lat": 33.8972139,
+"lon": 35.4788193,
+"tags": {
+"name": "Gems",
+"name:en": "Gems",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4291105892",
+"lat": 33.8854065,
+"lon": 35.4808719,
+"tags": {
+"name": "فندق الأسطورة",
+"name:en": "Legend Hotel",
+"name:ar": "فندق الأسطورة",
+"tourism": "hotel",
+"addr:street": "شارع الشيخ عبد الله الصباح"
+}
+},
+{
+"osm": "node/4296802635",
+"lat": 33.8948723,
+"lon": 35.4812838,
+"tags": {
+"name": "ميفلور",
+"name:en": "Mayflower",
+"name:ar": "ميفلور",
+"tourism": "hotel",
+"addr:city": "بيروت"
+}
+},
+{
+"osm": "node/4300733419",
+"lat": 33.869416,
+"lon": 35.5372243,
+"tags": {
+"name": "Hilton Beirut Habtoor Grand",
+"name:en": "Hilton Beirut Habtoor Grand",
+"tourism": "hotel",
+"stars": "5",
+"website": "https://www.hilton.com/en/hotels/beyhghi-hilton-beirut-habtoor-grand",
+"contact:website": "https://www3.hilton.com/en/hotels/lebanon/hilton-beirut-habtoor-grand-BEYHGHI/index.html?WT.mc_id=zELWAKN0EMEA1HI2DMH3LocalSearch4DGGenericx6BEYHGHI",
+"contact:phone": "+961 1 500 666",
+"addr:street": "Charles De Gaulle Street",
+"addr:city": "Beyrouth"
+}
+},
+{
+"osm": "node/4306500189",
+"lat": 33.9894941,
+"lon": 35.6721905,
+"tags": {
+"name": "غوسطا",
+"name:en": "Ghosta",
+"name:ar": "غوسطا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4315682791",
+"lat": 33.1425741,
+"lon": 35.4090234,
+"tags": {
+"name": "فندق رخيص",
+"name:ar": "فندق رخيص",
+"tourism": "motel",
+"addr:city": "El Taïri"
+}
+},
+{
+"osm": "node/4427457491",
+"lat": 33.854079,
+"lon": 35.5074486,
+"tags": {
+"name": "بيت",
+"name:ar": "بيت",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4450510090",
+"lat": 34.2668669,
+"lon": 35.6677524,
+"tags": {
+"name": "Under the Mango Tree",
+"name:en": "Under the Mango Tree",
+"tourism": "hotel",
+"addr:street": "soutouh street"
+}
+},
+{
+"osm": "node/4466294995",
+"lat": 33.8835449,
+"lon": 35.4996703,
+"tags": {
+"name": "Abdul Ghani Arayssi",
+"name:en": "Abdul Ghani Arayssi",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4486196289",
+"lat": 33.8946557,
+"lon": 35.4800547,
+"tags": {
+"name": "شقق مفروشة",
+"name:ar": "شقق مفروشة",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/4486815191",
+"lat": 33.894658,
+"lon": 35.4799143,
+"tags": {
+"name": "شقق مفروشة",
+"name:ar": "شقق مفروشة",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/4539620319",
+"lat": 33.3783989,
+"lon": 35.4873649,
+"tags": {
+"name": "Ali Othman",
+"name:en": "Ali Othman",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4539620533",
+"lat": 33.3799229,
+"lon": 35.4881356,
+"tags": {
+"name": "Elie mrad",
+"name:en": "Elie mrad",
+"tourism": "guest_house",
+"addr:street": "rahbet"
+}
+},
+{
+"osm": "node/4539620535",
+"lat": 33.378261,
+"lon": 35.4875371,
+"tags": {
+"name": "Immeuble Abboud",
+"name:en": "Abboud building",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4539620536",
+"lat": 33.3780525,
+"lon": 35.4877865,
+"tags": {
+"name": "Al kamal",
+"name:en": "Al kamal",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4539620613",
+"lat": 33.3781513,
+"lon": 35.4882253,
+"tags": {
+"name": "Youssef Kassab",
+"name:en": "Youssef Kassab",
+"tourism": "guest_house",
+"addr:street": "Sabbah street"
+}
+},
+{
+"osm": "node/4539620618",
+"lat": 33.3784587,
+"lon": 35.4883127,
+"tags": {
+"name": "John jarawan",
+"name:en": "John jarawan",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4539620619",
+"lat": 33.3790449,
+"lon": 35.487362,
+"tags": {
+"name": "Fadi Mrad",
+"name:en": "Fadi Mrad",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4539623910",
+"lat": 33.3780386,
+"lon": 35.4886468,
+"tags": {
+"name": "Walid Rahal",
+"name:en": "Walid Rahal",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4539623911",
+"lat": 33.3775269,
+"lon": 35.4888898,
+"tags": {
+"name": "Mohamad hassoun",
+"name:en": "Mohamad hassoun",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4539647624",
+"lat": 33.3778192,
+"lon": 35.4891687,
+"tags": {
+"name": "Immeuble Jaber",
+"name:en": "Jaber building",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4539647625",
+"lat": 33.3775379,
+"lon": 35.4889605,
+"tags": {
+"name": "Em rami Olleik",
+"name:en": "Em rami Olleik",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4539679914",
+"lat": 33.3781115,
+"lon": 35.4867472,
+"tags": {
+"name": "Chawki Rahal",
+"name:en": "Chawki Rahal",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4539679915",
+"lat": 33.377889,
+"lon": 35.4887351,
+"tags": {
+"name": "shekri Rahal",
+"name:en": "shekri Rahal",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4539679916",
+"lat": 33.3789778,
+"lon": 35.4872675,
+"tags": {
+"name": "Cesar Abou jaffal",
+"name:en": "Cesar Abou jaffal",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4571077091",
+"lat": 33.9028279,
+"lon": 35.5737925,
+"tags": {
+"name": "White Tower Hotel",
+"name:en": "White Tower Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4591429905",
+"lat": 34.007014,
+"lon": 35.6487752,
+"tags": {
+"name": "فندق كميلوت",
+"name:en": "Camelot",
+"name:ar": "فندق كميلوت",
+"tourism": "hotel",
+"contact:phone": "+9619855222"
+}
+},
+{
+"osm": "node/4600849890",
+"lat": 33.8894142,
+"lon": 35.5235741,
+"tags": {
+"name": "Foyer Saint-Vincent de Paul",
+"name:en": "Foyer Saint-Vincent de Paul",
+"tourism": "hostel",
+"addr:street": "شارع القديس شربل"
+}
+},
+{
+"osm": "node/4613657599",
+"lat": 34.2340397,
+"lon": 35.7157337,
+"tags": {
+"name": "منزل أبي راشد",
+"name:en": "AbiRached's House",
+"name:ar": "منزل أبي راشد",
+"tourism": "guest_house",
+"website": "https://www.couchsurfing.com/people/mhabe-camil-abirached",
+"contact:phone": "+9616720323",
+"addr:street": "Dahr El-Arbeh"
+}
+},
+{
+"osm": "node/4613734093",
+"lat": 34.2184236,
+"lon": 35.7261668,
+"tags": {
+"name": "الحلم",
+"name:en": "Al-Helem",
+"tourism": "hotel",
+"addr:street": "Kfifane road"
+}
+},
+{
+"osm": "node/4620717990",
+"lat": 33.9004298,
+"lon": 35.4753419,
+"tags": {
+"name": "جراند أوتيل",
+"name:ar": "جراند أوتيل",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4709612192",
+"lat": 33.8132207,
+"lon": 35.6047756,
+"tags": {
+"name": "رومية عمار",
+"name:en": "Roumiyé Ammâr",
+"name:ar": "رومية عمار",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4709612692",
+"lat": 34.2481743,
+"lon": 36.389084,
+"tags": {
+"name": "بيت حماه لعبده",
+"name:ar": "بيت حماه لعبده",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4709612890",
+"lat": 34.2492342,
+"lon": 36.3888872,
+"tags": {
+"name": "طارق مسلماني كفيل",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4709627792",
+"lat": 33.85611,
+"lon": 35.519684,
+"tags": {
+"name": "ريما سمارة",
+"name:ar": "ريما سمارة",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4709628689",
+"lat": 33.7878344,
+"lon": 35.4835727,
+"tags": {
+"name": "يس سرحان",
+"name:ar": "يس سرحان",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4729155480",
+"lat": 34.0394999,
+"lon": 35.6844277,
+"tags": {
+"name": "فندق وايت",
+"name:en": "White Hotel",
+"name:ar": "فندق وايت",
+"tourism": "hotel",
+"contact:phone": "+961 9 740 910"
+}
+},
+{
+"osm": "node/4733014322",
+"lat": 33.9965755,
+"lon": 35.6452377,
+"tags": {
+"name": "كاملوت هوتيل",
+"name:en": "Camelot hotel",
+"name:ar": "كاملوت هوتيل",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4742145732",
+"lat": 33.1465083,
+"lon": 35.4085002,
+"tags": {
+"name": "منزل الخرزة",
+"name:en": "Kharsa home",
+"name:ar": "منزل الخرزة",
+"tourism": "guest_house",
+"addr:city": "الطيري"
+}
+},
+{
+"osm": "node/4747875523",
+"lat": 33.885046,
+"lon": 35.6382056,
+"tags": {
+"name": "غريس",
+"name:en": "Grace",
+"name:ar": "غريس",
+"tourism": "motel",
+"contact:phone": "+9614960715",
+"addr:street": "طريق برمانا الرئيسية"
+}
+},
+{
+"osm": "node/4755708425",
+"lat": 33.8915246,
+"lon": 35.5105761,
+"tags": {
+"name": "فتدق ديو روي",
+"name:en": "Duroy",
+"name:ar": "فتدق ديو روي",
+"tourism": "hotel",
+"contact:website": "http://www.duroyhotel.com",
+"contact:phone": "+961 1 798 801"
+}
+},
+{
+"osm": "node/4763491321",
+"lat": 33.8956881,
+"lon": 35.4826362,
+"tags": {
+"name": "منتو سويت",
+"name:en": "mento swiet",
+"name:ar": "منتو سويت",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4813902532",
+"lat": 33.982412,
+"lon": 35.6369457,
+"tags": {
+"name": "Hotello Guest Suites Boutique Hotel",
+"name:en": "Hotello Guest Suites Boutique Hotel",
+"tourism": "hotel",
+"stars": "4",
+"addr:city": "Jounieh ghadir",
+"addr:country": "LB"
+}
+},
+{
+"osm": "node/4900224821",
+"lat": 34.5668178,
+"lon": 36.2797343,
+"tags": {
+"name": "المنازل",
+"name:en": "Les Demeures",
+"name:ar": "المنازل",
+"tourism": "guest_house",
+"contact:phone": "+9616350991",
+"addr:city": "القبيات"
+}
+},
+{
+"osm": "node/4902180223",
+"lat": 33.8915566,
+"lon": 35.4732938,
+"tags": {
+"name": "فندقنا",
+"name:ar": "فندقنا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4943633521",
+"lat": 33.8919341,
+"lon": 35.5074092,
+"tags": {
+"name": "O Monot Boutique Hotel",
+"tourism": "hotel",
+"website": "http://www.omonot.com",
+"addr:street": "شارع مونو"
+}
+},
+{
+"osm": "node/4974963553",
+"lat": 33.8917554,
+"lon": 35.5225669,
+"tags": {
+"name": "My Home Foyer",
+"name:en": "My Home Foyer",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4984500821",
+"lat": 34.0140305,
+"lon": 36.0524446,
+"tags": {
+"name": "بيت الحاج حسين حيدر",
+"name:en": "Haj Hussain Haydar Home",
+"name:ar": "بيت الحاج حسين حيدر",
+"tourism": "guest_house",
+"addr:city": "كفر دان"
+}
+},
+{
+"osm": "node/5005777422",
+"lat": 33.8897978,
+"lon": 35.4883475,
+"tags": {
+"name": "مدام ملك",
+"name:ar": "مدام ملك",
+"tourism": "hostel",
+"addr:street": "شارع محي الدين الخياط"
+}
+},
+{
+"osm": "node/5016986221",
+"lat": 33.8682307,
+"lon": 35.5378579,
+"tags": {
+"name": "إم إف آي",
+"name:en": "Mfi",
+"name:ar": "إم إف آي",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5028425122",
+"lat": 33.8925519,
+"lon": 35.484219,
+"tags": {
+"name": "Caesar's Park Hotel",
+"name:en": "Caesar's Park Hotel",
+"tourism": "hotel",
+"contact:phone": "+961747711"
+}
+},
+{
+"osm": "node/5046331223",
+"lat": 34.1225039,
+"lon": 35.6665517,
+"tags": {
+"name": "notre maison au Liban",
+"name:en": "notre maison au Liban",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5046576521",
+"lat": 34.4137474,
+"lon": 36.3920935,
+"tags": {
+"name": "لازورد",
+"name:en": "Lazord",
+"name:ar": "لازورد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5082238921",
+"lat": 33.9882691,
+"lon": 35.6400498,
+"tags": {
+"name": "Groupe Khoueiry",
+"name:en": "Khoueiry Group",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5105103821",
+"lat": 33.7717849,
+"lon": 35.6641584,
+"tags": {
+"name": "نادر عبد الخالق",
+"name:en": "Nader Abdel Khalek",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5118388922",
+"lat": 33.8524003,
+"lon": 35.5194609,
+"tags": {
+"name": "خضر",
+"name:en": "Khodeir",
+"name:ar": "خضر",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5121379323",
+"lat": 34.0086343,
+"lon": 35.648647,
+"tags": {
+"name": "فندق لا ميراج",
+"name:en": "Hotel La Mirage",
+"name:ar": "فندق لا ميراج",
+"tourism": "hotel",
+"contact:phone": "+9619851636",
+"addr:street": "أتستراد البحر",
+"addr:country": "LB"
+}
+},
+{
+"osm": "node/512476049",
+"lat": 33.8951811,
+"lon": 35.4859294,
+"tags": {
+"name": "Hôtel Le Marli",
+"name:en": "Le Marli Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5132967361",
+"lat": 33.8976837,
+"lon": 35.483667,
+"tags": {
+"name": "The Standard II",
+"name:en": "The Standard II",
+"tourism": "hotel",
+"contact:phone": "+9611735832"
+}
+},
+{
+"osm": "node/514012128",
+"lat": 33.8958839,
+"lon": 35.4825696,
+"tags": {
+"name": "فندق مون لايت",
+"name:en": "Moonlight Hotel",
+"name:ar": "فندق مون لايت",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5143625222",
+"lat": 33.8919043,
+"lon": 35.5076511,
+"tags": {
+"name": "فندق مونت",
+"name:en": "Monot Hotel",
+"name:ar": "فندق مونت",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5149654629",
+"lat": 34.2482572,
+"lon": 36.0287389,
+"tags": {
+"name": "Hotel L'Aiglon",
+"name:en": "Hotel L'Aiglon",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5149654823",
+"lat": 34.3087504,
+"lon": 35.9830841,
+"tags": {
+"name": "La Reserve",
+"name:en": "La Reserve",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5154036434",
+"lat": 34.439933,
+"lon": 35.8433233,
+"tags": {
+"name": "المعهد الشامي",
+"name:en": "Levantine Institute",
+"name:ar": "المعهد الشامي",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/5161004223",
+"lat": 33.8909494,
+"lon": 35.7411052,
+"tags": {
+"name": "El Qontar Guesthouse",
+"name:en": "El Qontar Guesthouse",
+"tourism": "hostel",
+"contact:phone": "+9614295043"
+}
+},
+{
+"osm": "node/5162632121",
+"lat": 33.8736005,
+"lon": 35.7379739,
+"tags": {
+"name": "Nature Land",
+"name:en": "Nature Land",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5162634221",
+"lat": 33.8732794,
+"lon": 35.7385432,
+"tags": {
+"name": "Nature Land",
+"name:en": "Nature Land",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5238038229",
+"lat": 34.1258664,
+"lon": 36.2426662,
+"tags": {
+"name": "عبد الرحمن الكردي",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/5239884046",
+"lat": 33.8873513,
+"lon": 35.4762846,
+"tags": {
+"name": "امبريال",
+"name:en": "Imperial",
+"name:ar": "امبريال",
+"tourism": "hotel",
+"addr:street": "شارع أستراليا"
+}
+},
+{
+"osm": "node/5278040023",
+"lat": 33.8846376,
+"lon": 35.5097777,
+"tags": {
+"name": "The Living by Beirut Homes",
+"name:en": "The Living by Beirut Homes",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5306267530",
+"lat": 34.2123299,
+"lon": 35.6596783,
+"tags": {
+"name": "B & B",
+"name:en": "B & B",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5320412222",
+"lat": 33.8949015,
+"lon": 35.4748158,
+"tags": {
+"name": "دريم سويت",
+"name:ar": "دريم سويت",
+"tourism": "hotel",
+"addr:city": "Beyrouth"
+}
+},
+{
+"osm": "node/5323519824",
+"lat": 33.8891055,
+"lon": 35.5092441,
+"tags": {
+"name": "كاسا",
+"name:en": "Casa",
+"name:ar": "كاسا",
+"tourism": "hotel",
+"addr:city": "بيروت"
+}
+},
+{
+"osm": "node/5349020935",
+"lat": 34.0063773,
+"lon": 35.6464615,
+"tags": {
+"name": "Siena Hotel",
+"name:en": "Siena Hotel",
+"tourism": "hotel",
+"contact:phone": "+9619854472"
+}
+},
+{
+"osm": "node/5349021956",
+"lat": 34.0061905,
+"lon": 35.6465755,
+"tags": {
+"name": "Luxor Hotel",
+"name:en": "Luxor Hotel",
+"tourism": "hotel",
+"contact:phone": "+9619852002"
+}
+},
+{
+"osm": "node/5349250614",
+"lat": 34.0141934,
+"lon": 35.6555915,
+"tags": {
+"name": "الصفارية",
+"name:en": "Loriot",
+"name:ar": "الصفارية",
+"tourism": "hotel",
+"website": "http://www.hotelloriot.com",
+"contact:phone": "+9619921066"
+}
+},
+{
+"osm": "node/5384405622",
+"lat": 33.9659859,
+"lon": 35.6165662,
+"tags": {
+"name": "المنزل",
+"name:ar": "المنزل",
+"tourism": "guest_house",
+"addr:street": "حارة المطبات",
+"addr:housenumber": "1"
+}
+},
+{
+"osm": "node/5413138925",
+"lat": 33.8513935,
+"lon": 35.5153576,
+"tags": {
+"name": "منزل أثير",
+"name:en": "Atheer's house",
+"name:ar": "منزل أثير",
+"tourism": "guest_house",
+"addr:street": "أوتوستراد هادي نصرالله"
+}
+},
+{
+"osm": "node/5420256407",
+"lat": 34.0009798,
+"lon": 35.6446844,
+"tags": {
+"name": "Bay 183",
+"name:en": "Bay 183",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5420280950",
+"lat": 34.0082143,
+"lon": 35.6473631,
+"tags": {
+"name": "Residence Hotel",
+"name:en": "Residence Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5422495223",
+"lat": 33.8990133,
+"lon": 35.4813641,
+"tags": {
+"name": "ثري أو ناين",
+"name:en": "3 O Nine",
+"name:ar": "ثري أو ناين",
+"tourism": "hotel",
+"addr:city": "Beyrouth"
+}
+},
+{
+"osm": "node/5423423964",
+"lat": 34.0077085,
+"lon": 35.6458125,
+"tags": {
+"name": "Monte Mare Hotel",
+"name:en": "Monte Mare Hotel",
+"tourism": "hotel",
+"contact:phone": "+9619851624"
+}
+},
+{
+"osm": "node/5423423966",
+"lat": 34.0088215,
+"lon": 35.6487047,
+"tags": {
+"name": "Mateus Hotel",
+"name:en": "Mateus Hotel",
+"tourism": "hotel",
+"contact:phone": "+9619856200",
+"addr:country": "LB"
+}
+},
+{
+"osm": "node/5423428104",
+"lat": 34.0040931,
+"lon": 35.6452311,
+"tags": {
+"name": "Manuella",
+"name:en": "Manuella",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5423442514",
+"lat": 34.0038065,
+"lon": 35.645253,
+"tags": {
+"name": "La Tourelle",
+"name:en": "La Tourelle",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5427380043",
+"lat": 33.9893981,
+"lon": 35.6381325,
+"tags": {
+"name": "Arcada Marina",
+"name:en": "Arcada Marina",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5435518791",
+"lat": 33.9003903,
+"lon": 35.5732359,
+"tags": {
+"name": "فندق بروميناد",
+"name:en": "Promenade Hotel",
+"name:ar": "فندق بروميناد",
+"tourism": "hotel",
+"contact:phone": "+9611874774"
+}
+},
+{
+"osm": "node/5435701196",
+"lat": 33.9997913,
+"lon": 35.6456404,
+"tags": {
+"name": "Rivoli Palace",
+"name:en": "Rivoli Palace",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5478431178",
+"lat": 33.880099,
+"lon": 35.5440947,
+"tags": {
+"name": "أجنحة أربن سنترال - بيروت",
+"name:en": "Urban Central Suites - Beirut",
+"name:ar": "أجنحة أربن سنترال - بيروت",
+"tourism": "hotel",
+"contact:phone": "+9611488927",
+"addr:street": "Nefaa",
+"addr:city": "دكوانة"
+}
+},
+{
+"osm": "node/5535874810",
+"lat": 33.8965048,
+"lon": 35.4761998,
+"tags": {
+"name": "Bella Rosa",
+"name:en": "Bella Rosa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5558489430",
+"lat": 33.8933692,
+"lon": 35.4853969,
+"tags": {
+"name": "فندق أورينت برينس",
+"name:en": "Orient Prince Hotel",
+"name:ar": "فندق أورينت برينس",
+"tourism": "hotel",
+"contact:phone": "+9611743930",
+"addr:street": "شارع أمين منيمنة",
+"addr:city": "بيروت"
+}
+},
+{
+"osm": "node/5609932523",
+"lat": 34.2442669,
+"lon": 36.0408667,
+"tags": {
+"name": "Mon Refuge",
+"name:en": "Mon Refuge",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5613453840",
+"lat": 33.9883174,
+"lon": 35.7183322,
+"tags": {
+"name": "بدر روك",
+"name:en": "Bader Rock",
+"name:ar": "بدر روك",
+"tourism": "hotel",
+"addr:city": "فيطرون"
+}
+},
+{
+"osm": "node/5618481121",
+"lat": 33.8667673,
+"lon": 35.5222496,
+"tags": {
+"name": "غرف منامة للفتيات",
+"name:en": "Mon Foyer Dorm For Girls",
+"name:ar": "غرف منامة للفتيات",
+"tourism": "hostel",
+"addr:street": "شارع وديع نعيم",
+"addr:housenumber": "1"
+}
+},
+{
+"osm": "node/5715691730",
+"lat": 34.2902949,
+"lon": 35.9475499,
+"tags": {
+"name": "Club de Campagne Ehden",
+"name:en": "Ehden Country Club",
+"name:ar": "نادي ريفي إهدن",
+"tourism": "hotel",
+"stars": "4",
+"contact:website": "http://www.ehdencountryclubhotel.com",
+"contact:phone": "+961 6 560 651"
+}
+},
+{
+"osm": "node/572549244",
+"lat": 34.6333333,
+"lon": 36.1166667,
+"tags": {
+"name": "دبوسية",
+"name:en": "Dabbusiyah",
+"name:ar": "دبوسية",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5972645387",
+"lat": 34.2418359,
+"lon": 36.0409969,
+"tags": {
+"name": "Le Notre Hôtel & Sky Resort",
+"name:en": "Le Notre Hôtel & Sky Resort",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6004482086",
+"lat": 33.8969938,
+"lon": 35.5231647,
+"tags": {
+"name": "Хаммуд дом",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6004927186",
+"lat": 34.435828,
+"lon": 35.8390792,
+"tags": {
+"name": "Pension El Ehram",
+"name:en": "Pension El Ehram",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6006525086",
+"lat": 34.0036726,
+"lon": 36.2045786,
+"tags": {
+"name": "Palmyra Hotel",
+"name:en": "Palmyra Hotel",
+"tourism": "hotel",
+"contact:phone": "+9618370230"
+}
+},
+{
+"osm": "node/6037739586",
+"lat": 33.8444274,
+"lon": 35.4976152,
+"tags": {
+"name": "فندق الساحة",
+"name:en": "Al Saha",
+"name:ar": "فندق الساحة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6039091089",
+"lat": 34.004711,
+"lon": 36.2059644,
+"tags": {
+"name": "Pension jammal",
+"tourism": "hotel",
+"addr:street": "طريق نحلة - بعلبك"
+}
+},
+{
+"osm": "node/6045936986",
+"lat": 33.8529392,
+"lon": 35.8953987,
+"tags": {
+"name": "Hotel AKL",
+"name:en": "Hotel AKL",
+"tourism": "hotel",
+"contact:phone": "+9618820701",
+"addr:street": "Berdawni Promenade"
+}
+},
+{
+"osm": "node/6055956385",
+"lat": 33.5643145,
+"lon": 35.3702856,
+"tags": {
+"name": "دير الأرض المقدسة",
+"name:en": "Couvent Terre Sainte",
+"name:ar": "دير الأرض المقدسة",
+"tourism": "hotel",
+"addr:street": "أسواق صيدا"
+}
+},
+{
+"osm": "node/6073967679",
+"lat": 33.8957723,
+"lon": 35.4878964,
+"tags": {
+"name": "Q-Hotel",
+"name:en": "Q-Hotel",
+"tourism": "hotel",
+"contact:phone": "+961 1 345 500",
+"addr:street": "شارع روما"
+}
+},
+{
+"osm": "node/6076791411",
+"lat": 33.247983,
+"lon": 35.2313463,
+"tags": {
+"name": "Bawab Guest House",
+"name:en": "Bawab Guest House",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6116307972",
+"lat": 33.8957249,
+"lon": 35.4863539,
+"tags": {
+"name": "Hamra Urban Gardens",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6124141387",
+"lat": 33.9542728,
+"lon": 35.6247134,
+"tags": {
+"name": "دماسك روز دار ضيافة لبناني",
+"name:en": "Damask Rose Lebanese Guest House",
+"name:ar": "دماسك روز دار ضيافة لبناني",
+"tourism": "guest_house",
+"contact:website": "http://www.damaskroselebaneseguesthouse.com",
+"addr:street": "Shawya street",
+"addr:housenumber": "36"
+}
+},
+{
+"osm": "node/6221793240",
+"lat": 33.9942803,
+"lon": 35.8389283,
+"tags": {
+"name": "Stone Chalets",
+"name:en": "Stone Chalets",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6239098785",
+"lat": 33.8667823,
+"lon": 35.6000339,
+"tags": {
+"name": "Due Soul Apartment",
+"name:en": "Due Soul Apartment",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/6264975985",
+"lat": 33.5693146,
+"lon": 35.4124627,
+"tags": {
+"name": "Saidon Hostel",
+"name:en": "Saidon Hostel",
+"tourism": "hostel",
+"contact:website": "http://www.saidonhostel.com",
+"addr:street": "bqousts"
+}
+},
+{
+"osm": "node/6279660485",
+"lat": 33.8905103,
+"lon": 35.4731249,
+"tags": {
+"name": "The Diplomat",
+"name:en": "The Diplomat",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6342531125",
+"lat": 34.4353485,
+"lon": 35.8404002,
+"tags": {
+"name": "Seed",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6344825785",
+"lat": 33.8443719,
+"lon": 35.5000475,
+"tags": {
+"name": "أوتل غولدن بلازا",
+"name:en": "Beirut Golden Plaza Suites",
+"name:ar": "أوتل غولدن بلازا",
+"tourism": "hotel",
+"addr:street": "طريق الإمام الخميني"
+}
+},
+{
+"osm": "node/6367212885",
+"lat": 33.8877285,
+"lon": 35.474817,
+"tags": {
+"name": "أيليت",
+"name:ar": "أيليت",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6391669785",
+"lat": 34.4352317,
+"lon": 35.8401812,
+"tags": {
+"name": "SEED Guest House",
+"name:en": "SEED Guest House",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/6400422491",
+"lat": 34.005542,
+"lon": 36.2068883,
+"tags": {
+"name": "Hotel Ash-Shams",
+"name:en": "Hotel Ash-Shams",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6400437286",
+"lat": 34.0062129,
+"lon": 36.2068278,
+"tags": {
+"name": "Hotel Shouman",
+"name:en": "Hotel Shouman",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6401234585",
+"lat": 34.0039165,
+"lon": 36.2048037,
+"tags": {
+"name": "Jupiter Hotel",
+"name:en": "Jupiter Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6404326186",
+"lat": 34.2435595,
+"lon": 36.0430035,
+"tags": {
+"name": "Hotel St. Peter",
+"name:en": "Hotel St. Peter",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6404330185",
+"lat": 34.2441794,
+"lon": 36.0404983,
+"tags": {
+"name": "Tombe La Neige",
+"name:en": "Tombe La Neige",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6404330186",
+"lat": 34.2446204,
+"lon": 36.0394073,
+"tags": {
+"name": "Alpine Hotel",
+"name:en": "Alpine Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6404330285",
+"lat": 34.2446894,
+"lon": 36.0399227,
+"tags": {
+"name": "Hotel Cortina",
+"name:en": "Hotel Cortina",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6437675985",
+"lat": 33.8957483,
+"lon": 35.4844917,
+"tags": {
+"name": "Elissa",
+"name:en": "Elissa",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6482401706",
+"lat": 34.2492031,
+"lon": 35.6595996,
+"tags": {
+"name": "Aqualand",
+"name:en": "Aqualand",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6515021027",
+"lat": 34.0001067,
+"lon": 35.6456894,
+"tags": {
+"name": "President Hotel",
+"name:en": "President Hotel",
+"tourism": "hotel",
+"contact:phone": "+9619935135",
+"addr:city": "jounieh"
+}
+},
+{
+"osm": "node/6528493285",
+"lat": 34.2526786,
+"lon": 35.9287156,
+"tags": {
+"name": "Auberge Hadath El Jebbeh",
+"name:en": "Auberge Hadath El Jebbeh",
+"tourism": "guest_house",
+"contact:website": "http://www.hadatheljebbeh.com"
+}
+},
+{
+"osm": "node/6670726403",
+"lat": 33.9787978,
+"lon": 35.7575845,
+"tags": {
+"name": "Kfardebien palace",
+"name:en": "Kfardebien palace",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6676163110",
+"lat": 33.9523557,
+"lon": 35.6212937,
+"tags": {
+"name": "Lagace Hotel",
+"name:en": "Lagace Hotel",
+"tourism": "hotel",
+"contact:phone": "+9619212975"
+}
+},
+{
+"osm": "node/6802724487",
+"lat": 33.9045288,
+"lon": 35.4986355,
+"tags": {
+"name": "Le Yacht Club Beyrouth",
+"name:en": "Le Yacht Club Beirut",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6885123686",
+"lat": 34.2440456,
+"lon": 36.0155514,
+"tags": {
+"name": "Yellow Pot Guest House",
+"tourism": "guest_house",
+"addr:street": "طريق بقاع كفرا"
+}
+},
+{
+"osm": "node/6943867578",
+"lat": 34.1338009,
+"lon": 35.8530815,
+"tags": {
+"name": "Shangri-La",
+"name:en": "Shangri-La",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/701317497",
+"lat": 33.8981042,
+"lon": 35.4750407,
+"tags": {
+"name": "كونكورد",
+"name:en": "Concorde",
+"name:ar": "كونكورد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7147089685",
+"lat": 33.898008,
+"lon": 35.4782279,
+"tags": {
+"name": "فندق بليس",
+"name:en": "Bliss Hotel",
+"name:ar": "فندق بليس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7147465485",
+"lat": 33.8981755,
+"lon": 35.4771957,
+"tags": {
+"name": "فندق بليس",
+"name:en": "Bliss Hotel",
+"name:ar": "فندق بليس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7212487985",
+"lat": 33.8954738,
+"lon": 35.4704754,
+"tags": {
+"name": "فندقنا",
+"name:ar": "فندقنا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7246199485",
+"lat": 33.8949035,
+"lon": 35.4793113,
+"tags": {
+"name:en": "Bait al Hamra Guest House, Tawaleet Al Hamra restaurant",
+"tourism": "guest_house",
+"addr:street": "شارع بعلبك"
+}
+},
+{
+"osm": "node/7494735952",
+"lat": 33.8698487,
+"lon": 35.517005,
+"tags": {
+"name": "Saintd Lourdes Residences",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7555583486",
+"lat": 33.901173,
+"lon": 35.529762,
+"tags": {
+"name": "The Colony Beirut Hostel",
+"name:en": "The Colony Beirut Hostel",
+"tourism": "hostel",
+"addr:street": "شارع السنغال",
+"addr:housenumber": "77"
+}
+},
+{
+"osm": "node/7616234785",
+"lat": 33.9012766,
+"lon": 35.493054,
+"tags": {
+"name": "فندق لابريت",
+"name:en": "Le Beryte Hotel",
+"tourism": "hotel",
+"addr:street": "شارع ابن سينا"
+}
+},
+{
+"osm": "node/7680825974",
+"lat": 33.2787847,
+"lon": 35.2152417,
+"tags": {
+"name": "Crown Royal Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7681304136",
+"lat": 33.2657108,
+"lon": 35.2038687,
+"tags": {
+"name": "Hôtel Queen Elissar",
+"name:en": "Queen Elissar Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7681304156",
+"lat": 33.2669677,
+"lon": 35.2013702,
+"tags": {
+"name": "Hôtel Murex",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7734147310",
+"lat": 33.271684,
+"lon": 35.2029427,
+"tags": {
+"name": "Artizan Bed & Breakfast",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7865871485",
+"lat": 34.0755245,
+"lon": 35.6492274,
+"tags": {
+"name": "لوناسول",
+"name:en": "Lunasol Bangalo",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7944535685",
+"lat": 33.8945652,
+"lon": 35.4798249,
+"tags": {
+"name": "رزيدانس بالاس",
+"name:en": "Residance Palace",
+"tourism": "hotel",
+"addr:street": "شارع إميل أده"
+}
+},
+{
+"osm": "node/7954650512",
+"lat": 33.893831,
+"lon": 35.4913622,
+"tags": {
+"name": "Garden Tower",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7954650514",
+"lat": 33.8951567,
+"lon": 35.491535,
+"tags": {
+"name": "Kantari Suita",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7954650528",
+"lat": 33.3942112,
+"lon": 35.5027169,
+"tags": {
+"name": "el anater",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/7967002485",
+"lat": 34.0092184,
+"lon": 35.648166,
+"tags": {
+"name": "فندق ناين سفنتين",
+"name:en": "Nine Seven Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8008056485",
+"lat": 34.0179223,
+"lon": 35.6325516,
+"tags": {
+"name": "فندق فاشن",
+"name:en": "Fashion Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8040212057",
+"lat": 33.6089374,
+"lon": 35.6986413,
+"tags": {
+"name": "masheriff saghbine",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8040212073",
+"lat": 33.6277551,
+"lon": 35.7105913,
+"tags": {
+"name": "chez jisele",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8089452917",
+"lat": 34.0223846,
+"lon": 35.6297531,
+"tags": {
+"name": "هفن",
+"name:en": "Heaven",
+"name:ar": "هفن",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8158505251",
+"lat": 34.4524856,
+"lon": 35.8154181,
+"tags": {
+"name": "Hayek Hotel",
+"name:en": "Hayek Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8179150317",
+"lat": 33.8435763,
+"lon": 35.9082575,
+"tags": {
+"name": "Ffer",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8221846564",
+"lat": 34.2251647,
+"lon": 35.6603131,
+"tags": {
+"name": "مسكن أبي سلوم",
+"name:en": "Abi Salloum Residence",
+"name:ar": "مسكن أبي سلوم",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/8310580514",
+"lat": 33.8119392,
+"lon": 35.8309668,
+"tags": {
+"name": "hendy's building",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8317853064",
+"lat": 33.8047408,
+"lon": 35.6614797,
+"tags": {
+"name": "elite hotel 1",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8324425617",
+"lat": 33.9000978,
+"lon": 35.4919177,
+"tags": {
+"name": "The Parisian Hotel",
+"name:en": "The Parisian Hotel",
+"tourism": "hotel",
+"contact:website": "https://www.theparisianhotel.com",
+"contact:phone": "+9611361999"
+}
+},
+{
+"osm": "node/8406200819",
+"lat": 33.8630264,
+"lon": 35.5183615,
+"tags": {
+"name:en": "Home",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/8406201617",
+"lat": 33.8580333,
+"lon": 35.5169199,
+"tags": {
+"name:en": "Pearl of Beirut Hotel",
+"tourism": "hotel",
+"addr:street": "Michel Zakkour"
+}
+},
+{
+"osm": "node/8462141483",
+"lat": 33.8443624,
+"lon": 35.5445314,
+"tags": {
+"name": "Bâtiment Ali Atat",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/8464626268",
+"lat": 33.8299277,
+"lon": 35.5162696,
+"tags": {
+"name": "granda house",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8464626275",
+"lat": 33.8309343,
+"lon": 35.5165322,
+"tags": {
+"name": "malak dorm",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/8464626279",
+"lat": 33.8333263,
+"lon": 35.5166206,
+"tags": {
+"name": "future buildings",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/8700450533",
+"lat": 33.8895895,
+"lon": 35.653992,
+"tags": {
+"name": "Colibri Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8792807117",
+"lat": 33.8898597,
+"lon": 35.4717077,
+"tags": {
+"name": "مرتضى",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8996419318",
+"lat": 33.8955401,
+"lon": 35.4812196,
+"tags": {
+"name": "The J Hotel & Spa",
+"name:en": "The J Hotel & Spa",
+"tourism": "hotel",
+"contact:phone": "+9611344626"
+}
+},
+{
+"osm": "node/9001360826",
+"lat": 34.1238295,
+"lon": 35.6537171,
+"tags": {
+"name": "كناري دي بوبلس",
+"name:en": "Canari De Byblos",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9001367419",
+"lat": 33.9298211,
+"lon": 35.6040838,
+"tags": {
+"name": "الاسد",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9043422316",
+"lat": 34.0140298,
+"lon": 35.638833,
+"tags": {
+"name": "Monte Cassino",
+"name:en": "Monte Cassino",
+"tourism": "hotel",
+"contact:phone": "+9619852600"
+}
+},
+{
+"osm": "node/9043509364",
+"lat": 34.0171512,
+"lon": 35.639686,
+"tags": {
+"name": "Sun Hills Suites",
+"name:en": "Sun Hills Suites",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9043523814",
+"lat": 34.006259,
+"lon": 35.6476817,
+"tags": {
+"name": "Xperience",
+"name:en": "Xperience",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9111814081",
+"lat": 33.6754394,
+"lon": 35.5504294,
+"tags": {
+"name": "Residence Khodor",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/9135247287",
+"lat": 33.8935439,
+"lon": 35.4813118,
+"tags": {
+"name": "WH Hotel",
+"name:en": "Hotel WH",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9135247305",
+"lat": 33.8936633,
+"lon": 35.4831885,
+"tags": {
+"name": "Royal Garden",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9172142317",
+"lat": 34.0290095,
+"lon": 35.6257321,
+"tags": {
+"name": "فندق البحار",
+"name:en": "Al Bihar",
+"name:ar": "فندق البحار",
+"tourism": "hotel",
+"contact:phone": "+9619855858"
+}
+},
+{
+"osm": "node/9216396136",
+"lat": 33.8630308,
+"lon": 35.5179225,
+"tags": {
+"name:en": "Home",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9374007619",
+"lat": 33.8606665,
+"lon": 35.8873878,
+"tags": {
+"name": "Westwood Valley Resort",
+"name:en": "Westwood Valley Resort",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9431774180",
+"lat": 33.9459815,
+"lon": 35.6152664,
+"tags": {
+"name": "Nahr Al Janna",
+"name:en": "Nahr Al Janna",
+"tourism": "hotel",
+"contact:phone": "+961 4 930 200"
+}
+},
+{
+"osm": "node/9604033417",
+"lat": 33.8923005,
+"lon": 35.4729929,
+"tags": {
+"name": "يونيفيرسال الروشة",
+"name:en": "Universal",
+"tourism": "hotel",
+"addr:street": "شارع خالد شهاب"
+}
+},
+{
+"osm": "node/9690580343",
+"lat": 34.2217055,
+"lon": 35.654976,
+"tags": {
+"name": "Kermazo Town Houses",
+"tourism": "guest_house",
+"addr:street": "Fadous - Seaside Road - طريق البحر",
+"addr:city": "فدعوس"
+}
+},
+{
+"osm": "node/9701280155",
+"lat": 34.2285301,
+"lon": 35.6575763,
+"tags": {
+"name": "La Caverne",
+"name:en": "La Caverne",
+"tourism": "guest_house",
+"addr:city": "فدعوس"
+}
+},
+{
+"osm": "node/9870652017",
+"lat": 33.895323,
+"lon": 35.5236189,
+"tags": {
+"name": "Nina",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/9882514123",
+"lat": 34.0069342,
+"lon": 35.6467006,
+"tags": {
+"name": "فندق باي ان",
+"name:en": "Bay Inn Hotel",
+"name:ar": "فندق باي ان",
+"tourism": "hotel",
+"contact:phone": "+9619854212",
+"addr:street": "طريق البحر"
+}
+},
+{
+"osm": "node/9951459674",
+"lat": 33.8973084,
+"lon": 35.4839301,
+"tags": {
+"name": "Cedarland Hotel",
+"name:en": "Cedarland Hotel",
+"tourism": "hotel",
+"contact:phone": "+9611340233;+9611340234"
+}
+},
+{
+"osm": "node/9965624197",
+"lat": 34.1244156,
+"lon": 35.6442712,
+"tags": {
+"name": "Ahiram Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9965624198",
+"lat": 34.2094044,
+"lon": 35.7158124,
+"tags": {
+"name": "Abdelli Terraces",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9986731525",
+"lat": 33.6017616,
+"lon": 35.480464,
+"tags": {
+"name": "Casa Bea",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/9986732223",
+"lat": 34.2092206,
+"lon": 35.7169412,
+"tags": {
+"name": "Terrasses Abdelli",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "way/1022248531",
+"lat": 34.0374401,
+"lon": 35.6259535,
+"tags": {
+"name": "Rabiya Marine Hotel",
+"name:en": "Rabiya Marine Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1030090326",
+"lat": 34.0223882,
+"lon": 35.6281864,
+"tags": {
+"name": "Ibiza Hotel",
+"name:en": "Ibiza Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1035811096",
+"lat": 33.6357375,
+"lon": 35.7410046,
+"tags": {
+"name": "Main Suite",
+"name:en": "Main Suite",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1037206128",
+"lat": 34.0234766,
+"lon": 35.6268883,
+"tags": {
+"name": "Overland Hotel",
+"name:en": "Overland Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1106091227",
+"lat": 33.6474534,
+"lon": 35.7311569,
+"tags": {
+"name": "Khirbet Qanafar Promenades",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "way/1106091228",
+"lat": 33.6483964,
+"lon": 35.7294079,
+"tags": {
+"name": "TJ Village",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "way/114863189",
+"lat": 34.4412639,
+"lon": 35.8221133,
+"tags": {
+"name": "Quality Inn",
+"name:en": "Quality Inn",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1191211180",
+"lat": 34.2447161,
+"lon": 36.0197986,
+"tags": {
+"name": "Bayt Nawal Guest house",
+"tourism": "guest_house",
+"website": "https://www.instagram.com/baytnawal/"
+}
+},
+{
+"osm": "way/1193936374",
+"lat": 34.1114292,
+"lon": 35.6566203,
+"tags": {
+"name": "Makazi Gardens",
+"tourism": "hostel"
+}
+},
+{
+"osm": "way/1279933087",
+"lat": 34.2903244,
+"lon": 35.9647448,
+"tags": {
+"name": "Beyt El Midan",
+"name:en": "Beyt El Midan",
+"tourism": "guest_house",
+"website": "https://www.beytelmidan.com/",
+"addr:city": "Ehden"
+}
+},
+{
+"osm": "way/1346346383",
+"lat": 33.2679165,
+"lon": 35.2166921,
+"tags": {
+"name": "Platinum Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1393336048",
+"lat": 34.1948314,
+"lon": 35.748218,
+"tags": {
+"name": "Les Filles De Papa Guest House",
+"tourism": "guest_house",
+"website": "https://lesfillesdepapa.com",
+"addr:housenumber": "5441",
+"addr:city": "دوق"
+}
+},
+{
+"osm": "way/178695289",
+"lat": 34.1226164,
+"lon": 35.642758,
+"tags": {
+"name": "Byblos Sur Mer",
+"name:en": "Byblos Sur Mer",
+"tourism": "hotel",
+"contact:phone": "+9619548000"
+}
+},
+{
+"osm": "way/220593271",
+"lat": 34.0015689,
+"lon": 35.8361047,
+"tags": {
+"name": "San Antonio Hotel",
+"name:en": "San Antonio Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/220593288",
+"lat": 33.9923068,
+"lon": 35.8369213,
+"tags": {
+"name": "Intercontinental Mzaar Hotel",
+"name:en": "Intercontinental Mzaar Hotel",
+"tourism": "hotel",
+"contact:website": "https://www.ihg.com/intercontinental/hotels/gb/en/mzaar/mzrha/hoteldetail",
+"contact:phone": "+961 9 340 100"
+}
+},
+{
+"osm": "way/223137115",
+"lat": 33.8971617,
+"lon": 35.5067893,
+"tags": {
+"name": "Hôtel Le Gray",
+"name:en": "Le Gray Hotel",
+"name:ar": "Le Gray Hotel",
+"tourism": "hotel",
+"contact:phone": "+9611971111"
+}
+},
+{
+"osm": "way/237731639",
+"lat": 33.9185295,
+"lon": 35.806509,
+"tags": {
+"name": "Le Grand Chalet",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/261332374",
+"lat": 33.8707651,
+"lon": 35.5359617,
+"tags": {
+"name": "Hilton Beirut Metropolitan Palace",
+"name:en": "Hilton Beirut Metropolitan Palace",
+"tourism": "hotel",
+"stars": "5",
+"contact:website": "https://www.hilton.com/en/hotels/beymphi-hilton-beirut-metropolitan-palace/",
+"contact:phone": "+961 1 496 666",
+"addr:street": "Dimitri El Hayek",
+"addr:city": "بيروت"
+}
+},
+{
+"osm": "way/269325411",
+"lat": 33.8821481,
+"lon": 35.4854689,
+"tags": {
+"name": "Four Points by Sheraton Le Verdun",
+"name:en": "Four Points by Sheraton Le Verdun",
+"tourism": "hotel",
+"contact:website": "https://www.marriott.com/hotels/travel/beyfp-four-points-le-verdun/",
+"contact:phone": "+961 1 803 804",
+"addr:street": "Verdun, Boulevard Saeb Salam",
+"addr:city": "Beyrouth"
+}
+},
+{
+"osm": "way/275159741",
+"lat": 33.9018842,
+"lon": 35.4991848,
+"tags": {
+"name": "فندق فور سيزنس",
+"name:en": "Four Seasons Hotel",
+"name:ar": "فندق فور سيزنس",
+"tourism": "hotel",
+"contact:website": "https://www.fourseasons.com/beirut",
+"contact:phone": "+961 1 761 000",
+"addr:city": "بيروت"
+}
+},
+{
+"osm": "way/287327715",
+"lat": 33.8917089,
+"lon": 35.4839949,
+"tags": {
+"name": "بريستول",
+"name:en": "Le Bristol Hotel",
+"name:ar": "بريستول",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/291837549",
+"lat": 33.7305563,
+"lon": 35.9140068,
+"tags": {
+"name": "اوتيل الأزهر",
+"name:ar": "اوتيل الأزهر",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/30648891",
+"lat": 33.9005079,
+"lon": 35.4948638,
+"tags": {
+"name": "أنتركونتيننتال فينيسيا",
+"name:en": "Intercontinental Phoenicia",
+"name:ar": "أنتركونتيننتال فينيسيا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/31306326",
+"lat": 33.9023848,
+"lon": 35.4945715,
+"tags": {
+"name": "فندق سان جورج",
+"name:en": "Saint Georges Hotel",
+"name:ar": "فندق سان جورج",
+"tourism": "hotel",
+"contact:phone": "+9611370741"
+}
+},
+{
+"osm": "way/31306475",
+"lat": 33.9003725,
+"lon": 35.494296,
+"tags": {
+"name": "خالد الطبل خال بيروت",
+"name:ar": "خالد الطبل خال بيروت",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/367201489",
+"lat": 33.9923171,
+"lon": 35.6397954,
+"tags": {
+"name": "Aquarium",
+"name:en": "Aquarium",
+"tourism": "hotel",
+"addr:country": "LB"
+}
+},
+{
+"osm": "way/472362388",
+"lat": 33.9810365,
+"lon": 35.6133571,
+"tags": {
+"name": "Portemilio Hotel",
+"name:en": "Portemilio Hotel",
+"tourism": "hotel",
+"contact:website": "https://www.portemilio.com/",
+"contact:phone": "+961 9 933 300"
+}
+},
+{
+"osm": "way/472362418",
+"lat": 33.9909757,
+"lon": 35.639529,
+"tags": {
+"name": "The Rooms",
+"name:en": "The Rooms",
+"tourism": "hotel",
+"website": "https://theroomslb.com",
+"contact:phone": "+961 9 914 514"
+}
+},
+{
+"osm": "way/475313194",
+"lat": 33.9199232,
+"lon": 35.6088222,
+"tags": {
+"name": "Rabieh Guest House",
+"name:en": "Rabieh Guest House",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/47584549",
+"lat": 33.8855825,
+"lon": 35.4742478,
+"tags": {
+"name": "فندق موفنبيك",
+"name:en": "Movenpick Hotel & Resort Beirut",
+"name:ar": "فندق موفنبيك",
+"tourism": "hotel",
+"addr:city": "الروشة"
+}
+},
+{
+"osm": "way/477283890",
+"lat": 34.1191842,
+"lon": 35.6490574,
+"tags": {
+"name": "فندق كلف بوتيك",
+"name:en": "Kaleph Boutique Hotel",
+"name:ar": "فندق كلف بوتيك",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/478863604",
+"lat": 33.8862363,
+"lon": 35.5145033,
+"tags": {
+"name": "بارك تاور سويت",
+"name:en": "Park Tower Suites",
+"name:ar": "بارك تاور سويت",
+"tourism": "hotel",
+"contact:phone": "+9611333314"
+}
+},
+{
+"osm": "way/483074284",
+"lat": 33.9019809,
+"lon": 35.4921771,
+"tags": {
+"name": "فندق ريجيس",
+"name:en": "The Citadel Hotel",
+"name:ar": "فندق ريجيس",
+"tourism": "hotel",
+"stars": "2"
+}
+},
+{
+"osm": "way/483736941",
+"lat": 33.8945192,
+"lon": 35.5155286,
+"tags": {
+"name": "The Grand Meshmosh Hotel",
+"name:en": "The Grand Meshmosh Hotel",
+"tourism": "hostel",
+"website": "https://www.thegrandmeshmosh.com",
+"contact:phone": "+9611563465",
+"addr:street": "درج مار نقولا",
+"addr:city": "بيروت"
+}
+},
+{
+"osm": "way/484728613",
+"lat": 33.9011519,
+"lon": 35.5029829,
+"tags": {
+"name": "هيلتون بيروت وسط المدينة",
+"name:en": "Hilton Beirut Downtown",
+"name:ar": "هيلتون بيروت وسط المدينة",
+"tourism": "hotel",
+"stars": "5",
+"contact:website": "https://ar.hilton.com/ar_ar/hotels/hilton-beirut-downtown/",
+"contact:phone": "+961 1 951 111",
+"addr:street": "Rue Émir Majid Arslan"
+}
+},
+{
+"osm": "way/484742612",
+"lat": 33.8954164,
+"lon": 35.4757441,
+"tags": {
+"name": "وايت هوس أبارتمنتس",
+"name:en": "White House Apartments",
+"name:ar": "وايت هوس أبارتمنتس",
+"tourism": "hotel",
+"addr:street": "شارع عادل الصلح"
+}
+},
+{
+"osm": "way/484985960",
+"lat": 33.8965145,
+"lon": 35.4783749,
+"tags": {
+"name": "بلازا",
+"name:en": "Plaza",
+"name:ar": "بلازا",
+"tourism": "hotel",
+"addr:street": "شارع الحمرا"
+}
+},
+{
+"osm": "way/485143158",
+"lat": 33.8958588,
+"lon": 35.4859866,
+"tags": {
+"name": "وايت هوس سويتس",
+"name:en": "White House Suites",
+"name:ar": "وايت هوس سويتس",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/486757527",
+"lat": 33.9005732,
+"lon": 35.4881754,
+"tags": {
+"name": "Park Lane Furnished Apartments",
+"name:en": "Park Lane Furnished Apartments",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/494688640",
+"lat": 33.8812085,
+"lon": 35.5439025,
+"tags": {
+"name": "Garden City",
+"name:en": "Garden City",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/498323575",
+"lat": 33.867156,
+"lon": 36.0025136,
+"tags": {
+"name": "فندق الخيال الكبير",
+"name:en": "Al Khayal Grand Hotel",
+"name:ar": "فندق الخيال الكبير",
+"tourism": "hotel",
+"contact:website": "https://alkhayalgrandhotel.com/",
+"contact:phone": "+961 8 900 901",
+"addr:city": "رياق‎‎"
+}
+},
+{
+"osm": "way/510009647",
+"lat": 33.8098252,
+"lon": 35.866761,
+"tags": {
+"name": "ايهم فاعور",
+"name:ar": "ايهم فاعور",
+"tourism": "hostel"
+}
+},
+{
+"osm": "way/531969477",
+"lat": 33.8925562,
+"lon": 35.4721037,
+"tags": {
+"name": "City Suite Hotel",
+"name:en": "City Suite Hotel",
+"tourism": "hotel",
+"addr:street": "Rue City Suite",
+"addr:city": "Beyrouth"
+}
+},
+{
+"osm": "way/534465665",
+"lat": 33.994952,
+"lon": 35.6416347,
+"tags": {
+"name": "Portaluna",
+"name:en": "Portaluna",
+"tourism": "hotel",
+"contact:phone": "+961 9 901 777",
+"addr:country": "LB"
+}
+},
+{
+"osm": "way/541498487",
+"lat": 33.8957138,
+"lon": 35.4790661,
+"tags": {
+"name": "كراون بلازا",
+"name:en": "Crown Plaza",
+"name:ar": "كراون بلازا",
+"tourism": "hotel",
+"addr:street": "شارع أنطون الجميل",
+"addr:country": "LB"
+}
+},
+{
+"osm": "way/544284373",
+"lat": 33.9023901,
+"lon": 35.4929228,
+"tags": {
+"name": "فندق بالاس",
+"name:en": "Palace Hotel",
+"name:ar": "فندق بالاس",
+"tourism": "hotel",
+"stars": "4"
+}
+},
+{
+"osm": "way/544379096",
+"lat": 33.8919577,
+"lon": 35.4718165,
+"tags": {
+"name": "La Vida Suite",
+"name:en": "La Vida Suite",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/545075966",
+"lat": 34.0045018,
+"lon": 35.6465822,
+"tags": {
+"name": "Zett Hotel",
+"name:en": "Zett Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/547965130",
+"lat": 33.9004056,
+"lon": 35.4732768,
+"tags": {
+"name": "فندق ريفييرا",
+"name:en": "Hotel Riviera",
+"name:ar": "فندق ريفييرا",
+"tourism": "hotel",
+"stars": "5"
+}
+},
+{
+"osm": "way/548072424",
+"lat": 33.9001624,
+"lon": 35.4925441,
+"tags": {
+"name": "Radisson Blu Martinez",
+"name:en": "Radisson Blu Martinez",
+"tourism": "hotel",
+"website": "https://www.radissonblu.com/en/hotel-beirut"
+}
+},
+{
+"osm": "way/548377207",
+"lat": 33.895412,
+"lon": 35.4758792,
+"tags": {
+"name": "وايت هوس أبارتمنتس",
+"name:en": "White House Apartments",
+"name:ar": "وايت هوس أبارتمنتس",
+"tourism": "hotel",
+"addr:street": "شارع عادل الصلح"
+}
+},
+{
+"osm": "way/548382346",
+"lat": 33.8921701,
+"lon": 35.4715316,
+"tags": {
+"name": "روشة أرجان",
+"name:en": "Raouche Arjaan",
+"name:ar": "روشة أرجان",
+"tourism": "hotel",
+"addr:city": "بيروت"
+}
+},
+{
+"osm": "way/548382359",
+"lat": 33.8928752,
+"lon": 35.4720849,
+"tags": {
+"name": "سي روك",
+"name:en": "Sea Rock",
+"name:ar": "سي روك",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/549233283",
+"lat": 33.9802184,
+"lon": 35.6157001,
+"tags": {
+"name": "Jounieh Suites",
+"name:en": "Jounieh Suites",
+"tourism": "hotel",
+"contact:phone": "+961 9 931 277;+961 9 931 366"
+}
+},
+{
+"osm": "way/549693037",
+"lat": 33.8515147,
+"lon": 35.895451,
+"tags": {
+"name": "فندق قادري الكبير",
+"name:en": "Grand Hotel Kadri",
+"name:ar": "فندق قادري الكبير",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/552624392",
+"lat": 33.8848253,
+"lon": 35.6361789,
+"tags": {
+"name": "Printania Palace",
+"tourism": "hotel",
+"website": "https://printania.com/"
+}
+},
+{
+"osm": "way/564406828",
+"lat": 33.8611029,
+"lon": 35.602323,
+"tags": {
+"name": "فندق البستان",
+"name:en": "Al Bustan Hotel",
+"name:ar": "فندق البستان",
+"tourism": "hotel",
+"contact:phone": "+961 4 870 400"
+}
+},
+{
+"osm": "way/564930641",
+"lat": 33.8854279,
+"lon": 35.5233333,
+"tags": {
+"name": "فندق رويال توليب",
+"name:en": "Royal Tulip Hotel",
+"name:ar": "فندق رويال توليب",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/571622176",
+"lat": 33.8959586,
+"lon": 35.5305404,
+"tags": {
+"name": "فيلا كلارا",
+"name:en": "Villa Clara",
+"name:ar": "فيلا كلارا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/579205986",
+"lat": 33.8810457,
+"lon": 35.511,
+"tags": {
+"name": "هوتيل دو فيل",
+"name:en": "Hotel de Ville",
+"name:ar": "هوتيل دو فيل",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/590715791",
+"lat": 33.9009821,
+"lon": 35.5709728,
+"tags": {
+"name": "La Cigale",
+"name:en": "La Cigale",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/606798067",
+"lat": 34.2032473,
+"lon": 35.8474115,
+"tags": {
+"name": "فندق دوما",
+"name:en": "Hotel Douma",
+"name:ar": "فندق دوما",
+"tourism": "hotel",
+"addr:city": "Douma"
+}
+},
+{
+"osm": "way/637433189",
+"lat": 33.896172,
+"lon": 35.4812537,
+"tags": {
+"name": "كازا دور",
+"name:en": "Casa D'Or",
+"name:ar": "كازا دور",
+"tourism": "hotel",
+"addr:street": "شارع جان دارك"
+}
+},
+{
+"osm": "way/646935773",
+"lat": 33.2572296,
+"lon": 35.2184358,
+"tags": {
+"name": "فندق فكتري فلج",
+"name:en": "Victory Village Hotel",
+"name:ar": "فندق فكتري فلج",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/659570834",
+"lat": 33.2758407,
+"lon": 35.1941985,
+"tags": {
+"name": "دار ألما",
+"name:en": "Dar Alma",
+"name:ar": "دار ألما",
+"tourism": "hotel",
+"addr:city": "صور"
+}
+},
+{
+"osm": "way/659571591",
+"lat": 33.2758726,
+"lon": 35.1933066,
+"tags": {
+"name": "نزل الفنار",
+"name:en": "Al-Fanar Auberge & Restaurant",
+"name:ar": "نزل الفنار",
+"tourism": "hotel",
+"contact:website": "http://www.alfanarresort.com",
+"contact:phone": "+961 7 741 111",
+"addr:city": "صور"
+}
+},
+{
+"osm": "way/669666200",
+"lat": 33.8772419,
+"lon": 35.5167786,
+"tags": {
+"name": "سمالفيل",
+"name:en": "Smallville",
+"name:ar": "سمالفيل",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/685067967",
+"lat": 34.2565988,
+"lon": 35.6587047,
+"tags": {
+"name": "Villa Paradiso",
+"name:en": "Villa Paradiso",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/693804072",
+"lat": 33.866055,
+"lon": 35.4817884,
+"tags": {
+"name": "فندق ومنتجع كورال بيتش",
+"name:en": "Coral Beach Hotel and Resort",
+"name:ar": "فندق ومنتجع كورال بيتش",
+"tourism": "hotel",
+"website": "https://www.coralbeachbeirut.com/",
+"contact:phone": "+9611859000"
+}
+},
+{
+"osm": "way/694774915",
+"lat": 34.0783985,
+"lon": 35.6479942,
+"tags": {
+"name": "Hotel Nuit Blanche",
+"name:en": "Hotel Nuit Blanche",
+"tourism": "hotel",
+"contact:phone": "+9619477855"
+}
+},
+{
+"osm": "way/701283413",
+"lat": 33.8773029,
+"lon": 35.4818394,
+"tags": {
+"name": "Sunset Gardens",
+"name:en": "Sunset Gardens",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/704212394",
+"lat": 34.0736861,
+"lon": 35.6440486,
+"tags": {
+"name": "Four Seasons",
+"name:en": "Four Seasons",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/707217241",
+"lat": 34.2381563,
+"lon": 35.9740279,
+"tags": {
+"name": "Root 829",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "way/714087900",
+"lat": 34.1113547,
+"lon": 35.6510863,
+"tags": {
+"name": "Byblos Beach Village",
+"name:en": "Byblos Beach Village",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/714104482",
+"lat": 34.1103653,
+"lon": 35.6500209,
+"tags": {
+"name": "Byblos Sud",
+"name:en": "Byblos Sud",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/740766488",
+"lat": 34.0981497,
+"lon": 35.6530063,
+"tags": {
+"name": "Byblos INN",
+"name:en": "Byblos INN",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/740767973",
+"lat": 34.0983356,
+"lon": 35.6526945,
+"tags": {
+"name": "Amada",
+"name:en": "Amada",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/740780638",
+"lat": 34.098338,
+"lon": 35.6500374,
+"tags": {
+"name": "Zita Fidar",
+"name:en": "Zita Fidar",
+"tourism": "guest_house",
+"contact:website": "https://zitafidar.com/",
+"addr:street": "Rue 104",
+"addr:housenumber": "87"
+}
+},
+{
+"osm": "way/740780639",
+"lat": 34.097746,
+"lon": 35.6514719,
+"tags": {
+"name": "الفيدار 2000",
+"name:en": "Fidar2000",
+"name:ar": "الفيدار 2000",
+"tourism": "hotel",
+"contact:phone": "+9619477433",
+"addr:city": "الفيدار"
+}
+},
+{
+"osm": "way/744482486",
+"lat": 33.871356,
+"lon": 35.4817107,
+"tags": {
+"name": "لانكستر إيدن بي",
+"name:en": "Lancaster Eden Bay",
+"name:ar": "لانكستر إيدن بي",
+"tourism": "hotel",
+"contact:website": "https://lancasteredenbay.com",
+"contact:phone": "+9611838000"
+}
+},
+{
+"osm": "way/761093704",
+"lat": 33.8111081,
+"lon": 35.6037765,
+"tags": {
+"name": "Hotel Raj",
+"name:en": "Raj Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/762073629",
+"lat": 33.8112853,
+"lon": 35.6052675,
+"tags": {
+"name": "City Suite",
+"name:en": "City Suite",
+"tourism": "hotel",
+"addr:city": "عاليه"
+}
+},
+{
+"osm": "way/768815010",
+"lat": 33.812441,
+"lon": 35.6093082,
+"tags": {
+"name": "Aley Suites",
+"name:en": "Aley Suites",
+"tourism": "hotel",
+"contact:phone": "+9615557733",
+"addr:city": "عاليه"
+}
+},
+{
+"osm": "way/769480713",
+"lat": 34.0400178,
+"lon": 35.7103105,
+"tags": {
+"name": "Francis Hotel",
+"name:en": "Francis Hotel",
+"tourism": "hostel",
+"contact:phone": "+9619780789"
+}
+},
+{
+"osm": "way/771029282",
+"lat": 34.1172191,
+"lon": 35.649832,
+"tags": {
+"name": "Sands Hotes",
+"tourism": "hotel",
+"website": "https://hotel-sands.com",
+"contact:phone": "+961 9 546 085",
+"addr:city": "Byblos"
+}
+},
+{
+"osm": "way/776485678",
+"lat": 34.0036863,
+"lon": 35.6457717,
+"tags": {
+"name": "Vanda Hotel",
+"name:en": "Vanda Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/779530432",
+"lat": 33.6344076,
+"lon": 35.7421547,
+"tags": {
+"name": "Main Reception",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/779530439",
+"lat": 33.6347953,
+"lon": 35.742804,
+"tags": {
+"name": "Guard",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/781035334",
+"lat": 33.6302059,
+"lon": 35.7194009,
+"tags": {
+"name": "Al Khryzat Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/784448657",
+"lat": 34.0225452,
+"lon": 35.6276975,
+"tags": {
+"name": "Haya Hotel",
+"name:en": "Haya Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/786456469",
+"lat": 34.0179469,
+"lon": 35.6515888,
+"tags": {
+"name": "Adma Blue Screen",
+"tourism": "hotel",
+"website": "https://admabluescreen.com/",
+"contact:phone": "+961 9 856 500",
+"addr:street": "Adma Yellow Zone Street",
+"addr:housenumber": "4",
+"addr:city": "Adma"
+}
+},
+{
+"osm": "way/837344457",
+"lat": 33.8443715,
+"lon": 35.544504,
+"tags": {
+"name": "Bâtiment Ali Atat",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "way/838651737",
+"lat": 33.8762401,
+"lon": 35.5423157,
+"tags": {
+"name": "Cosmopolitan Hotel",
+"tourism": "hotel",
+"addr:street": "Street 107",
+"addr:housenumber": "373",
+"addr:city": "Dekwaneh"
+}
+},
+{
+"osm": "way/840296986",
+"lat": 33.9034449,
+"lon": 35.5741852,
+"tags": {
+"name": "Warwick Stone 55",
+"name:en": "Warwick Stone 55",
+"tourism": "hotel",
+"stars": "4",
+"contact:phone": "+9614723271"
+}
+},
+{
+"osm": "way/850669093",
+"lat": 33.6946158,
+"lon": 35.5806184,
+"tags": {
+"name": "Beit Lebbos",
+"name:en": "Beit Lebbos",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "way/850669101",
+"lat": 33.695733,
+"lon": 35.5870477,
+"tags": {
+"name": "Les Hatem",
+"name:en": "Les Hatem",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "way/850669111",
+"lat": 33.713618,
+"lon": 35.5919651,
+"tags": {
+"name": "al sindiana",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "way/850669121",
+"lat": 33.6999472,
+"lon": 35.5619929,
+"tags": {
+"name": "La maison du bonheur",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "way/854236425",
+"lat": 34.4012709,
+"lon": 35.804334,
+"tags": {
+"name": "فندق صنست مارينا",
+"name:en": "Hotel Sunset Marina",
+"name:ar": "فندق صنست مارينا",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/866761305",
+"lat": 33.8670563,
+"lon": 35.4818177,
+"tags": {
+"name": "فندق ومنتجع كمبينسكي سمرلاند بيروت",
+"name:en": "Kempinski Summerland Hotel and Resort",
+"name:ar": "فندق ومنتجع كمبينسكي سمرلاند بيروت",
+"tourism": "hotel",
+"contact:website": "https://www.kempinski.com/en/beirut/kempinski-summerland-hotel-resort/"
+}
+},
+{
+"osm": "way/875590697",
+"lat": 33.7327442,
+"lon": 35.9427897,
+"tags": {
+"name": "Hotal Shalelet Anjar",
+"name:en": "Hotal Shalelet Anjar",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/887496325",
+"lat": 33.2753871,
+"lon": 35.193727,
+"tags": {
+"name": "دار ضيافة فلورينا",
+"name:en": "Florina's Guest House",
+"name:ar": "دار ضيافة فلورينا",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "way/887496351",
+"lat": 33.2738069,
+"lon": 35.1929948,
+"tags": {
+"name": "El Boutique Hotel",
+"name:en": "El Boutique Hotel",
+"tourism": "hotel",
+"contact:website": "https://www.elbtqhotel.com/",
+"contact:phone": "+961 7 740 960"
+}
+},
+{
+"osm": "way/897502905",
+"lat": 33.2635329,
+"lon": 35.2066301,
+"tags": {
+"name": "Rest House Tyre",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/911536509",
+"lat": 33.9106163,
+"lon": 35.7398775,
+"tags": {
+"name": "Grand Hotel Bois de Boulogne",
+"name:en": "Grand Hotel Bois de Boulogne",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/977349382",
+"lat": 34.0225978,
+"lon": 35.6334657,
+"tags": {
+"name": "Burj on Bay",
+"name:en": "Burj on Bay",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/988278818",
+"lat": 33.679361,
+"lon": 35.5711938,
+"tags": {
+"name": "El Moujammaa",
+"name:en": "El Moujammaa",
+"tourism": "hotel"
+}
+}
+]
+}
