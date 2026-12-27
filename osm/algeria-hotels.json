@@ -9022,7 +9022,8 @@
 "name:ar": "فندق ومحطة الشرطة",
 "tourism": "hotel",
 "phone": "+213 17",
-"addr:city": "وهران"
+"addr:city": "وهران",
+"wikidata": "Q12218510"
 }
 },
 {
@@ -9280,7 +9281,8 @@
 "tourism": "guest_house",
 "addr:street": "Rue Habib Hamoumi",
 "addr:housenumber": "5",
-"addr:city": "Boukdama"
+"addr:city": "Boukdama",
+"image": "https://maps.app.goo.gl/G9gbK2V7c2YFzr3c7?g_st=com.google.maps.preview.copy"
 }
 },
 {
@@ -10836,7 +10838,9 @@
 "website": "http://www.sheratonoran.com",
 "phone": "+213 41 59 01 00",
 "addr:street": "Boulevard du 19 Mars نهج 19 مارس",
-"addr:city": "Oran وهران"
+"addr:city": "Oran وهران",
+"wikidata": "Q7494698",
+"wikimedia_commons": "Category:Sheraton Oran Hotel and Towers"
 }
 },
 {
@@ -11144,7 +11148,9 @@
 "phone": "+21321219696",
 "addr:suburb": "Pins Maritimes",
 "addr:city": "Mohammadia",
-"addr:country": "DZ"
+"addr:country": "DZ",
+"wikidata": "Q19462328",
+"wikimedia_commons": "Category:Hilton Hotel, Algiers"
 }
 },
 {
@@ -11195,7 +11201,9 @@
 "phone": "+213 21 74 82 52",
 "addr:street": "شارع فرانز فانون",
 "addr:housenumber": "1",
-"addr:city": "الجزائر الوسطى"
+"addr:city": "الجزائر الوسطى",
+"wikidata": "Q5911443",
+"wikimedia_commons": "Category:El Aurassi Hotel"
 }
 },
 {
@@ -11286,7 +11294,8 @@
 "website": "https://all.accor.com/hotel/9126/index.en.shtml",
 "addr:street": "Boulevard de la Soumam",
 "addr:housenumber": "1",
-"addr:city": "Oran"
+"addr:city": "Oran",
+"wikidata": "Q7374310"
 }
 },
 {
@@ -11548,7 +11557,9 @@
 "website": "http://www.hoteleldjazair.dz/",
 "phone": "+21321 69 21 21",
 "addr:street": "Avenue Boudjemaa Souidani شارع بوجمعة سويداني",
-"addr:city": "Alger الجزائر"
+"addr:city": "Alger الجزائر",
+"wikidata": "Q5350650",
+"wikimedia_commons": "Category:El Djazaïr Hotel"
 }
 },
 {
@@ -11926,7 +11937,8 @@
 "website": "http://www.hotelcirta.com/",
 "phone": "+21331921980",
 "addr:street": "Avenue Rahmani Achour",
-"addr:city": "Constantine"
+"addr:city": "Constantine",
+"wikidata": "Q5594630"
 }
 },
 {
@@ -12747,7 +12759,8 @@
 "phone": "+213 21 37 77 77",
 "addr:street": "Boite Postale 62 · · Alger",
 "addr:housenumber": "62",
-"addr:city": "Staoueli"
+"addr:city": "Staoueli",
+"wikidata": "Q7494682"
 }
 },
 {
@@ -13334,7 +13347,8 @@
 "name": "Les Zianides",
 "tourism": "hotel",
 "addr:street": "Rue Khedim Ali",
-"addr:city": "Tlemcen"
+"addr:city": "Tlemcen",
+"wikimedia_commons": "File:Tlemcen Hotel Zianides.jpg"
 }
 },
 {
@@ -13574,7 +13588,8 @@
 "phone": "+213 36 84 18 68",
 "addr:street": "نهج سعيد بوخريسة",
 "addr:housenumber": "1",
-"addr:city": "سطيف"
+"addr:city": "سطيف",
+"image": "http://www.algerie-monde.com/hotels/setif/setifis/hotel-setifis-setif.jpg"
 }
 },
 {
@@ -14127,7 +14142,8 @@
 "website": "https://www.hyatt.com/hyatt-regency/en-US/algra-hyatt-regency-algiers-airport",
 "phone": "+213 23551234",
 "addr:street": "Houari Boumediene Airport",
-"addr:city": "Dar El Beïda ⴷⴰⵔ ⵍⴱⴻⵢⴷⴰ الدار البيضاء"
+"addr:city": "Dar El Beïda ⴷⴰⵔ ⵍⴱⴻⵢⴷⴰ الدار البيضاء",
+"wikidata": "Q111873435"
 }
 },
 {

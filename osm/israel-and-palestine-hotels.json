@@ -50,7 +50,8 @@
 "website": "https://www.180boutiquehostel.com/",
 "phone": "+972 03-6000466",
 "addr:street": "Yona HaNavi St",
-"addr:housenumber": "2"
+"addr:housenumber": "2",
+"wikidata": "Q111121303"
 }
 },
 {
@@ -59,7 +60,8 @@
 "lon": 34.7735553,
 "tags": {
 "name": "tal hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q9355333"
 }
 },
 {
@@ -71,7 +73,8 @@
 "tourism": "hotel",
 "website": "https://www.lilyandbloom.com/",
 "addr:street": "לילינבלום",
-"addr:housenumber": "48"
+"addr:housenumber": "48",
+"wikidata": "Q111415824"
 }
 },
 {
@@ -242,7 +245,8 @@
 "name:en": "Astral Village",
 "tourism": "hotel",
 "website": "https://www.astralhotels.co.il/astral-village",
-"phone": "+972-8-6366802"
+"phone": "+972-8-6366802",
+"wikidata": "Q111415801"
 }
 },
 {
@@ -252,7 +256,8 @@
 "tags": {
 "name": "Agamim",
 "name:en": "Agamim",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111415825"
 }
 },
 {
@@ -286,7 +291,8 @@
 "name:en": "Magic Palace Eilat",
 "tourism": "hotel",
 "website": "https://www.fattal.co.il/u-magic-palace-eilat-hotel",
-"phone": "+972-8-6369999"
+"phone": "+972-8-6369999",
+"wikidata": "Q51637450"
 }
 },
 {
@@ -306,7 +312,8 @@
 "tags": {
 "name": "Leonardo Royal Resort Hotel Eilat",
 "name:en": "Leonardo Royal Resort Hotel Eilat",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q55650036"
 }
 },
 {
@@ -317,7 +324,8 @@
 "name": "Vista Hotel Eilat",
 "name:en": "Vista Hotel Eilat",
 "tourism": "hotel",
-"website": "http://www.vistaeilat.co.il/"
+"website": "http://www.vistaeilat.co.il/",
+"wikidata": "Q111888205"
 }
 },
 {
@@ -357,7 +365,8 @@
 "lon": 34.7716372,
 "tags": {
 "name": "Rothschild",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111415821"
 }
 },
 {
@@ -366,7 +375,8 @@
 "lon": 34.7687182,
 "tags": {
 "name": "Elkonin",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q22005933"
 }
 },
 {
@@ -496,7 +506,8 @@
 "tags": {
 "name": "דן נפטון",
 "name:en": "Dan Neptune",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111399980"
 }
 },
 {
@@ -658,7 +669,8 @@
 "name": "מלון השרון",
 "name:en": "HaSharon Hotel",
 "tourism": "hotel",
-"website": "https://www.sharon.co.il/"
+"website": "https://www.sharon.co.il/",
+"wikidata": "Q20502060"
 }
 },
 {
@@ -735,7 +747,8 @@
 "name:en": "Gesher HaZiv Travel Hotel",
 "tourism": "hotel",
 "website": "https://www.travelhotels.co.il/",
-"phone": "+972 46883040"
+"phone": "+972 46883040",
+"wikidata": "Q111856238"
 }
 },
 {
@@ -771,7 +784,8 @@
 "name": "Bell Hotel",
 "name:en": "Bell Hotel",
 "tourism": "hotel",
-"addr:housenumber": "50"
+"addr:housenumber": "50",
+"wikidata": "Q111856114"
 }
 },
 {
@@ -809,7 +823,8 @@
 "lon": 34.7802846,
 "tags": {
 "name": "מלון ברדיצ'בסקי",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111415812"
 }
 },
 {
@@ -898,7 +913,8 @@
 "tags": {
 "name": "מלון בת ים",
 "name:en": "Bat Yam Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111997832"
 }
 },
 {
@@ -951,7 +967,8 @@
 "tags": {
 "name": "איסתהר",
 "tourism": "hotel",
-"website": "https://www.booking.com/hotel/il/gilboa-guest-house.he.html?label=gen173nr-1BCAsoakISZ2lsYm9hLWd1ZXN0LWhvdXNlSDNYBGhqiAEBmAEOuAEXyAEM2AEB6AEBiAIBqAIDuALnue-_BsACAdICJGU3YTc5YzllLTI1NGEtNDEzMi04Y2ZjLTk1MTQ4MjIwMDNiY9gCBeACAQ&sid=745143ba0258fadff7152cad691"
+"website": "https://www.booking.com/hotel/il/gilboa-guest-house.he.html?label=gen173nr-1BCAsoakISZ2lsYm9hLWd1ZXN0LWhvdXNlSDNYBGhqiAEBmAEOuAEXyAEM2AEB6AEBiAIBqAIDuALnue-_BsACAdICJGU3YTc5YzllLTI1NGEtNDEzMi04Y2ZjLTk1MTQ4MjIwMDNiY9gCBeACAQ&sid=745143ba0258fadff7152cad691",
+"image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/IHM_מלון_איסתהר.jpeg"
 }
 },
 {
@@ -1067,7 +1084,8 @@
 "name:en": "Ginot Yam",
 "tourism": "hotel",
 "addr:street": "דוד המלך",
-"addr:housenumber": "7"
+"addr:housenumber": "7",
+"wikidata": "Q111856160"
 }
 },
 {
@@ -1077,7 +1095,8 @@
 "tags": {
 "name": "Carmella Hotel",
 "name:en": "Carmella Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q130301377"
 }
 },
 {
@@ -1134,7 +1153,8 @@
 "name": "בית ספר שדה אכזיב",
 "name:en": "Achziv Field School",
 "tourism": "hostel",
-"website": "https://www.teva.org.il/field-school/achziv"
+"website": "https://www.teva.org.il/field-school/achziv",
+"wikidata": "Q110208052"
 }
 },
 {
@@ -1617,7 +1637,8 @@
 "phone": "+972504355539",
 "addr:street": "השלדג",
 "addr:housenumber": "20",
-"addr:city": "חדרה"
+"addr:city": "חדרה",
+"image": "https://static.wixstatic.com/media/ea58a3_204d9a47e6f64c2d82afcb32a56e834a~mv2.webp/v1/fill/w_1905,h_718,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ea58a3_204d9a47e6f64c2d82afcb32a56e834a~mv2.webp"
 }
 },
 {
@@ -1724,7 +1745,8 @@
 "name:en": "Beit Avital",
 "tourism": "hotel",
 "addr:street": "יפו",
-"addr:housenumber": "141"
+"addr:housenumber": "141",
+"wikidata": "Q111997820"
 }
 },
 {
@@ -1789,7 +1811,8 @@
 "name": "ענבר",
 "name:en": "Inbar",
 "tourism": "hotel",
-"website": "https://www.inbar-hotel.co.il/"
+"website": "https://www.inbar-hotel.co.il/",
+"wikidata": "Q111856089"
 }
 },
 {
@@ -1822,7 +1845,8 @@
 "tourism": "hotel",
 "addr:street": "אגריפס",
 "addr:housenumber": "4",
-"addr:city": "Jerusalem"
+"addr:city": "Jerusalem",
+"wikidata": "Q111399987"
 }
 },
 {
@@ -1959,7 +1983,8 @@
 "tourism": "hotel",
 "website": "https://www.fauziazarinn.com/",
 "phone": "+972-4-6020469",
-"addr:city": "الناصرة"
+"addr:city": "الناصرة",
+"wikidata": "Q5438413"
 }
 },
 {
@@ -1997,7 +2022,8 @@
 "website": "https://www.abrahamhostels.com",
 "addr:street": "הנביאים",
 "addr:housenumber": "67",
-"addr:city": "Jerusalem"
+"addr:city": "Jerusalem",
+"wikidata": "Q111119211"
 }
 },
 {
@@ -2038,7 +2064,8 @@
 "tags": {
 "name": "מלון עכוטל",
 "name:en": "Akkotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111415810"
 }
 },
 {
@@ -2091,7 +2118,8 @@
 "phone": "+972 36249200",
 "addr:street": "Levontin street",
 "addr:housenumber": "21",
-"addr:city": "Tel Aviv"
+"addr:city": "Tel Aviv",
+"wikidata": "Q111121297"
 }
 },
 {
@@ -2158,7 +2186,8 @@
 "phone": "+972-3-5111000",
 "addr:street": "נס ציונה",
 "addr:housenumber": "7",
-"addr:city": "תל אביב-יפו"
+"addr:city": "תל אביב-יפו",
+"wikidata": "Q111399914"
 }
 },
 {
@@ -2170,7 +2199,8 @@
 "name:en": "Hotel Galileo",
 "tourism": "hotel",
 "addr:street": "הלל הזקן",
-"addr:housenumber": "8"
+"addr:housenumber": "8",
+"wikidata": "Q111121315"
 }
 },
 {
@@ -2265,7 +2295,8 @@
 "name:en": "Arava Hostel",
 "tourism": "hostel",
 "website": "https://www.aravahostel.com/",
-"phone": "+972-8-6374687"
+"phone": "+972-8-6374687",
+"wikidata": "Q111125339"
 }
 },
 {
@@ -2344,7 +2375,8 @@
 "name": "فندق جبل الزيتون",
 "name:en": "Mount of Olives Hotel",
 "name:ar": "فندق جبل الزيتون",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q6924823"
 }
 },
 {
@@ -2415,7 +2447,8 @@
 "tourism": "guest_house",
 "website": "https://www.zarqabay.com/",
 "phone": "+972585885589",
-"addr:city": "جسر الزرقاء"
+"addr:city": "جسر الزرقاء",
+"wikidata": "Q111124764"
 }
 },
 {
@@ -2427,7 +2460,8 @@
 "name:en": "Mount Zion Hotel",
 "tourism": "hotel",
 "website": "http://www.mountzionjerusalemhotel.com",
-"addr:city": "Jerusalem"
+"addr:city": "Jerusalem",
+"wikidata": "Q12409208"
 }
 },
 {
@@ -2440,7 +2474,8 @@
 "tourism": "hostel",
 "website": "https://www.tripadvisor.com/Hotel_Review-g297749-d561263-Reviews-Old_Jaffa_Hostel_and_Guest_House-Jaffa_Tel_Aviv_District.html",
 "addr:street": "עמיעד",
-"addr:housenumber": "13"
+"addr:housenumber": "13",
+"wikidata": "Q111856285"
 }
 },
 {
@@ -2514,7 +2549,8 @@
 "phone": "+972-54-8371342",
 "addr:street": "החלוץ",
 "addr:housenumber": "35",
-"addr:city": "Haifa"
+"addr:city": "Haifa",
+"wikidata": "Q111124768"
 }
 },
 {
@@ -2545,7 +2581,8 @@
 "tags": {
 "name": "The Jaffa",
 "name:en": "The Jaffa",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111856286"
 }
 },
 {
@@ -2579,7 +2616,8 @@
 "tags": {
 "name": "Motel Sunset",
 "name:en": "Motel Sunset",
-"tourism": "hostel"
+"tourism": "hostel",
+"wikidata": "Q111125335"
 }
 },
 {
@@ -2651,7 +2689,8 @@
 "name:en": "Acko Hostel",
 "name:ar": "نزل عكا",
 "tourism": "hostel",
-"addr:city": "عكا"
+"addr:city": "عكا",
+"wikidata": "Q111125893"
 }
 },
 {
@@ -2733,7 +2772,8 @@
 "tags": {
 "name": "Tamer Guest House",
 "name:en": "Tamer Guest House",
-"tourism": "guest_house"
+"tourism": "guest_house",
+"wikidata": "Q111997790"
 }
 },
 {
@@ -2839,7 +2879,8 @@
 "tags": {
 "name": "Imperial",
 "name:en": "Imperial",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111856136"
 }
 },
 {
@@ -2893,7 +2934,8 @@
 "tourism": "hostel",
 "website": "https://www.booking.com/hotel/il/nzar-khoury-for-hosting.html",
 "addr:housenumber": "مدينة عكا القديمة 11/83",
-"addr:city": "عكا"
+"addr:city": "عكا",
+"wikidata": "Q111997797"
 }
 },
 {
@@ -2927,7 +2969,8 @@
 "name": "מלון מגדל ירושלים",
 "name:en": "Jerusalem Tower",
 "tourism": "hotel",
-"stars": "3"
+"stars": "3",
+"wikidata": "Q16129945"
 }
 },
 {
@@ -2939,7 +2982,8 @@
 "name:en": "Kfar Hanokdim",
 "tourism": "hotel",
 "website": "www.KfarHanokdim.co.il",
-"phone": "+972 8 9950097"
+"phone": "+972 8 9950097",
+"image": "https://www.kfarhanokdim.co.il/wp-content/uploads/2018/03/JON_1688_web.jpg"
 }
 },
 {
@@ -2960,7 +3004,8 @@
 "name": "Prima",
 "name:en": "Prima",
 "tourism": "hotel",
-"addr:housenumber": "105"
+"addr:housenumber": "105",
+"wikidata": "Q111856138"
 }
 },
 {
@@ -2972,7 +3017,8 @@
 "name:en": "Mercure",
 "tourism": "hotel",
 "addr:street": "בן יהודה",
-"addr:housenumber": "14"
+"addr:housenumber": "14",
+"wikidata": "Q111856123"
 }
 },
 {
@@ -3002,7 +3048,8 @@
 "phone": "+972 (0) 545 875 063",
 "addr:street": "شارع الصف",
 "addr:housenumber": "10",
-"addr:city": "بيت لحم"
+"addr:city": "بيت لحم",
+"wikidata": "Q111125955"
 }
 },
 {
@@ -3033,7 +3080,8 @@
 "name:en": "Kfar Hanokdim",
 "tourism": "hotel",
 "website": "www.KfarHanokdim.co.il",
-"phone": "08-9950097"
+"phone": "08-9950097",
+"image": "https://www.kfarhanokdim.co.il/wp-content/uploads/2017/02/JON1779-Large.jpg"
 }
 },
 {
@@ -3077,7 +3125,8 @@
 "addr:street": "הגליל",
 "addr:housenumber": "56",
 "addr:city": "פנורמה",
-"addr:country": "IL"
+"addr:country": "IL",
+"wikidata": "Q111124486"
 }
 },
 {
@@ -3161,7 +3210,8 @@
 "phone": "+972 50 5821621",
 "addr:street": "האורנים",
 "addr:housenumber": "90",
-"addr:city": "אמירים"
+"addr:city": "אמירים",
+"wikidata": "Q112026989"
 }
 },
 {
@@ -3187,7 +3237,8 @@
 "tourism": "hotel",
 "addr:street": "המכבים",
 "addr:housenumber": "8",
-"addr:city": "ראשון לציון"
+"addr:city": "ראשון לציון",
+"wikidata": "Q111997829"
 }
 },
 {
@@ -3267,7 +3318,8 @@
 "tourism": "guest_house",
 "addr:street": "עין שביב",
 "addr:housenumber": "70",
-"addr:city": "מצפה רמון"
+"addr:city": "מצפה רמון",
+"wikidata": "Q111888231"
 }
 },
 {
@@ -3282,7 +3334,8 @@
 "phone": "+972 2-581-3222",
 "addr:street": "יפו",
 "addr:housenumber": "23",
-"addr:city": "Jerusalem"
+"addr:city": "Jerusalem",
+"wikidata": "Q111997818"
 }
 },
 {
@@ -3292,7 +3345,8 @@
 "tags": {
 "name": "Alma Boutique Hotel",
 "name:en": "Alma Boutique Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111997765"
 }
 },
 {
@@ -3474,7 +3528,8 @@
 "name:en": "Herbert Samuel By the Beach",
 "tourism": "hotel",
 "addr:street": "Retsif Herbert Samuel",
-"addr:housenumber": "54"
+"addr:housenumber": "54",
+"wikidata": "Q111997756"
 }
 },
 {
@@ -3486,7 +3541,8 @@
 "name:en": "Brown TLV Hotel",
 "tourism": "hotel",
 "addr:street": "קלישר",
-"addr:housenumber": "25"
+"addr:housenumber": "25",
+"wikidata": "Q111399903"
 }
 },
 {
@@ -3601,7 +3657,8 @@
 "tags": {
 "name": "סמדר",
 "name:en": "Smadar",
-"tourism": "guest_house"
+"tourism": "guest_house",
+"wikidata": "Q112027017"
 }
 },
 {
@@ -4211,7 +4268,8 @@
 "website": "https://www.newimperial.com/",
 "phone": "+972 2-628-2261",
 "addr:street": "Jaffa Gate",
-"addr:city": "Jerusalem"
+"addr:city": "Jerusalem",
+"wikidata": "Q20502066"
 }
 },
 {
@@ -4231,7 +4289,8 @@
 "tags": {
 "name": "Sami Hostel",
 "name:ar": "شقق سامي الفندقية",
-"tourism": "hostel"
+"tourism": "hostel",
+"wikidata": "Q111997828"
 }
 },
 {
@@ -4436,7 +4495,8 @@
 "tags": {
 "name": "און בר",
 "name:en": "Ohn Bar",
-"tourism": "guest_house"
+"tourism": "guest_house",
+"wikidata": "Q111399970"
 }
 },
 {
@@ -4891,7 +4951,8 @@
 "tags": {
 "name": "Out of Africa",
 "name:en": "Out of Africa",
-"tourism": "guest_house"
+"tourism": "guest_house",
+"wikidata": "Q111888219"
 }
 },
 {
@@ -4953,7 +5014,8 @@
 "name:en": "Hotel Margoa",
 "tourism": "hotel",
 "addr:street": "גד מכנס",
-"addr:housenumber": "9"
+"addr:housenumber": "9",
+"wikidata": "Q111856154"
 }
 },
 {
@@ -4977,7 +5039,8 @@
 "name:en": "Residence Beach",
 "tourism": "hotel",
 "addr:street": "גד מכנס",
-"addr:housenumber": "16"
+"addr:housenumber": "16",
+"wikidata": "Q111856153"
 }
 },
 {
@@ -4989,7 +5052,8 @@
 "name:en": "Residence",
 "tourism": "hotel",
 "addr:street": "גד מכנס",
-"addr:housenumber": "18"
+"addr:housenumber": "18",
+"wikidata": "Q111856151"
 }
 },
 {
@@ -5362,7 +5426,8 @@
 "tags": {
 "name": "זהר בדשא",
 "name:en": "Zohar Badeshe",
-"tourism": "guest_house"
+"tourism": "guest_house",
+"wikidata": "Q111997769"
 }
 },
 {
@@ -5556,7 +5621,8 @@
 "name:en": "Mizpe- Yam",
 "tourism": "hotel",
 "addr:street": "קרליבך",
-"addr:housenumber": "4"
+"addr:housenumber": "4",
+"wikidata": "Q111856150"
 }
 },
 {
@@ -5699,7 +5765,8 @@
 "tags": {
 "name": "Mendeli Street Hotel",
 "name:en": "Mendeli Street Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111399927"
 }
 },
 {
@@ -5723,7 +5790,8 @@
 "contact:website": "http://www.orchidhotels.co.il",
 "contact:phone": "+972 35197111",
 "addr:street": "הירקון",
-"addr:housenumber": "79"
+"addr:housenumber": "79",
+"wikidata": "Q111650295"
 }
 },
 {
@@ -5936,7 +6004,8 @@
 "name:en": "Al-Salam Hotel",
 "name:ar": "فندق السلام",
 "tourism": "motel",
-"addr:street": "شارع المهد"
+"addr:street": "شارع المهد",
+"wikidata": "Q111125957"
 }
 },
 {
@@ -6001,7 +6070,8 @@
 "name:en": "Vitrage Hostel",
 "name:ar": "نزل فيتراج",
 "tourism": "guest_house",
-"addr:city": "الناصرة"
+"addr:city": "الناصرة",
+"wikidata": "Q111122118"
 }
 },
 {
@@ -6024,7 +6094,8 @@
 "tourism": "guest_house",
 "phone": "0523963160",
 "addr:street": "כיכר אלנבי",
-"addr:housenumber": "2"
+"addr:housenumber": "2",
+"wikidata": "Q111119218"
 }
 },
 {
@@ -6173,7 +6244,8 @@
 "website": "http://www.hostelstelaviv.com/",
 "phone": "+972 35238239",
 "addr:street": "Ben Yehuda",
-"addr:housenumber": "77"
+"addr:housenumber": "77",
+"wikidata": "Q111121307"
 }
 },
 {
@@ -6242,7 +6314,8 @@
 "website": "https://www.booking.com/Share-FlTEwJ",
 "phone": "+972-547-296692",
 "addr:street": "האצ\"ל",
-"addr:housenumber": "25"
+"addr:housenumber": "25",
+"wikidata": "Q111119221"
 }
 },
 {
@@ -6275,7 +6348,8 @@
 "website": "https://www.shenkinhotel.com/",
 "phone": "+97236009400",
 "addr:street": "ברנר",
-"addr:housenumber": "21"
+"addr:housenumber": "21",
+"wikidata": "Q111399907"
 }
 },
 {
@@ -6383,7 +6457,8 @@
 "name:en": "Sea Net Hotel",
 "tourism": "hotel",
 "website": "https://www.seanethotel.com/",
-"phone": "+972 3 517 1655"
+"phone": "+972 3 517 1655",
+"wikidata": "Q111856128"
 }
 },
 {
@@ -6903,7 +6978,8 @@
 "name": "בית ספר שדה עין גדי",
 "name:en": "Ein Gedi Field School",
 "tourism": "hostel",
-"website": "https://www.teva.org.il/field-school/ein-gedi"
+"website": "https://www.teva.org.il/field-school/ein-gedi",
+"wikidata": "Q6711961"
 }
 },
 {
@@ -6993,7 +7069,8 @@
 "tags": {
 "name": "מלון Jacob Samuel",
 "name:en": "Jacob Samuel Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111856141"
 }
 },
 {
@@ -7153,7 +7230,8 @@
 "tags": {
 "name": "Ramada Netanya Hotel & Suites",
 "name:en": "Ramada Netanya Hotel & Suites",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111399942"
 }
 },
 {
@@ -7760,7 +7838,8 @@
 "name:en": "Al Yakhour Hostel",
 "tourism": "hostel",
 "addr:street": "שדרות דוד בן גוריון",
-"addr:housenumber": "24"
+"addr:housenumber": "24",
+"wikidata": "Q111124761"
 }
 },
 {
@@ -7957,7 +8036,8 @@
 "tourism": "hostel",
 "website": "https://deadseaadventurehostel.com/",
 "addr:street": "אודם",
-"addr:housenumber": "68"
+"addr:housenumber": "68",
+"wikidata": "Q112026990"
 }
 },
 {
@@ -8032,7 +8112,8 @@
 "tags": {
 "name": "ADI Hotel",
 "name:en": "ADI Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111856260"
 }
 },
 {
@@ -8051,7 +8132,8 @@
 "tags": {
 "name": "ישרוטל רויאל גארדן",
 "name:en": "Royal Garden Eilat",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q64498292"
 }
 },
 {
@@ -8065,7 +8147,8 @@
 "website": "https://www.vert-hotels.co.il/vert-eilat-hotel",
 "phone": "08-6367777",
 "addr:street": "קאמן",
-"addr:city": "Eilat"
+"addr:city": "Eilat",
+"wikidata": "Q51552819"
 }
 },
 {
@@ -8075,7 +8158,8 @@
 "tags": {
 "name": "אורכידאה",
 "name:en": "Orchidea",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q6586679"
 }
 },
 {
@@ -8085,7 +8169,8 @@
 "tags": {
 "name": "לאונרדו פלזה",
 "name:en": "Lenardo Plaza Eilat",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111399981"
 }
 },
 {
@@ -8182,7 +8267,8 @@
 "tourism": "hotel",
 "website": "https://www.isrotel.co.il/isrotel-hotels/tel-aviv/רויאל-ביץ-תל-אביב/",
 "phone": "03-740-5000",
-"addr:street": "הירקון"
+"addr:street": "הירקון",
+"wikidata": "Q111399911"
 }
 },
 {
@@ -8343,7 +8429,8 @@
 "tags": {
 "name": "Talitha Kumi",
 "tourism": "guest_house",
-"website": "https://www.talithakumi.org/en/guesthouse/"
+"website": "https://www.talithakumi.org/en/guesthouse/",
+"wikidata": "Q111856084"
 }
 },
 {
@@ -8443,7 +8530,8 @@
 "website": "www.batgalim-boutique-hotel.co.it",
 "phone": "+97246037800",
 "addr:street": "יהונתן",
-"addr:housenumber": "10"
+"addr:housenumber": "10",
+"wikidata": "Q111856203"
 }
 },
 {
@@ -8464,7 +8552,8 @@
 "name": "The Maurice M. Dwek Guest House",
 "name:en": "The Maurice M. Dwek Guest House",
 "tourism": "guest_house",
-"website": "https://www.mishkenot.org.il/guest-house/"
+"website": "https://www.mishkenot.org.il/guest-house/",
+"wikidata": "Q1898349"
 }
 },
 {
@@ -8506,7 +8595,8 @@
 "tags": {
 "name": "קיסר",
 "name:en": "Cesar",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111284261"
 }
 },
 {
@@ -8517,7 +8607,8 @@
 "name": "מלון אלדן",
 "name:en": "Eldan",
 "tourism": "hotel",
-"addr:city": "Jerusalem"
+"addr:city": "Jerusalem",
+"wikidata": "Q111399973"
 }
 },
 {
@@ -8528,7 +8619,8 @@
 "name": "American Colony",
 "name:en": "American Colony",
 "name:ar": "فندق أميريكان كولوني",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q1147553"
 }
 },
 {
@@ -8591,7 +8683,8 @@
 "tags": {
 "name": "Vera",
 "name:en": "Vera",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111399896"
 }
 },
 {
@@ -8628,7 +8721,8 @@
 "tourism": "hotel",
 "stars": "2",
 "addr:street": "הרב קוק",
-"addr:housenumber": "6"
+"addr:housenumber": "6",
+"wikidata": "Q111997766"
 }
 },
 {
@@ -8709,7 +8803,8 @@
 "tags": {
 "name": "דן פנורמה",
 "name:en": "Dan Panorama",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111399979"
 }
 },
 {
@@ -8787,7 +8882,8 @@
 "website": "https://www.jerusalem-hostel.com/",
 "phone": "+972 26236102",
 "addr:street": "יפו",
-"addr:housenumber": "44"
+"addr:housenumber": "44",
+"wikidata": "Q111119215"
 }
 },
 {
@@ -8836,7 +8932,8 @@
 "tags": {
 "name": "מלון מרגוזה",
 "name:en": "Margoza Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111400007"
 }
 },
 {
@@ -9009,7 +9106,8 @@
 "lon": 35.6477397,
 "tags": {
 "name:en": "Hotel setai Galilee",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111415805"
 }
 },
 {
@@ -9291,7 +9389,8 @@
 "addr:street": "Ha-Yarkon St",
 "addr:housenumber": "205",
 "addr:city": "Tel Aviv",
-"addr:country": "IL"
+"addr:country": "IL",
+"wikidata": "Q7216435"
 }
 },
 {
@@ -9829,7 +9928,8 @@
 "name": "PoliHosts Old Jaffa",
 "name:en": "PoliHosts Old Jaffa",
 "tourism": "hostel",
-"addr:street": "HaPninim 1"
+"addr:street": "HaPninim 1",
+"wikidata": "Q112027001"
 }
 },
 {
@@ -9878,7 +9978,8 @@
 "name": "Harmony",
 "name:en": "Harmony",
 "tourism": "hotel",
-"stars": "3"
+"stars": "3",
+"wikidata": "Q111415807"
 }
 },
 {
@@ -10072,7 +10173,8 @@
 "name": "דן כרמל",
 "name:en": "Dan Carmel",
 "tourism": "hotel",
-"website": "https://www.danhotels.com/HaifaHotels/DanCarmelHaifaHotel/"
+"website": "https://www.danhotels.com/HaifaHotels/DanCarmelHaifaHotel/",
+"wikidata": "Q111399961"
 }
 },
 {
@@ -10118,7 +10220,8 @@
 "website": "https://beit-ben-yehuda.org/",
 "phone": "0097226730124",
 "addr:street": "Ein Gedi",
-"addr:housenumber": "28"
+"addr:housenumber": "28",
+"wikidata": "Q12404494"
 }
 },
 {
@@ -10214,7 +10317,8 @@
 "name": "אשרם במדבר",
 "name:en": "Desert Ashram",
 "tourism": "guest_house",
-"website": "https://www.desertashram.co.il/"
+"website": "https://www.desertashram.co.il/",
+"wikidata": "Q55655335"
 }
 },
 {
@@ -10224,7 +10328,8 @@
 "tags": {
 "name": "אכסנית דויד",
 "tourism": "hostel",
-"addr:street": "רחל"
+"addr:street": "רחל",
+"wikidata": "Q111124485"
 }
 },
 {
@@ -10320,7 +10425,8 @@
 "tourism": "hostel",
 "addr:street": "Al-Naser Street",
 "addr:housenumber": "148",
-"addr:city": "نابلس"
+"addr:city": "نابلس",
+"wikidata": "Q111115488"
 }
 },
 {
@@ -10330,7 +10436,8 @@
 "tags": {
 "name": "Amdar",
 "name:en": "Amdar",
-"tourism": "hostel"
+"tourism": "hostel",
+"wikidata": "Q111125344"
 }
 },
 {
@@ -10344,7 +10451,8 @@
 "website": "bpnhostel.com",
 "addr:street": "יפו",
 "addr:housenumber": "71",
-"addr:city": "חיפה"
+"addr:city": "חיפה",
+"wikidata": "Q111124763"
 }
 },
 {
@@ -10548,7 +10656,8 @@
 "lon": 35.1027198,
 "tags": {
 "name": "Friends Hostel.Area B",
-"tourism": "hostel"
+"tourism": "hostel",
+"wikidata": "Q111115531"
 }
 },
 {
@@ -10613,7 +10722,8 @@
 "phone": "+972 2 6285253",
 "addr:street": "סנט מארק",
 "addr:housenumber": "20",
-"addr:city": "Jerusalem"
+"addr:city": "Jerusalem",
+"wikidata": "Q111119214"
 }
 },
 {
@@ -10676,7 +10786,8 @@
 "name": "ארץ בראשית",
 "name:en": "Land of Genesis",
 "name:ar": "أرض سفر التكوين",
-"tourism": "guest_house"
+"tourism": "guest_house",
+"image": "https://images.mapeak.com/c43cac257dc7dfeb7bd8d4b6ec6d2317.jpg"
 }
 },
 {
@@ -10716,7 +10827,8 @@
 "name": "חוות טור סיני",
 "name:en": "Tur Sinai Organic Farm",
 "tourism": "hotel",
-"website": "https://www.tursinai-organy.co.il"
+"website": "https://www.tursinai-organy.co.il",
+"image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/IHM_חוות_טור_סיני.jpeg"
 }
 },
 {
@@ -10727,7 +10839,8 @@
 "name": "German Colony Hostel",
 "name:en": "German Colony Hostel",
 "tourism": "hostel",
-"addr:street": "יפו"
+"addr:street": "יפו",
+"wikidata": "Q111997788"
 }
 },
 {
@@ -10737,7 +10850,8 @@
 "tags": {
 "name": "Tiberias Hostel",
 "name:en": "Tiberias Hostel",
-"tourism": "hostel"
+"tourism": "hostel",
+"wikidata": "Q111124483"
 }
 },
 {
@@ -10757,7 +10871,8 @@
 "tags": {
 "name": "Grand Court Hotel",
 "name:en": "Grand Court Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111399997"
 }
 },
 {
@@ -10778,7 +10893,8 @@
 "name:en": "Hostel BU93",
 "tourism": "hostel",
 "addr:street": "בן יהודה",
-"addr:housenumber": "93"
+"addr:housenumber": "93",
+"wikidata": "Q111121306"
 }
 },
 {
@@ -10945,7 +11061,8 @@
 "tags": {
 "name": "Florentin House",
 "name:en": "Florentin House",
-"tourism": "hostel"
+"tourism": "hostel",
+"wikidata": "Q111121300"
 }
 },
 {
@@ -11071,7 +11188,8 @@
 "tourism": "hotel",
 "addr:street": "צבי בורנשטיין",
 "addr:housenumber": "108",
-"addr:city": "ירוחם"
+"addr:city": "ירוחם",
+"wikidata": "Q20501866"
 }
 },
 {
@@ -11276,7 +11394,8 @@
 "tags": {
 "name": "לאונרדו קלאב אילת",
 "name:en": "Lenardo Club Eilat",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111415831"
 }
 },
 {
@@ -11676,7 +11795,8 @@
 "name": "קלאב הוטל",
 "name:en": "Club Hotel",
 "tourism": "hotel",
-"website": "https://www.clubhotels-israel.com/club-hotel-eilat"
+"website": "https://www.clubhotels-israel.com/club-hotel-eilat",
+"wikidata": "Q123492925"
 }
 },
 {
@@ -11704,7 +11824,8 @@
 "tags": {
 "name": "Hotel Aviv",
 "name:en": "Hotel Aviv",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111124484"
 }
 },
 {
@@ -11921,7 +12042,8 @@
 "tags": {
 "name": "כפר המכביה",
 "name:en": "Kfar Ha'Maccabiah",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q6795120"
 }
 },
 {
@@ -12083,7 +12205,8 @@
 "tourism": "hotel",
 "website": "https://www.atlas.co.il/cinema-hotel-tel-aviv-israel",
 "addr:street": "זמנהוף",
-"addr:housenumber": "1"
+"addr:housenumber": "1",
+"wikidata": "Q111415804"
 }
 },
 {
@@ -12095,7 +12218,8 @@
 "tourism": "hotel",
 "website": "https://www.atlas.co.il/center-hotel-tel-aviv",
 "addr:street": "זמנהוף",
-"addr:housenumber": "2"
+"addr:housenumber": "2",
+"wikidata": "Q9185910"
 }
 },
 {
@@ -12147,7 +12271,8 @@
 "tags": {
 "name": "חאן חי נגב",
 "name:en": "Chai Negev",
-"tourism": "hotel"
+"tourism": "hotel",
+"image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/IHM_חי_נגב.jpeg"
 }
 },
 {
@@ -12192,7 +12317,8 @@
 "lon": 35.5329138,
 "tags": {
 "name": "מצפה הימים",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q16133269"
 }
 },
 {
@@ -12272,7 +12398,8 @@
 "tags": {
 "name": "מלון העונות",
 "name:en": "The seasons hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q96250708"
 }
 },
 {
@@ -12360,7 +12487,8 @@
 "tags": {
 "name": "בית גולדמינץ",
 "name:en": "Goldmintz House",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q12404493"
 }
 },
 {
@@ -12379,7 +12507,8 @@
 "tags": {
 "name": "Ramada Olivie Nazareth Hotel",
 "tourism": "hotel",
-"website": "https://www.leshemhotels.co.il"
+"website": "https://www.leshemhotels.co.il",
+"wikidata": "Q111856177"
 }
 },
 {
@@ -12468,7 +12597,8 @@
 "website": "https://www.portandblue.com/",
 "phone": "+97236277070",
 "addr:street": "Sidon",
-"addr:housenumber": "1"
+"addr:housenumber": "1",
+"wikidata": "Q111399938"
 }
 },
 {
@@ -12488,7 +12618,8 @@
 "tags": {
 "name": "סטאי תל אביב",
 "name:en": "The Setai Tel Aviv Jaffa Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q6711790"
 }
 },
 {
@@ -12498,7 +12629,8 @@
 "tags": {
 "name": "פונדק רמון",
 "name:en": "Ramon Inn",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111399946"
 }
 },
 {
@@ -12520,7 +12652,8 @@
 "tags": {
 "name": "דן אכדיה",
 "name:en": "Dan Accadia",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q21160708"
 }
 },
 {
@@ -12533,7 +12666,8 @@
 "tourism": "hotel",
 "addr:street": "הבנים",
 "addr:housenumber": "1",
-"addr:city": "טבריה"
+"addr:city": "טבריה",
+"wikidata": "Q111399964"
 }
 },
 {
@@ -12543,7 +12677,9 @@
 "tags": {
 "name": "Leonardo Tiberias",
 "name:en": "Leonardo Tiberias",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111399968",
+"image": "https://photos.app.goo.gl/ggauk8jyZXsYzGky7"
 }
 },
 {
@@ -12554,7 +12690,8 @@
 "name": "מלון ממילה",
 "name:en": "Mamila Hotel",
 "name:ar": "فندق مأمن الله",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q20502063"
 }
 },
 {
@@ -12627,7 +12764,8 @@
 "tourism": "hotel",
 "addr:street": "הירקון",
 "addr:housenumber": "51",
-"addr:city": "תל אביב-יפו"
+"addr:city": "תל אביב-יפו",
+"wikidata": "Q124156524"
 }
 },
 {
@@ -12653,7 +12791,8 @@
 "website": "http://www.beitimmanuel.org/",
 "contact:phone": "+97236821459",
 "addr:street": "אוארבך",
-"addr:housenumber": "8"
+"addr:housenumber": "8",
+"wikidata": "Q7021811"
 }
 },
 {
@@ -12678,7 +12817,8 @@
 "name": "מלון הר הכרמל",
 "name:en": "Har Hacarmel Hotel",
 "tourism": "hotel",
-"website": "http://www.mount-carmel.co.il/"
+"website": "http://www.mount-carmel.co.il/",
+"wikidata": "Q86001214"
 }
 },
 {
@@ -12873,7 +13013,8 @@
 "name:en": "Haifa Guest House",
 "tourism": "guest_house",
 "addr:street": "שדרות דוד בן גוריון",
-"addr:housenumber": "42"
+"addr:housenumber": "42",
+"wikidata": "Q111997786"
 }
 },
 {
@@ -12912,7 +13053,8 @@
 "tags": {
 "name": "יערות הכרמל",
 "name:en": "Carmel Forest",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q6931292"
 }
 },
 {
@@ -13030,7 +13172,8 @@
 "phone": "972-3-5163030",
 "addr:street": "Ха-Яркон",
 "addr:housenumber": "84",
-"addr:city": "Tel Aviv"
+"addr:city": "Tel Aviv",
+"wikidata": "Q111399923"
 }
 },
 {
@@ -13041,7 +13184,8 @@
 "name": "מקסים",
 "name:en": "Maxim",
 "tourism": "hotel",
-"website": "https://www.telavivmaxim.com/"
+"website": "https://www.telavivmaxim.com/",
+"wikidata": "Q111399926"
 }
 },
 {
@@ -13054,7 +13198,8 @@
 "tourism": "hotel",
 "website": "https://www.angelhotel.ps/",
 "phone": "+972 2 2766880",
-"addr:city": "بيت جالا"
+"addr:city": "بيت جالا",
+"image": "https://photos.app.goo.gl/7zvYsRMGz8rW6NKA9"
 }
 },
 {
@@ -13064,7 +13209,8 @@
 "tags": {
 "name": "Scots Hotel",
 "name:en": "Scots Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q7435781"
 }
 },
 {
@@ -13117,7 +13263,8 @@
 "contact:phone": "+972 2 542 3333",
 "addr:street": "אגרון",
 "addr:housenumber": "26-28",
-"addr:city": "Jerusalem"
+"addr:city": "Jerusalem",
+"wikidata": "Q7035131"
 }
 },
 {
@@ -13142,7 +13289,8 @@
 "tourism": "hotel",
 "website": "http://www.beitshmuel.com",
 "addr:street": "Eliyahu Shama",
-"addr:housenumber": "6"
+"addr:housenumber": "6",
+"wikidata": "Q7026583"
 }
 },
 {
@@ -13155,7 +13303,8 @@
 "tourism": "hotel",
 "addr:street": "מנחם בגין",
 "addr:housenumber": "5",
-"addr:city": "רמת גן"
+"addr:city": "רמת גן",
+"wikidata": "Q2908788"
 }
 },
 {
@@ -13165,7 +13314,8 @@
 "tags": {
 "name": "מלון בוטיק אגריפס",
 "name:en": "Boutique Agripas Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111399984"
 }
 },
 {
@@ -13205,7 +13355,8 @@
 "name": "וילה בראון מושבה",
 "name:en": "וילה בראון מושבה",
 "tourism": "hotel",
-"website": "https://brownhotels.co.il/villa-brown-moshava-hotel"
+"website": "https://brownhotels.co.il/villa-brown-moshava-hotel",
+"image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Mapeak_star_14.jpeg"
 }
 },
 {
@@ -13228,7 +13379,8 @@
 "name:en": "Villa Carmel",
 "tourism": "hotel",
 "addr:street": "היינריך היינה",
-"addr:housenumber": "1"
+"addr:housenumber": "1",
+"wikidata": "Q111856197"
 }
 },
 {
@@ -13352,7 +13504,8 @@
 "tourism": "hotel",
 "website": "http://www.jacirpalace.ps",
 "addr:street": "Jerusalem-Hebron Road",
-"addr:city": "Bethlehem"
+"addr:city": "Bethlehem",
+"image": "https://photos.app.goo.gl/tYnPnKKjwz8j8zcd8"
 }
 },
 {
@@ -13379,7 +13532,8 @@
 "name:en": "Bethlehem Hotel",
 "name:ar": "فندق بيت لحم",
 "tourism": "hotel",
-"addr:city": "بيت لحم"
+"addr:city": "بيت لحم",
+"wikidata": "Q111856087"
 }
 },
 {
@@ -13451,7 +13605,8 @@
 "name:en": "Fauzi Azar Hostel",
 "name:ar": "نزل فوزي عازار",
 "tourism": "hotel",
-"addr:city": "الناصرة"
+"addr:city": "الناصرة",
+"wikidata": "Q5438413"
 }
 },
 {
@@ -13474,7 +13629,8 @@
 "tags": {
 "name": "Montefiore",
 "name:en": "Montefiore",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111856095"
 }
 },
 {
@@ -13515,7 +13671,8 @@
 "tags": {
 "name": "משכנות רות דניאל",
 "name:en": "Mishkenot Ruth Daniel",
-"tourism": "guest_house"
+"tourism": "guest_house",
+"wikidata": "Q6691806"
 }
 },
 {
@@ -13537,7 +13694,8 @@
 "tags": {
 "name": "כפר הנופש מרום גולן",
 "name:en": "Merom Golan Recreation village",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111888210"
 }
 },
 {
@@ -13547,7 +13705,8 @@
 "tags": {
 "name": "דן ירושלים",
 "name:en": "Dan Jerusalem",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q7006313"
 }
 },
 {
@@ -13557,7 +13716,8 @@
 "tags": {
 "name": "מלון דריסקו תל אביב",
 "name:en": "The Drisco Hotel Tel Aviv",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q6939565"
 }
 },
 {
@@ -13731,7 +13891,8 @@
 "phone": "+972-3-5110099",
 "addr:street": "שדרות הים התיכון",
 "addr:housenumber": "1",
-"addr:city": "אשדוד"
+"addr:city": "אשדוד",
+"wikidata": "Q111400005"
 }
 },
 {
@@ -13765,7 +13926,8 @@
 "tags": {
 "name": "מלון אשל השמורון",
 "name:en": "Eshel Ha'shomron Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q12409206"
 }
 },
 {
@@ -13797,7 +13959,8 @@
 "tags": {
 "name": "מלון דן תל אביב",
 "name:en": "Dan Tel Aviv Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q16341833"
 }
 },
 {
@@ -13856,7 +14019,8 @@
 "contact:website": "https://www.jerusalemgatehotel.co.il/",
 "contact:phone": "+972 2-500-8500",
 "addr:street": "ירמיהו",
-"addr:housenumber": "43"
+"addr:housenumber": "43",
+"wikidata": "Q6185146"
 }
 },
 {
@@ -13882,7 +14046,8 @@
 "name": "מלון ורט ירושלים",
 "name:en": "VERT Jerusalem Hotel",
 "tourism": "hotel",
-"website": "https://www.ihg.com/crowneplaza/hotels/us/en/jerusalem/jrscp/hoteldetail"
+"website": "https://www.ihg.com/crowneplaza/hotels/us/en/jerusalem/jrscp/hoteldetail",
+"wikidata": "Q6699839"
 }
 },
 {
@@ -13919,7 +14084,8 @@
 "tags": {
 "name": "מלון עדן אין",
 "name:en": "Eden Inn hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111888209"
 }
 },
 {
@@ -13975,7 +14141,8 @@
 "website": "https://www.newimperial.com/",
 "phone": "+972 2-628-2261",
 "addr:street": "Jaffa Gate",
-"addr:city": "Jerusalem"
+"addr:city": "Jerusalem",
+"image": "https://photos.app.goo.gl/NywNVHik5EPQXJYz9"
 }
 },
 {
@@ -14730,7 +14897,8 @@
 "name:en": "7 Arches hotel",
 "tourism": "hotel",
 "stars": "3",
-"addr:city": "Jerusalem"
+"addr:city": "Jerusalem",
+"wikidata": "Q13577351"
 }
 },
 {
@@ -14752,7 +14920,8 @@
 "name:en": "المتحف",
 "name:ar": "المتحف",
 "tourism": "hotel",
-"stars": "5"
+"stars": "5",
+"wikidata": "Q2158121"
 }
 },
 {
@@ -14951,7 +15120,8 @@
 "name:en": "Eilat Field School",
 "tourism": "hostel",
 "website": "https://www.teva.org.il/field-school/eilat",
-"contact:phone": "+97286372021"
+"contact:phone": "+97286372021",
+"wikidata": "Q55649245"
 }
 },
 {
@@ -14961,7 +15131,8 @@
 "tags": {
 "name": "Shepard hotel",
 "name:en": "Shepard hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q2577747"
 }
 },
 {
@@ -15003,7 +15174,8 @@
 "phone": "+972 3-5425500",
 "addr:street": "הירקון",
 "addr:housenumber": "287",
-"addr:city": "תל אביב-יפו"
+"addr:city": "תל אביב-יפו",
+"wikidata": "Q9355333"
 }
 },
 {
@@ -15016,7 +15188,8 @@
 "tourism": "hotel",
 "addr:street": "הטיילת",
 "addr:housenumber": "21",
-"addr:city": "Ashdod"
+"addr:city": "Ashdod",
+"wikidata": "Q130363464"
 }
 },
 {
@@ -15068,7 +15241,8 @@
 "name": "Saint Michael Hotel",
 "name:en": "Saint Michael Hotel",
 "name:ar": "فندق سانت مايكل",
-"tourism": "hotel"
+"tourism": "hotel",
+"image": "https://photos.app.goo.gl/1ZsQBKZNnC8LEuPH9"
 }
 },
 {
@@ -15099,7 +15273,8 @@
 "tags": {
 "name": "Kfar Ha'Maccabiah Hotel",
 "name:en": "Kfar Ha'Maccabiah Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111400006"
 }
 },
 {
@@ -15132,7 +15307,8 @@
 "tags": {
 "name": "מלון לאונרדו נגב",
 "name:en": "Leonardo Hotel Negev",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111399893"
 }
 },
 {
@@ -15188,7 +15364,8 @@
 "phone": "+972-50-8954654",
 "addr:street": "גדוד ברק",
 "addr:housenumber": "17",
-"addr:city": "טבריה"
+"addr:city": "טבריה",
+"image": "https://photos.app.goo.gl/v8W5cfUhpJLNSfRMA"
 }
 },
 {
@@ -15238,7 +15415,8 @@
 "tags": {
 "name": "Emily's Hotel",
 "name:en": "Emily's Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111856204"
 }
 },
 {
@@ -15298,7 +15476,8 @@
 "name:ar": "فندق الملك داود",
 "tourism": "hotel",
 "stars": "5",
-"addr:city": "Jerusalem"
+"addr:city": "Jerusalem",
+"wikidata": "Q1375672"
 }
 },
 {
@@ -15333,7 +15512,8 @@
 "name:en": "Benjamin",
 "tourism": "hotel",
 "addr:street": "המדע",
-"addr:housenumber": "4"
+"addr:housenumber": "4",
+"wikidata": "Q112027019"
 }
 },
 {
@@ -15342,7 +15522,8 @@
 "lon": 34.8070062,
 "tags": {
 "name": "NYX",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111888208"
 }
 },
 {
@@ -15372,7 +15553,8 @@
 "tags": {
 "name": "Al-Deira Hotel",
 "name:ar": "فندق الديرة",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q4703728"
 }
 },
 {
@@ -15403,7 +15585,8 @@
 "tags": {
 "name": "Commodore Gaza Hotel",
 "name:ar": "فندق كومودور غزة",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q55651678"
 }
 },
 {
@@ -15496,7 +15679,8 @@
 "name": "מלון קרלטון",
 "name:en": "Carlton Hotel",
 "tourism": "hotel",
-"contact:website": "http://www.carlton.co.il/"
+"contact:website": "http://www.carlton.co.il/",
+"wikidata": "Q6628750"
 }
 },
 {
@@ -15506,7 +15690,8 @@
 "tags": {
 "name": "The Negev Camel Ranch",
 "name:en": "The Negev Camel Ranch",
-"tourism": "guest_house"
+"tourism": "guest_house",
+"wikidata": "Q111111068"
 }
 },
 {
@@ -15516,7 +15701,9 @@
 "tags": {
 "name": "ימקא",
 "name:en": "YMCA",
-"tourism": "hostel"
+"tourism": "hostel",
+"wikidata": "Q6185163",
+"image": "https://photos.app.goo.gl/7SE4DtBJP1N43E8HA"
 }
 },
 {
@@ -15526,7 +15713,8 @@
 "tags": {
 "name": "פרימה המלכים",
 "name:en": "Prima Kings",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111399954"
 }
 },
 {
@@ -15540,7 +15728,8 @@
 "website": "https://www.leonardo-hotels.co.il/",
 "addr:street": "המלך ג׳ורג׳",
 "addr:housenumber": "47",
-"addr:city": "Jerusalem"
+"addr:city": "Jerusalem",
+"wikidata": "Q12409211"
 }
 },
 {
@@ -15562,7 +15751,8 @@
 "name:en": "Lev Yerushalayim",
 "tourism": "hotel",
 "addr:street": "מרדכי עליאש",
-"addr:housenumber": "6"
+"addr:housenumber": "6",
+"wikidata": "Q111856241"
 }
 },
 {
@@ -15585,7 +15775,8 @@
 "name:ar": "المنينيوم رام الله",
 "tourism": "hotel",
 "stars": "5",
-"addr:city": "رام الله"
+"addr:city": "رام الله",
+"wikidata": "Q15260575"
 }
 },
 {
@@ -15634,7 +15825,8 @@
 "website": "https://www.walledoffhotel.com/",
 "addr:street": "Caritas Street",
 "addr:housenumber": "182",
-"addr:city": "Bethlehem"
+"addr:city": "Bethlehem",
+"wikidata": "Q48753014"
 }
 },
 {
@@ -15648,7 +15840,8 @@
 "website": "https://www.hilton.com/en/hotels/tlvvihi-the-vista-at-hilton-tel-aviv/?WT.mc_id=zVSEC0IL1HI2NaturalSearch3GoogleMyBusiness4luau-vista_May5luau6TLVVIHI7EN8i1",
 "phone": "+972 3 5202050",
 "addr:street": "HaYarkon St 205A",
-"addr:city": "Tel Aviv"
+"addr:city": "Tel Aviv",
+"wikidata": "Q111997762"
 }
 },
 {
@@ -15658,7 +15851,8 @@
 "tags": {
 "name": "מלון אשל השמורון",
 "name:en": "Eshel Ha'shomron Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q12409206"
 }
 },
 {
@@ -15684,7 +15878,8 @@
 "addr:street": "Via Dolorosa",
 "addr:housenumber": "37",
 "addr:city": "القدس",
-"addr:country": "IL"
+"addr:country": "IL",
+"wikidata": "Q306632"
 }
 },
 {
@@ -15788,7 +15983,8 @@
 "tags": {
 "name": "ישרוטל ים סוף",
 "name:en": "Isrotel Yam Suf",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111415823"
 }
 },
 {
@@ -15852,7 +16048,8 @@
 "tourism": "hotel",
 "website": "https://www.hagoshrim-hotel.co.il/",
 "phone": "+972 4 681 6000",
-"addr:city": "הגושרים"
+"addr:city": "הגושרים",
+"wikidata": "Q64769233"
 }
 },
 {
@@ -15886,7 +16083,8 @@
 "tags": {
 "name": "מלון פלאזה",
 "name:en": "Plaza hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111856187"
 }
 },
 {
@@ -15956,7 +16154,8 @@
 "lon": 35.5474728,
 "tags": {
 "name": "Lake House",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111399962"
 }
 },
 {
@@ -15966,7 +16165,8 @@
 "tags": {
 "name": "מלון כינר גליל",
 "name:en": "Kinar Galil hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q38219356"
 }
 },
 {
@@ -15986,7 +16186,8 @@
 "tags": {
 "name": "Prima Music Hotel",
 "name:en": "Prima Music Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111415818"
 }
 },
 {
@@ -16052,7 +16253,8 @@
 "tags": {
 "name": "מלון מגדל חיפה",
 "name:en": "Haifa Tower Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q123930128"
 }
 },
 {
@@ -16176,7 +16378,8 @@
 "tourism": "hotel",
 "addr:street": "דרך בראשית",
 "addr:housenumber": "1",
-"addr:city": "מצפה רמון"
+"addr:city": "מצפה רמון",
+"wikidata": "Q111399945"
 }
 },
 {
@@ -16227,7 +16430,8 @@
 "tags": {
 "name": "אמירי הגליל",
 "name:en": "Amirei HaGalil",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111856227"
 }
 },
 {
@@ -16266,7 +16470,8 @@
 "tags": {
 "name": "מלון אשל השמורון",
 "name:en": "Eshel Ha'shomron Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q12409206"
 }
 },
 {
@@ -16277,7 +16482,8 @@
 "name": "ענבל",
 "name:en": "The Inbal Jerusalem Hotel",
 "tourism": "hotel",
-"website": "https://www.inbalhotel.com"
+"website": "https://www.inbalhotel.com",
+"wikidata": "Q6013917"
 }
 },
 {
@@ -16312,7 +16518,8 @@
 "tags": {
 "name": "מלון סטאי כנרת",
 "name:en": "Hotel setai Galilee",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111415805"
 }
 },
 {
@@ -16344,7 +16551,8 @@
 "tags": {
 "name": "הנסיכה",
 "name:en": "The Princess",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q55650054"
 }
 },
 {
@@ -16354,7 +16562,8 @@
 "tags": {
 "name": "Ambassador Hotel",
 "name:en": "Ambassador Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111856280"
 }
 },
 {
@@ -16364,7 +16573,8 @@
 "tags": {
 "name": "חמי זוהר",
 "name:en": "Chamay Zohar",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q26764130"
 }
 },
 {
@@ -16436,7 +16646,8 @@
 "name": "בי\"ס שדה הר הנגב",
 "name:en": "Har HaNegev Field School",
 "tourism": "hostel",
-"website": "https://www.teva.org.il/field-school/har-hanegev"
+"website": "https://www.teva.org.il/field-school/har-hanegev",
+"wikidata": "Q6584992"
 }
 },
 {
@@ -16506,7 +16717,8 @@
 "tags": {
 "name": "מלון דן אילת",
 "name:en": "Dan Hotel Eilat",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q22668358"
 }
 },
 {
@@ -16526,7 +16738,8 @@
 "tags": {
 "name": "הילטון אילת מלכת שבא",
 "name:en": "Hilton Queen of Sheeba Eilat",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q6632716"
 }
 },
 {
@@ -16580,7 +16793,8 @@
 "tags": {
 "name": "בית בלגיה",
 "name:en": "Belgium House",
-"tourism": "guest_house"
+"tourism": "guest_house",
+"wikidata": "Q6650642"
 }
 },
 {
@@ -16591,7 +16805,8 @@
 "name": "מלון הרודס תל אביב",
 "name:en": "Herods - Tel aviv",
 "tourism": "hotel",
-"addr:housenumber": "155"
+"addr:housenumber": "155",
+"wikidata": "Q11754534"
 }
 },
 {
@@ -16604,7 +16819,8 @@
 "tourism": "hotel",
 "phone": "+972-3-5201111",
 "addr:housenumber": "145",
-"addr:city": "Tel Aviv"
+"addr:city": "Tel Aviv",
+"wikidata": "Q9196847"
 }
 },
 {
@@ -16614,7 +16830,8 @@
 "tags": {
 "name": "מלון שרתון תל אביב",
 "name:en": "Sheraton Tel Aviv Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q7216452"
 }
 },
 {
@@ -16633,7 +16850,8 @@
 "tags": {
 "name": "בקסטייג",
 "name:en": "Backstage",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q75753029"
 }
 },
 {
@@ -16645,7 +16863,8 @@
 "name:en": "Cramim hotel",
 "tourism": "hotel",
 "website": "https://www.isrotelexclusivecollection.co.il/kiryat_anavim/",
-"addr:city": "קרית ענבים"
+"addr:city": "קרית ענבים",
+"wikidata": "Q57556515"
 }
 },
 {
@@ -16656,7 +16875,8 @@
 "name": "אכסניית אנ\"א כרי דשא",
 "name:en": "HI Karei Deshe",
 "tourism": "hostel",
-"contact:website": "https://en.iyha.org.il/karei-deshe-kinneret-hostel"
+"contact:website": "https://en.iyha.org.il/karei-deshe-kinneret-hostel",
+"wikidata": "Q6786300"
 }
 },
 {
@@ -16714,7 +16934,8 @@
 "tags": {
 "name": "מלון לאונרדו פלאזה",
 "name:en": "Leonardo Plaza Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q131394248"
 }
 },
 {
@@ -16724,7 +16945,8 @@
 "tags": {
 "name": "מלון דן פנורמה",
 "name:en": "Dan Panorama Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q30526547"
 }
 },
 {
@@ -16738,7 +16960,8 @@
 "website": "https://www.ihg.com/intercontinental/hotels/gb/en/tel-aviv/tlvha/hoteldetail",
 "addr:street": "קויפמן יחזקאל",
 "addr:housenumber": "12",
-"addr:city": "Tel Aviv"
+"addr:city": "Tel Aviv",
+"wikidata": "Q11713336"
 }
 },
 {
@@ -16748,7 +16971,8 @@
 "tags": {
 "name": "בית ספר שדה חרמון",
 "tourism": "hostel",
-"website": "https://www.teva.org.il/field-school/hermon"
+"website": "https://www.teva.org.il/field-school/hermon",
+"wikidata": "Q6588816"
 }
 },
 {
@@ -16758,7 +16982,8 @@
 "tags": {
 "name": "מלון גראנד ביץ'",
 "name:en": "Grand Beach Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q9275541"
 }
 },
 {
@@ -16770,7 +16995,8 @@
 "name:en": "Metropolitan Hotel",
 "tourism": "hotel",
 "addr:street": "טרומפלדור",
-"addr:housenumber": "12"
+"addr:housenumber": "12",
+"wikidata": "Q11778108"
 }
 },
 {
@@ -16790,7 +17016,8 @@
 "name": "מלון דן פנורמה",
 "name:en": "Dan Panorama Hotel",
 "tourism": "hotel",
-"website": "https://www.danhotels.com/HaifaHotels/DanPanoramaHaifaHotel/"
+"website": "https://www.danhotels.com/HaifaHotels/DanPanoramaHaifaHotel/",
+"wikidata": "Q6668417"
 }
 },
 {
@@ -16812,7 +17039,8 @@
 "tourism": "hostel",
 "website": "https://gkhan.co.il/",
 "phone": "+972 52-371-5687",
-"addr:city": "Giv'at Yo'av"
+"addr:city": "Giv'at Yo'av",
+"wikidata": "Q111124183"
 }
 },
 {
@@ -16849,7 +17077,8 @@
 "contact:phone": "00972-8-6332868",
 "addr:street": "האשל",
 "addr:housenumber": "149/1",
-"addr:city": "אילת"
+"addr:city": "אילת",
+"wikidata": "Q111125336"
 }
 },
 {
@@ -16859,7 +17088,8 @@
 "tags": {
 "name": "Corinne",
 "name:en": "Corinne",
-"tourism": "hostel"
+"tourism": "hostel",
+"wikidata": "Q111856254"
 }
 },
 {
@@ -16881,7 +17111,8 @@
 "name:en": "Ramot resort village",
 "tourism": "hotel",
 "website": "https://www.ramot-nofesh.co.il/",
-"phone": "04-6732636"
+"phone": "04-6732636",
+"wikidata": "Q111399969"
 }
 },
 {
@@ -16913,7 +17144,8 @@
 "tourism": "hotel",
 "addr:street": "הבנים",
 "addr:housenumber": "1",
-"addr:city": "טבריה"
+"addr:city": "טבריה",
+"image": "https://photos.app.goo.gl/kRPEtLSZzj3F75Kv6"
 }
 },
 {
@@ -16972,7 +17204,8 @@
 "website": "https://www.okeanos.co.il/",
 "phone": "099719777",
 "addr:street": "השונית",
-"addr:housenumber": "10"
+"addr:housenumber": "10",
+"wikidata": "Q111856145"
 }
 },
 {
@@ -17010,7 +17243,8 @@
 "tags": {
 "name": "מלון אסטוריה טבריה",
 "name:en": "Astoria Hotel Tiberias",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111856216"
 }
 },
 {
@@ -17048,7 +17282,8 @@
 "website": "https://www3.hilton.com/en/hotels/egypt/hilton-taba-resort-and-nelson-village-TBAHITW/index.html?WT.mc_id=zELWAKN0EMEA1HI2DMH3LocalSearch4DGGenericx6TBAHITW",
 "phone": "+20-69-353 0140",
 "addr:street": "Newabaa - Taba Rd",
-"addr:city": "Taba"
+"addr:city": "Taba",
+"wikidata": "Q5764739"
 }
 },
 {

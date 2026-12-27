@@ -16348,7 +16348,8 @@
 "addr:city": "هەولێر",
 "addr:district": "شارۆچکەی ناوەندیی هەولێر",
 "addr:province": "پارێزگای هەولێر",
-"addr:country": "IQ"
+"addr:country": "IQ",
+"image": "http://canyonhotelerbil.com/wp-content/uploads/2019/05/DSC00127.jpg"
 }
 },
 {
@@ -22530,7 +22531,8 @@
 "name": "فندق بغداد",
 "name:en": "Baghdad Horel",
 "tourism": "hotel",
-"addr:street": "بغداد السعدون"
+"addr:street": "بغداد السعدون",
+"wikidata": "Q4841813"
 }
 },
 {
@@ -30170,7 +30172,8 @@
 "name:en": "Hotel Miran Palas",
 "name:ar": "هۆتیل میران پاڵاس",
 "tourism": "hotel",
-"phone": "07504165784"
+"phone": "07504165784",
+"image": "https://ibb.co/ZSLY0HK"
 }
 },
 {
@@ -32560,7 +32563,8 @@
 "name:en": "Royal Tulip Al Rasheed Hotel",
 "name:ar": "فندق الرشيد",
 "tourism": "hotel",
-"website": "https://royal-tulip-al-rasheed-hotel.goldentulip.com"
+"website": "https://royal-tulip-al-rasheed-hotel.goldentulip.com",
+"wikidata": "Q1126346"
 }
 },
 {
@@ -32589,7 +32593,8 @@
 "phone": "+9647502714000 / +9647802714000",
 "addr:street": "7",
 "addr:housenumber": "201",
-"addr:city": "Maysan"
+"addr:city": "Maysan",
+"image": "https://kurk.com.tr/wp-content/uploads/2017/12/Kurmick-Maysan-Hotel8.jpg"
 }
 },
 {
@@ -32684,7 +32689,8 @@
 "lon": 47.8435345,
 "tags": {
 "name": "فندق عشتار شيراتون الدولي",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q4867868"
 }
 },
 {
@@ -32983,7 +32989,8 @@
 "addr:city": "ھەولێر",
 "addr:district": "شارۆچکەی ناوەندیی ھەولێر",
 "addr:province": "پارێزگای ھەولێر",
-"addr:country": "IQ"
+"addr:country": "IQ",
+"image": "https://i.ibb.co/vv8jhWd/image.png"
 }
 },
 {
@@ -33377,7 +33384,8 @@
 "name:ar": "فندق المنصور",
 "tourism": "hotel",
 "addr:city": "بغداد",
-"addr:country": "IQ"
+"addr:country": "IQ",
+"wikidata": "Q6751843"
 }
 },
 {
@@ -33400,7 +33408,8 @@
 "tourism": "hotel",
 "stars": "5",
 "addr:street": "شارع الكندي",
-"addr:city": "بغداد"
+"addr:city": "بغداد",
+"wikidata": "Q28715019"
 }
 },
 {
@@ -33469,7 +33478,8 @@
 "website": "https://hotel-19152.business.site/",
 "phone": "+96647830006722",
 "addr:street": "شارع الازدهار",
-"addr:city": "العراق/الناصرية"
+"addr:city": "العراق/الناصرية",
+"image": "https://lh3.googleusercontent.com/-DjlY3TLCd3U/XUyVfkIZ3hI/AAAAAAAADxw/YKMnF3tD5WcOEeZZJyzVjMc0pUc4TFA4wCLIBGAYYCw/w960-h960-n-o-k-v1/"
 }
 },
 {
@@ -33685,7 +33695,8 @@
 "lon": 44.396422,
 "tags": {
 "name": "فندق المنصور ميليا",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q6751843"
 }
 },
 {
@@ -33694,7 +33705,8 @@
 "lon": 44.4189975,
 "tags": {
 "name": "Crystal Grand Hotel Ishtar",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q4118594"
 }
 },
 {
@@ -33704,7 +33716,8 @@
 "tags": {
 "name": "فندق فلسطين الدولي",
 "name:en": "International Palestine Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q917607"
 }
 },
 {

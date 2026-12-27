@@ -807,7 +807,8 @@
 "tourism": "guest_house",
 "addr:street": "rue du reservoir place Maakel Ezzaim",
 "addr:housenumber": "7",
-"addr:city": "Tunis"
+"addr:city": "Tunis",
+"image": "https://www.facebook.com/share/15paSEBd2r/?mibextid=wwXIfr"
 }
 },
 {
@@ -3698,7 +3699,9 @@
 "tags": {
 "name": "Hôtel Majestic",
 "name:ar": "نزل ماجستيك",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q15225847",
+"wikimedia_commons": "Category:Majestic Hotel (Tunis)"
 }
 },
 {
@@ -4041,7 +4044,9 @@
 "name:en": "Hotel Sidi Driss",
 "name:ar": "فندق سيدي إدريس",
 "tourism": "hotel",
-"addr:city": "مطماطة"
+"addr:city": "مطماطة",
+"wikidata": "Q131315947",
+"wikimedia_commons": "Category:Hotel Sidi Driss"
 }
 },
 {
@@ -6925,7 +6930,9 @@
 "phone": "+216 73 246 200",
 "addr:street": "Port El Kantaoui",
 "addr:housenumber": "40",
-"addr:city": "Sousse"
+"addr:city": "Sousse",
+"wikidata": "Q135658429",
+"image": "https://apiimg.iberostar.com/uploads/image/52324/crops/1920:797/1920/image.jpeg"
 }
 },
 {
@@ -7038,7 +7045,8 @@
 "name": "Four Seasons Hotel Tunis",
 "tourism": "hotel",
 "website": "https://www.fourseasons.com/tunis/",
-"phone": "+216 31 260 000"
+"phone": "+216 31 260 000",
+"image": "https://www.fourseasons.com/content/dam/fourseasons/images/web/TSH/TSH_028_aspect16x9.jpg/jcr:content/renditions/cq5dam.web.1280.720.jpeg"
 }
 },
 {
@@ -7380,7 +7388,9 @@
 "stars": "4",
 "website": "https://www.iberostar.com/en/hotels/hammamet/iberostar-averroes/",
 "phone": "+216 72 240 400",
-"addr:city": "Hammamet"
+"addr:city": "Hammamet",
+"wikidata": "Q135898676",
+"image": "https://apiimg.iberostar.com/uploads/image/51364/crops/1920:797/1920/image.jpeg"
 }
 },
 {
@@ -8113,7 +8123,9 @@
 "tags": {
 "name": "فندق المرادي",
 "name:ar": "فندق المرادي",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q50616293",
+"wikimedia_commons": "Category:Hôtel El Mouradi Gammarth"
 }
 },
 {
@@ -8200,7 +8212,9 @@
 "name": "فندق البحيرة",
 "name:ar": "فندق البحيرة",
 "tourism": "hotel",
-"addr:city": "تونس"
+"addr:city": "تونس",
+"wikidata": "Q27670825",
+"wikimedia_commons": "Category:Hôtel du Lac, Tunis"
 }
 },
 {
@@ -9139,7 +9153,9 @@
 "phone": "+216 73 246 477",
 "addr:street": "Jinan El Kantaoui",
 "addr:housenumber": "BP 243",
-"addr:city": "Sousse"
+"addr:city": "Sousse",
+"wikidata": "Q135703346",
+"image": "https://apiimg.iberostar.com/uploads/image/42900/crops/1920:797/1920/image.jpeg"
 }
 },
 {
@@ -9217,7 +9233,9 @@
 "phone": "+216 73 681 100",
 "addr:street": "Route de la Corniche",
 "addr:housenumber": "B.P. 217",
-"addr:city": "Mahdia"
+"addr:city": "Mahdia",
+"wikidata": "Q135778438",
+"image": "https://apiimg.iberostar.com/uploads/image/57432/crops/1920:797/1920/image.jpeg"
 }
 },
 {
@@ -9649,7 +9667,9 @@
 "tags": {
 "name": "نزل ماجستيك",
 "name:ar": "نزل ماجستيك",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q15225847",
+"wikimedia_commons": "Category:Majestic Hotel (Tunis)"
 }
 },
 {
@@ -11002,7 +11022,9 @@
 "website": "https://www.iberostar.com/en/hotels/monastir/iberostar-kuriat-palace/",
 "phone": "+216 73 520 100",
 "addr:street": "RR 92",
-"addr:city": "المنستير"
+"addr:city": "المنستير",
+"wikidata": "Q135703431",
+"image": "https://apiimg.iberostar.com/uploads/image/60911/crops/1920:797/1920/image.jpeg"
 }
 },
 {

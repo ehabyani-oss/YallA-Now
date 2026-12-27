@@ -1489,7 +1489,9 @@
 "tags": {
 "name": "Tazeka Park Hotel",
 "tourism": "hotel",
-"phone": "+212 6 63 64 46 93"
+"phone": "+212 6 63 64 46 93",
+"wikimedia_commons": "Category:Tazekka Parc Hotel",
+"image": "https://commons.wikimedia.org/wiki/File:Tazekka_Parc_Hotel_Bab_Boudir_Taza_Nov25_A7CR_09295.jpg"
 }
 },
 {
@@ -2747,7 +2749,9 @@
 "lon": -9.0018585,
 "tags": {
 "name": "Kasbah Tizourgane",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q63191869",
+"wikimedia_commons": "Category:Tizourgane"
 }
 },
 {
@@ -4365,7 +4369,8 @@
 "lon": -5.9290019,
 "tags": {
 "name:en": "Auberge Tissadrine",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111872433"
 }
 },
 {
@@ -4947,7 +4952,8 @@
 "phone": "+212 7 03 19 80 33",
 "addr:street": "Derb Jamaa",
 "addr:housenumber": "12",
-"addr:city": "Marrakech"
+"addr:city": "Marrakech",
+"image": "https://www.rocamarrakech.com/wp-content/uploads/2024/07/roca-hq.png"
 }
 },
 {
@@ -6187,7 +6193,8 @@
 "lon": -6.8366638,
 "tags": {
 "name": "Majliss",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111873047"
 }
 },
 {
@@ -6371,7 +6378,8 @@
 "tourism": "hotel",
 "stars": "4",
 "website": "https://www.eurostarshotels.co.uk/eurostars-casa-anfa.html",
-"addr:street": "Boulevard Sidi Abderrahmane شارع سيدي عبد الرحمان"
+"addr:street": "Boulevard Sidi Abderrahmane شارع سيدي عبد الرحمان",
+"image": "https://media.booking-channel.com/api/hotels/2992/images/83.jpeg"
 }
 },
 {
@@ -7345,7 +7353,9 @@
 "phone": "+212 5 28 84 44 44",
 "addr:street": "Chemin des Dunes",
 "addr:housenumber": "1039",
-"addr:city": "Agadir"
+"addr:city": "Agadir",
+"wikidata": "Q111409381",
+"image": "https://apiimg.iberostar.com/uploads/image/36074/crops/1366:797/1366/image.jpeg"
 }
 },
 {
@@ -7359,7 +7369,8 @@
 "website": "https://www.riu.com/en/hotel/morocco/agadir/hotel-riu-tikida-beach/",
 "phone": "+212 5 28 84 54 00",
 "addr:street": "Rte de L'Oued Sous",
-"addr:city": "Agadir"
+"addr:city": "Agadir",
+"image": "https://www.riu.com/en/binaris/hotel-riu-tikida-beach-3_tcm55-156188.jpg"
 }
 },
 {
@@ -7447,7 +7458,8 @@
 "phone": "+212 6 63 04 20 36",
 "addr:street": "Derb Tbib",
 "addr:housenumber": "57",
-"addr:city": "Marrakech"
+"addr:city": "Marrakech",
+"image": "https://www.instagram.com/kaya.riad.spa/"
 }
 },
 {
@@ -7638,7 +7650,8 @@
 "lon": -6.8394443,
 "tags": {
 "name": "Hôtel Majestic",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q59955786"
 }
 },
 {
@@ -7953,7 +7966,9 @@
 "stars": "5",
 "website": "https://www.riu.com/en/hotel/morocco/agadir/hotel-riu-palace-tikida-agadir",
 "phone": "+212 528388484",
-"addr:street": "Chemin des Dunes"
+"addr:street": "Chemin des Dunes",
+"wikidata": "Q111409376",
+"image": "https://www.riu.com/en/binaris/hotel-riu-tikida-agadir-3_tcm55-230520.jpg"
 }
 },
 {
@@ -7967,7 +7982,8 @@
 "website": "https://www.riu.com/en/hotel/morocco/agadir/hotel-riu-palace-tikida-taghazout",
 "phone": "+212 528384848",
 "addr:street": "Corniche Taghazout",
-"addr:city": "Taghazout ⵜⴰⵖⴰⵣⵓⵜ تغازوت"
+"addr:city": "Taghazout ⵜⴰⵖⴰⵣⵓⵜ تغازوت",
+"wikidata": "Q111409384"
 }
 },
 {
@@ -7981,7 +7997,8 @@
 "website": "https://www.riu.com/en/hotel/morocco/agadir/hotel-riu-tikida-dunas",
 "phone": "+212 528849090",
 "addr:street": "Chemin des Dunes",
-"addr:housenumber": "BP N° 901"
+"addr:housenumber": "BP N° 901",
+"wikidata": "Q111409380"
 }
 },
 {
@@ -8274,7 +8291,8 @@
 "tourism": "hotel",
 "addr:street": "Derb Riad",
 "addr:housenumber": "3",
-"addr:city": "Mechouar Kasbah المشور القصبة"
+"addr:city": "Mechouar Kasbah المشور القصبة",
+"wikidata": "Q111872670"
 }
 },
 {
@@ -11218,7 +11236,8 @@
 "website": "https://www.hyatt.com/hyatt-regency/en-US/casab-hyatt-regency-casablanca",
 "phone": "+212 522431234",
 "addr:street": "Place des Nations Unies ساحة الأمم المتحدة",
-"addr:city": "Casablanca"
+"addr:city": "Casablanca",
+"wikidata": "Q5952867"
 }
 },
 {
@@ -11891,7 +11910,8 @@
 "addr:housenumber": "10 bis",
 "addr:suburb": "Aïn Azliten",
 "addr:city": "Fès",
-"addr:country": "MA"
+"addr:country": "MA",
+"wikidata": "Q142526750"
 }
 },
 {
@@ -11979,7 +11999,8 @@
 "tourism": "guest_house",
 "phone": "0662143820",
 "addr:street": "Avenue 11 Janvier",
-"addr:city": "Agadir"
+"addr:city": "Agadir",
+"image": "https://lh3.googleusercontent.com/grass-cs/AABkmLen6a9yvhK9iMyu1NVgB8CU16K3AMIZ1D68wykEjCRRhieUwOql1auk88DYmOeF0Jdx8DggSLba6OM5AQKJV1bZjV53GB_onhFKaw3xCkTRyrCWH4ALJnTuNvC3LVSzGmk4LKzG=w408-h306-k-no"
 }
 },
 {
@@ -12002,7 +12023,9 @@
 "website": "https://www.sunrisepalacemorocco.com/",
 "phone": "+212 661 063 821",
 "addr:street": "Rass Eramel / Erg Chebbi Merzouga",
-"addr:city": "Merzouga"
+"addr:city": "Merzouga",
+"wikidata": "Q141280651",
+"image": "https://www.sunrisepalacemorocco.com/wp-content/uploads/2026/07/pool-desert-merzouga.webp"
 }
 },
 {
@@ -12867,7 +12890,8 @@
 "tags": {
 "name": "Rive Hotel",
 "tourism": "hotel",
-"addr:street": "Avenue d'Alger شارع الجزائر"
+"addr:street": "Avenue d'Alger شارع الجزائر",
+"wikidata": "Q111873046"
 }
 },
 {
@@ -15775,7 +15799,8 @@
 "addr:street": "Rue Tobrouk زنقة طبرق",
 "addr:housenumber": "4",
 "addr:city": "Rabat ⵕⵕⴱⴰⵟ الرباط",
-"addr:country": "MA"
+"addr:country": "MA",
+"wikidata": "Q111409310"
 }
 },
 {
@@ -18061,7 +18086,8 @@
 "phone": "+212 5 37 70 62 70;+212 6 61 55 50 58",
 "addr:street": "Avenue Moulay Ismail شارع مولاي اسماعيل",
 "addr:housenumber": "45",
-"addr:city": "Rabat ⵔⴱⴰⵟ الرباط"
+"addr:city": "Rabat ⵔⴱⴰⵟ الرباط",
+"wikidata": "Q111873049"
 }
 },
 {
@@ -18197,7 +18223,9 @@
 "tourism": "guest_house",
 "addr:street": "Derb Zaouia",
 "addr:housenumber": "16 bis",
-"addr:city": "marrakech"
+"addr:city": "marrakech",
+"wikidata": "Q767261",
+"wikimedia_commons": "Category:Riads in Morocco"
 }
 },
 {
@@ -22624,7 +22652,8 @@
 "tags": {
 "name": "Hôtel Gaulois",
 "tourism": "hotel",
-"phone": "+2125377223022"
+"phone": "+2125377223022",
+"wikidata": "Q59955790"
 }
 },
 {
@@ -22756,7 +22785,8 @@
 "lon": -6.8425298,
 "tags": {
 "name": "Riad Meftaha",
-"tourism": "guest_house"
+"tourism": "guest_house",
+"wikidata": "Q111873061"
 }
 },
 {
@@ -24416,7 +24446,9 @@
 "phone": "+212 524 384 203",
 "addr:street": "Derb Zaouia",
 "addr:housenumber": "3",
-"addr:city": "marrakech"
+"addr:city": "marrakech",
+"wikidata": "Q767261",
+"wikimedia_commons": "Category:Riads in Morocco"
 }
 },
 {
@@ -27104,7 +27136,8 @@
 "lon": -6.8371705,
 "tags": {
 "name": "Hôtel des Oudaias",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q66082310"
 }
 },
 {
@@ -27666,7 +27699,9 @@
 "lon": -6.2984276,
 "tags": {
 "name": "Kasbah Timidarte",
-"tourism": "guest_house"
+"tourism": "guest_house",
+"wikidata": "Q63564741",
+"wikimedia_commons": "Category:Ksar Timidart"
 }
 },
 {
@@ -30895,7 +30930,8 @@
 "tourism": "guest_house",
 "addr:street": "Rue Sidi Kacem",
 "addr:housenumber": "13",
-"addr:city": "Rabat"
+"addr:city": "Rabat",
+"wikidata": "Q111873060"
 }
 },
 {
@@ -31044,7 +31080,8 @@
 "lon": -6.8404597,
 "tags": {
 "name": "Dar Yanis",
-"tourism": "guest_house"
+"tourism": "guest_house",
+"wikidata": "Q111873057"
 }
 },
 {
@@ -35701,7 +35738,8 @@
 "tourism": "hotel",
 "website": "https://www.hilton.com/en/hotels/tngahhi-hilton-tangier-al-houara-resort-and-spa/",
 "phone": "+212 5 39 40 94 00",
-"addr:city": "Tanger"
+"addr:city": "Tanger",
+"wikidata": "Q73139954"
 }
 },
 {
@@ -36135,7 +36173,8 @@
 "lon": -5.3099254,
 "tags": {
 "name": "Ulises",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111872163"
 }
 },
 {
@@ -36964,7 +37003,8 @@
 "lon": -6.8390849,
 "tags": {
 "name": "Euphoriad",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111873067"
 }
 },
 {
@@ -37429,7 +37469,8 @@
 "website": "https://www.ceutapuertadeafrica.com/",
 "phone": "+34 956511200",
 "addr:street": "Paseo Alcalde Sánchez Prado",
-"addr:city": "Ceuta"
+"addr:city": "Ceuta",
+"wikidata": "Q111662155"
 }
 },
 {
@@ -39346,7 +39387,8 @@
 "website": "https://riad-des-reves.com",
 "addr:street": "Derb Aarjane",
 "addr:housenumber": "127",
-"addr:city": "Marrakech"
+"addr:city": "Marrakech",
+"wikimedia_commons": "File:01 image-(1)light2.jpg"
 }
 },
 {
@@ -39639,7 +39681,8 @@
 "tourism": "hotel",
 "stars": "5",
 "addr:street": "Al Maaden",
-"addr:city": "Marrakech"
+"addr:city": "Marrakech",
+"wikidata": "Q136434568"
 }
 },
 {
@@ -39653,7 +39696,8 @@
 "website": "https://www.hyatt.com/en-US/hotel/morocco/park-hyatt-marrakech/marph",
 "phone": "+212 524441234",
 "addr:street": "Al Maaden",
-"addr:city": "Marrakech"
+"addr:city": "Marrakech",
+"wikidata": "Q136434568"
 }
 },
 {
@@ -39676,7 +39720,8 @@
 "website": "https://www.riu.com/en/hotel/morocco/marrakech/hotel-riu-tikida-garden",
 "phone": "+21 2524329595",
 "addr:street": "Route des Jardins de la Palmeraie",
-"addr:city": "Marrakesh"
+"addr:city": "Marrakesh",
+"wikidata": "Q136458099"
 }
 },
 {
@@ -39931,7 +39976,8 @@
 "tags": {
 "name": "Riad les roches Todra",
 "tourism": "hotel",
-"addr:city": "Tinghir"
+"addr:city": "Tinghir",
+"image": "https://www.google.com/maps/place/kasbah+Les+Roches/@31.557842,-5.5802235,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgICBjenNgQE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FAPNQkAE2cqmYFB9Olyshux85gFga3uAJMS-1R9jkzPHrQEeBop4fmlclt40UhZV"
 }
 },
 {
@@ -39942,7 +39988,8 @@
 "name": "STORY Le Carrousel Rabat",
 "tourism": "hotel",
 "website": "https://story-lecarrousel-rabat.com",
-"addr:city": "Rabat ⵔⴱⴰⵟ الرباط"
+"addr:city": "Rabat ⵔⴱⴰⵟ الرباط",
+"wikimedia_commons": "File:HÔTEL STORY LE CARROUSEL RABAT.jpg"
 }
 },
 {
@@ -40060,7 +40107,8 @@
 "name": "Auberge Hassi Ouzina",
 "tourism": "guest_house",
 "website": "https://www.aubergehassiouzina.com/",
-"addr:city": "Rissani"
+"addr:city": "Rissani",
+"wikidata": "Q112012458"
 }
 },
 {
@@ -40928,7 +40976,9 @@
 "tourism": "hotel",
 "stars": "4",
 "website": "https://paradores.es/es/parador-de-melilla",
-"phone": "+34 952684940"
+"phone": "+34 952684940",
+"wikidata": "Q51933145",
+"wikimedia_commons": "Category:Parador de Melilla"
 }
 },
 {
@@ -40951,7 +41001,8 @@
 "lon": -5.8337491,
 "tags": {
 "name": "Hôtel Le Tinsouline",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q122382033"
 }
 },
 {
@@ -41349,7 +41400,8 @@
 "contact:website": "https://www.melia.com/es/hoteles/espana/melilla/hotel-melilla-puerto-by-melia",
 "contact:phone": "+34 952 695525",
 "addr:street": "Explanada de San Lorenzo",
-"addr:city": "Melilla"
+"addr:city": "Melilla",
+"wikidata": "Q111389671"
 }
 },
 {
@@ -41484,7 +41536,8 @@
 "phone": "+212 5244 32992",
 "addr:street": "Boulevard El Mansour Eddahbi",
 "addr:housenumber": "19",
-"addr:city": "Marrakech"
+"addr:city": "Marrakech",
+"image": "https://www.blueseahotels.com/dms/multiHotel-BlueSea/Hoteles/Printemps/fotos-2022/home/Building_Hotel-BLUESEA_Le_Printemps_compress.jpg"
 }
 },
 {
@@ -41647,7 +41700,8 @@
 "phone": "+21 2524327400",
 "addr:street": "Route de Fes",
 "addr:housenumber": "N8, km 6",
-"addr:city": "Marrakesh"
+"addr:city": "Marrakesh",
+"wikidata": "Q111409106"
 }
 },
 {
@@ -41841,7 +41895,9 @@
 "website": "http://www.hotel-tanger.com/lhotel-continental-tanger-034",
 "addr:street": "Rue Dar Baroud",
 "addr:housenumber": "36",
-"addr:city": "Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة"
+"addr:city": "Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة",
+"wikidata": "Q5911395",
+"wikimedia_commons": "Category:Hôtel Continental (Tangier)"
 }
 },
 {
@@ -41866,7 +41922,9 @@
 "website": "http://www.hotel-balima.net/",
 "phone": "+212 5 37 70 79 67",
 "addr:street": "Avenue Mohamed V",
-"addr:city": "Rabat"
+"addr:city": "Rabat",
+"wikidata": "Q59240654",
+"wikimedia_commons": "Category:Balima Hotel"
 }
 },
 {
@@ -42045,7 +42103,8 @@
 "website": "https://www.hyatt.com/hyatt-place/en-US/agazt-hyatt-place-taghazout-bay",
 "phone": "+212 5 28 29 68 68",
 "addr:street": "Km 17, Route d'Essaouira",
-"addr:city": "Agadir"
+"addr:city": "Agadir",
+"wikidata": "Q111409383"
 }
 },
 {
@@ -42075,7 +42134,9 @@
 "phone": "+212 5 36 63 00 10",
 "addr:street": "Hôtel Med Azur S.A",
 "addr:housenumber": "331",
-"addr:city": "Saidia ⵙⵄⵉⴷⵢⵢⴰ السعيدية"
+"addr:city": "Saidia ⵙⵄⵉⴷⵢⵢⴰ السعيدية",
+"wikidata": "Q135551610",
+"image": "https://apiimg.iberostar.com/uploads/image/39796/crops/1920:797/1920/image.jpeg"
 }
 },
 {
@@ -43645,7 +43706,8 @@
 "phone": "+212 5 37 70 30 74",
 "addr:street": "Rue Gandhi زنقة غاندي",
 "addr:housenumber": "2",
-"addr:city": "Rabat"
+"addr:city": "Rabat",
+"wikidata": "Q111873050"
 }
 },
 {
@@ -44186,7 +44248,9 @@
 "phone": "+212 212524425300",
 "addr:street": "Commune Rurale Ouidane",
 "addr:housenumber": "6",
-"addr:city": "Marrakech"
+"addr:city": "Marrakech",
+"wikidata": "Q111409099",
+"image": "https://apiimg.iberostar.com/uploads/image/73435/crops/16:9/1920/image.jpeg?_ga=2.262664783.211080505.1720524284-1678310665.1678707124&_gac=1.88140137.1718013627.CjwKCAjwyJqzBhBaEiwAWDRJVFPvlWzsz1C8ynjS062CWtyVzw9hjru2QRrQbARjzf-zQESaxCaMvBoCtlkQAvD_BwE"
 }
 },
 {
@@ -44241,7 +44305,8 @@
 "phone": "+212 528 38 12 34",
 "addr:street": "route d'Essaouira BP",
 "addr:housenumber": "294",
-"addr:city": "Taghazout ⵜⴰⵖⴰⵣⵓⵜ تغازوت"
+"addr:city": "Taghazout ⵜⴰⵖⴰⵣⵓⵜ تغازوت",
+"wikidata": "Q136466789"
 }
 },
 {
@@ -44302,7 +44367,8 @@
 "lon": -9.8207996,
 "tags": {
 "name": "Beach Villa by Sandycamps",
-"tourism": "hotel"
+"tourism": "hotel",
+"image": "https://www.google.com/travel/hotels/entity/CgoItuSyoKGkwpATEAE/lightbox/CAoSLEFGMVFpcE9BNmRHbTNqcDNCNlpuZ0xfTllGLWwzVlIzWjJ1QlBmU3lHWWhj?g2lb=2502548%2C2503781%2C4258168%2C4270442%2C4306835%2C4317915%2C4328159%2C4371335%2C4401769%2C4419364%2C4428790%2C44"
 }
 },
 {
@@ -44442,7 +44508,8 @@
 "lon": -6.8320332,
 "tags": {
 "name": "Hôtel Bouregreg",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111873053"
 }
 },
 {

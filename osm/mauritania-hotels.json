@@ -1,0 +1,2842 @@
+{
+"source": "© OpenStreetMap contributors (ODbL), via Geofabrik",
+"hotels": [
+{
+"osm": "node/10212855317",
+"lat": 20.4635091,
+"lon": -12.3558576,
+"tags": {
+"name:en": "Auberge Zarga",
+"tourism": "hotel",
+"phone": "+22247460628"
+}
+},
+{
+"osm": "node/10276833510",
+"lat": 18.0823801,
+"lon": -15.9840708,
+"tags": {
+"name:en": "Auberge El ASSIMA",
+"tourism": "motel",
+"phone": "0022227838689",
+"addr:street": "Haiba Ould Dhmine"
+}
+},
+{
+"osm": "node/10276836209",
+"lat": 18.0874267,
+"lon": -15.9961507,
+"tags": {
+"name:en": "Hotel Dialali",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/10596518432",
+"lat": 21.2997758,
+"lon": -13.0714443,
+"tags": {
+"name": "Auberge de Choum",
+"tourism": "hostel",
+"website": "https://time4mauritania.com/",
+"phone": "+222 48 17 55 53"
+}
+},
+{
+"osm": "node/11076869205",
+"lat": 18.549436,
+"lon": -11.4360116,
+"tags": {
+"name": "Le Phare du Desert",
+"tourism": "motel",
+"addr:city": "Tidjikja تجكجة"
+}
+},
+{
+"osm": "node/11186468737",
+"lat": 16.844529,
+"lon": -11.846279,
+"tags": {
+"name": "Dar Guérou",
+"name:ar": "الدار گرو",
+"tourism": "guest_house",
+"addr:city": "Guérou"
+}
+},
+{
+"osm": "node/11209760137",
+"lat": 18.0643971,
+"lon": -15.9312106,
+"tags": {
+"name": "Ehel Oubak أسرة أهل آوبك",
+"name:ar": "أسرة أهل آوبك",
+"tourism": "guest_house",
+"phone": "22282721",
+"addr:street": "Route de l'espoir طريق الأمل",
+"addr:housenumber": "124---bs2",
+"addr:city": "Nouakchott"
+}
+},
+{
+"osm": "node/11250597838",
+"lat": 20.9155557,
+"lon": -17.0501813,
+"tags": {
+"name:en": "baie du levrie",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/11261253837",
+"lat": 20.9220282,
+"lon": -17.0418406,
+"tags": {
+"name": "Hotel Sahel",
+"name:en": "alzajira",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11261253937",
+"lat": 20.9235225,
+"lon": -17.0408807,
+"tags": {
+"name:en": "aljazira hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11282898371",
+"lat": 17.2827658,
+"lon": -10.8371684,
+"tags": {
+"name": "Manzel Mosovel منزل مسوول",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/11282898671",
+"lat": 17.2654797,
+"lon": -10.3366365,
+"tags": {
+"name": "Hote d'El-Moussaa منزل مسوول قرية الموسعة",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/11282898672",
+"lat": 17.1401867,
+"lon": -10.2285283,
+"tags": {
+"name": "El-Ouatad منزل مسوول قرية لوتد",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/11361894148",
+"lat": 20.2542326,
+"lon": -13.091907,
+"tags": {
+"name": "Chez Daha",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/11554714369",
+"lat": 16.4685908,
+"lon": -15.7041204,
+"tags": {
+"name": "Hôtel La Taouey",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/11727350669",
+"lat": 20.9258178,
+"lon": -17.0400997,
+"tags": {
+"name:en": "Noadhibou Guesthouse",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12270661401",
+"lat": 18.0883584,
+"lon": -15.9849991,
+"tags": {
+"name": "Par 4 Chemins - Atypical Stopover",
+"tourism": "hostel",
+"website": "http://p4ch.com"
+}
+},
+{
+"osm": "node/12270661402",
+"lat": 16.1517755,
+"lon": -13.5057842,
+"tags": {
+"name": "Auberge Babe Essalam",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12270661501",
+"lat": 16.5977258,
+"lon": -14.2516521,
+"tags": {
+"name": "Hôtel Luzerne",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/12270661504",
+"lat": 16.6102113,
+"lon": -11.3991394,
+"tags": {
+"name": "Auberge Saada Keita",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12270661602",
+"lat": 17.3012102,
+"lon": -7.0240121,
+"tags": {
+"name": "Auberge de l'Amitié - Chez Moulay Ahmed",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/12270661702",
+"lat": 22.7336383,
+"lon": -12.4727618,
+"tags": {
+"name": "Auberge Tourine",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12270661801",
+"lat": 16.6118904,
+"lon": -7.2576413,
+"tags": {
+"name": "Hôtel Sharq",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12316398001",
+"lat": 18.1204177,
+"lon": -16.0051218,
+"tags": {
+"name": "Hauberge Awkar",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/12532276101",
+"lat": 18.1035278,
+"lon": -16.0113539,
+"tags": {
+"name": "Sea hôtel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12536352401",
+"lat": 20.4554892,
+"lon": -12.3663181,
+"tags": {
+"name": "Auberge caravane 2",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/12536352501",
+"lat": 20.5044351,
+"lon": -13.0546158,
+"tags": {
+"name": "Nakhil hôtel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13159735123",
+"lat": 18.1075596,
+"lon": -15.9731118,
+"tags": {
+"name": "MauriCentre",
+"tourism": "hotel",
+"addr:street": "Moktar Ould Daddah المختار ولد داداه",
+"addr:city": "نواكشوط"
+}
+},
+{
+"osm": "node/13664332601",
+"lat": 21.3167725,
+"lon": -16.2952062,
+"tags": {
+"name": "Hotel Hamiya",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/13993250801",
+"lat": 20.559115,
+"lon": -13.1036667,
+"tags": {
+"name": "نزل نجم الشمال",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/14055677102",
+"lat": 22.7351189,
+"lon": -12.4581869,
+"tags": {
+"name": "Hotel Zouerate",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/14065985846",
+"lat": 18.1083432,
+"lon": -15.983465,
+"tags": {
+"name": "FASQ HOTEL",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/14065985847",
+"lat": 18.1093275,
+"lon": -15.9876913,
+"tags": {
+"name": "Sheraton Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/14334333101",
+"lat": 18.1144776,
+"lon": -15.9480601,
+"tags": {
+"name": "Maison Abdi",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14334333201",
+"lat": 18.1075809,
+"lon": -15.9528118,
+"tags": {
+"name": "Maison mariem Aichetou",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14334808601",
+"lat": 18.1290941,
+"lon": -15.9906017,
+"tags": {
+"name": "Maison Oumar &Touslim",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14400651501",
+"lat": 16.3609822,
+"lon": -10.2050222,
+"tags": {
+"name": "فندق فريدي hotel vreidy",
+"tourism": "hotel",
+"website": "http://vredyhotel@gmail.com",
+"phone": "30770877",
+"addr:street": "Route de l’Espoir طريق الأمل",
+"addr:housenumber": "30770877"
+}
+},
+{
+"osm": "node/14421161601",
+"lat": 23.620649,
+"lon": -8.453259,
+"tags": {
+"name": "@",
+"tourism": "guest_house",
+"addr:housenumber": "26615771"
+}
+},
+{
+"osm": "node/14421161602",
+"lat": 23.6205943,
+"lon": -8.4531192,
+"tags": {
+"name": "خيمة التستايه",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14421161701",
+"lat": 23.6206119,
+"lon": -8.4531192,
+"tags": {
+"name": "الخيمة",
+"tourism": "guest_house",
+"addr:housenumber": "26615771"
+}
+},
+{
+"osm": "node/14430321701",
+"lat": 23.6206557,
+"lon": -8.4529931,
+"tags": {
+"name": "الخيمة (واتساب 26615771 )",
+"tourism": "guest_house",
+"addr:housenumber": "26615771"
+}
+},
+{
+"osm": "node/14449498401",
+"lat": 23.6206562,
+"lon": -8.4498082,
+"tags": {
+"name": "خيمة حمود",
+"tourism": "guest_house",
+"addr:housenumber": "42683910"
+}
+},
+{
+"osm": "node/14481887401",
+"lat": 23.6170503,
+"lon": -8.4488991,
+"tags": {
+"name": "الحفرة 1",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14481887501",
+"lat": 23.6145201,
+"lon": -8.4482021,
+"tags": {
+"name": "الحفرة 2",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14491945909",
+"lat": 16.5093891,
+"lon": -15.7977908,
+"tags": {
+"name": "Hotel Nimjatt",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/14501893701",
+"lat": 23.6240035,
+"lon": -8.4489731,
+"tags": {
+"name": "الحفرة 19",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14501893702",
+"lat": 23.624141,
+"lon": -8.4489006,
+"tags": {
+"name": "الحفرة 20",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14501893801",
+"lat": 23.6247388,
+"lon": -8.453335,
+"tags": {
+"name": "مجهر الخليفه وحمود",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14502490801",
+"lat": 23.6214792,
+"lon": -8.4493796,
+"tags": {
+"name": "1 الخليفه",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14502490802",
+"lat": 23.6215856,
+"lon": -8.4493348,
+"tags": {
+"name": "الخليفه 2",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14502490803",
+"lat": 23.6222681,
+"lon": -8.4493322,
+"tags": {
+"name": "الخليفه 3",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14503735501",
+"lat": 23.6226463,
+"lon": -8.4503697,
+"tags": {
+"name": "الخليفه 20",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14505806201",
+"lat": 23.6186758,
+"lon": -8.4565563,
+"tags": {
+"name": "الاحد",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14514600801",
+"lat": 23.6213578,
+"lon": -8.4519246,
+"tags": {
+"name": "الخليفه 23 ديسمبر",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14516204001",
+"lat": 23.5093981,
+"lon": -8.3273099,
+"tags": {
+"name": "مجهر ول اوداعه",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14516288501",
+"lat": 23.3001365,
+"lon": -8.4179829,
+"tags": {
+"name": "مجهر شيخاني الثعيلبيه",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14518088501",
+"lat": 15.9183029,
+"lon": -11.5252946,
+"tags": {
+"name:en": "Auberge Assaba",
+"tourism": "hotel",
+"addr:street": "Kankossa كنكوصه"
+}
+},
+{
+"osm": "node/14518884601",
+"lat": 23.4949646,
+"lon": -8.3072944,
+"tags": {
+"name": "مجهر احگن",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14518885402",
+"lat": 22.789424,
+"lon": -9.2042421,
+"tags": {
+"name": "لخشيبه",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/14519406702",
+"lat": 22.7342917,
+"lon": -12.4562916,
+"tags": {
+"name": "ابرتماه شيخاني",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/2425821420",
+"lat": 16.2072364,
+"lon": -16.4020944,
+"tags": {
+"name": "Campement de Diama",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/3306585202",
+"lat": 21.0171482,
+"lon": -17.0036286,
+"tags": {
+"name": "Villa Maguela فيلا ماغلا",
+"name:en": "Villa Maguela",
+"name:ar": "فيلا ماغلا",
+"tourism": "motel",
+"phone": "+222 41565490",
+"addr:city": "Kobanu كوبانو"
+}
+},
+{
+"osm": "node/4183737348",
+"lat": 20.9393113,
+"lon": -17.0334663,
+"tags": {
+"name": "Selem السلام",
+"name:en": "As-Salam",
+"name:ar": "السلام",
+"tourism": "hotel",
+"phone": "45740555",
+"addr:street": "Rue de la plage Raha شارع شاطئ الراحة",
+"addr:city": "Nouadhibou نواذيبو"
+}
+},
+{
+"osm": "node/4183742211",
+"lat": 20.9458605,
+"lon": -17.0339238,
+"tags": {
+"name": "Mauritalia موريطاليا",
+"name:ar": "موريطاليا",
+"tourism": "hotel",
+"phone": "45743218",
+"addr:street": "Rue Marine شارع البحرية",
+"addr:housenumber": "212",
+"addr:city": "Nouadhibou نواذيبو"
+}
+},
+{
+"osm": "node/4183747620",
+"lat": 20.9385652,
+"lon": -17.0341638,
+"tags": {
+"name": "Apartements Meimouna شقق ميمونة",
+"name:ar": "شقق ميمونة",
+"tourism": "guest_house",
+"phone": "45744830",
+"addr:city": "Nouadhibou نواذيبو"
+}
+},
+{
+"osm": "node/4183751203",
+"lat": 20.9400284,
+"lon": -17.034735,
+"tags": {
+"name": "Tiris تيريس",
+"name:en": "Tiris",
+"name:ar": "تيريس",
+"tourism": "hotel",
+"phone": "45749391",
+"addr:street": "Rue de Dubaï",
+"addr:city": "Nouadhibou نواذيبو"
+}
+},
+{
+"osm": "node/4204728490",
+"lat": 21.0196875,
+"lon": -17.0055062,
+"tags": {
+"name": "Centre de Pêche Sportive et de Loisirs صيد مركز الرياضة والترفيه",
+"name:ar": "صيد مركز الرياضة والترفيه",
+"tourism": "guest_house",
+"addr:city": "Kobanu كوبانو"
+}
+},
+{
+"osm": "node/4301833550",
+"lat": 20.9310068,
+"lon": -17.0359222,
+"tags": {
+"name": "Auberge Chinguetti الحانة شنقيط",
+"name:ar": "الحانة شنقيط",
+"tourism": "hostel",
+"addr:city": "Nouadhibou نواذيبو"
+}
+},
+{
+"osm": "node/4347102691",
+"lat": 20.9157452,
+"lon": -17.0502756,
+"tags": {
+"name": "Chez Ali Baie de Levrier الأولمبيك علي السلوقي خليج",
+"name:ar": "الأولمبيك علي السلوقي خليج",
+"tourism": "hotel",
+"addr:city": "Nouadhibou نواذيبو"
+}
+},
+{
+"osm": "node/4371411590",
+"lat": 18.0365749,
+"lon": -15.9380178,
+"tags": {
+"name": "El-Tarhil الترحيل",
+"name:ar": "الترحيل",
+"tourism": "motel",
+"addr:city": "Nouakchott"
+}
+},
+{
+"osm": "node/4407424692",
+"lat": 18.0389015,
+"lon": -15.9519172,
+"tags": {
+"name": "Ehel Cheikh أهل الشيخ",
+"name:ar": "أهل الشيخ",
+"tourism": "guest_house",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "node/4419043089",
+"lat": 18.0763926,
+"lon": -15.9270672,
+"tags": {
+"name": "Bouhdida بوحديدة",
+"name:ar": "بوحديدة",
+"tourism": "guest_house",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "node/4419269589",
+"lat": 18.0421403,
+"lon": -15.9699466,
+"tags": {
+"name": "Arafat mouch buch عرفات موش بوش",
+"name:ar": "عرفات موش بوش",
+"tourism": "hotel",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "node/4427705192",
+"lat": 18.1161826,
+"lon": -15.9733268,
+"tags": {
+"name": "Tiidjani Kerim",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4427737393",
+"lat": 18.1084676,
+"lon": -15.949827,
+"tags": {
+"name": "Dar hel Nah",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4427806290",
+"lat": 18.1374203,
+"lon": -15.9386286,
+"tags": {
+"name": "Dar hel Dah دار هيل داه",
+"name:ar": "دار هيل داه",
+"tourism": "hostel",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "node/4439678792",
+"lat": 18.1449313,
+"lon": -15.9113013,
+"tags": {
+"name": "Dar Selam دار السلام",
+"name:en": "Dar Selam",
+"name:ar": "دار السلام",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4442286589",
+"lat": 20.9244211,
+"lon": -17.0412324,
+"tags": {
+"name": "Hotel El-Jazira فندق الجزيرة",
+"name:en": "Hotel Al Jazira",
+"name:ar": "فندق الجزيرة",
+"tourism": "hotel",
+"addr:city": "نواذيبو"
+}
+},
+{
+"osm": "node/4490796250",
+"lat": 19.7408598,
+"lon": -14.3858899,
+"tags": {
+"name": "Hotel Fatima فندق فاطمة",
+"name:ar": "فندق فاطمة",
+"tourism": "hotel",
+"addr:city": "أكجوجت"
+}
+},
+{
+"osm": "node/4492990989",
+"lat": 20.9355824,
+"lon": -17.0340256,
+"tags": {
+"name": "Résidence Sourour الإقامة سرور",
+"name:en": "Résidence Sourour",
+"name:ar": "الإقامة سرور",
+"tourism": "guest_house",
+"phone": "0022246560304",
+"addr:city": "Nouadhibou نواذيبو"
+}
+},
+{
+"osm": "node/4494061593",
+"lat": 20.9386261,
+"lon": -17.0336422,
+"tags": {
+"name": "Dar hel Ahmed Salem دار هيل أحمد سالم",
+"name:en": "Dar hel Ahmed Salem",
+"name:ar": "دار هيل أحمد سالم",
+"tourism": "guest_house",
+"addr:city": "نواذيبو"
+}
+},
+{
+"osm": "node/4494488406",
+"lat": 16.6548544,
+"lon": -14.9556166,
+"tags": {
+"name": "Auberge du Terkour",
+"tourism": "hotel",
+"website": "https://www.aubergedutekrour.net/",
+"addr:street": "The current location is wrong"
+}
+},
+{
+"osm": "node/4504611868",
+"lat": 18.0993423,
+"lon": -15.9750493,
+"tags": {
+"name": "Hôtel Bema",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/4585739195",
+"lat": 18.1009478,
+"lon": -15.9786255,
+"tags": {
+"name": "Maison d´hotes Jeloua",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/4597681289",
+"lat": 16.9523259,
+"lon": -16.1120858,
+"tags": {
+"name": "Bouteydouma بتيدومة",
+"name:en": "Bouteydouma",
+"name:ar": "بتيدومة",
+"tourism": "guest_house",
+"addr:street": "Autoroute Rosso طريق سريع روصو",
+"addr:housenumber": "69 km ٦٩ كم",
+"addr:city": "Bouteydouma بتيدومة"
+}
+},
+{
+"osm": "node/4602228192",
+"lat": 18.1401588,
+"lon": -15.9372207,
+"tags": {
+"name": "Mohamed Ma El Ainain أهل محمد ماء العينين",
+"name:ar": "أهل محمد ماء العينين",
+"tourism": "guest_house",
+"addr:city": "Ain Ettalh"
+}
+},
+{
+"osm": "node/4607611009",
+"lat": 18.138591,
+"lon": -15.929151,
+"tags": {
+"name": "Ehel Mohamed Malinin Ould Khatri أهل محمد ملعينين ولد خطراتي",
+"name:ar": "أهل محمد ملعينين ولد خطراتي",
+"tourism": "guest_house",
+"addr:housenumber": "01346",
+"addr:city": "Nouakchott"
+}
+},
+{
+"osm": "node/4620336395",
+"lat": 18.1034942,
+"lon": -15.9891292,
+"tags": {
+"name:en": "Maison 2",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4620336494",
+"lat": 18.103287,
+"lon": -15.9894487,
+"tags": {
+"name:en": "Maison 4 TPS",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4620370491",
+"lat": 18.1030876,
+"lon": -15.9895602,
+"tags": {
+"name:en": "Maison 4 tps",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4620384492",
+"lat": 18.1028531,
+"lon": -15.9896673,
+"tags": {
+"name": "Chez l’Hospitalier",
+"tourism": "guest_house",
+"addr:street": "Kharthoum",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "node/4620385691",
+"lat": 18.1032148,
+"lon": -15.9887966,
+"tags": {
+"name:en": "Maison 6 ambassador",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4620395990",
+"lat": 18.1030598,
+"lon": -15.9890757,
+"tags": {
+"name": "Azalaï Maison d’Hôtes",
+"name:ar": "منزل 1",
+"tourism": "guest_house",
+"addr:street": "Ahmed Ould Ely el-Kory",
+"addr:city": "Las Palmas"
+}
+},
+{
+"osm": "node/4620405890",
+"lat": 18.1036472,
+"lon": -15.9885787,
+"tags": {
+"name:en": "Maison 7",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4620517592",
+"lat": 18.1028569,
+"lon": -15.9881972,
+"tags": {
+"name:en": "Maison 9",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4620517593",
+"lat": 18.1036354,
+"lon": -15.9899875,
+"tags": {
+"name:en": "Maison 12",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4620517596",
+"lat": 18.1027407,
+"lon": -15.9898365,
+"tags": {
+"name": "La Résidence Azur",
+"name:en": "La Résidence Azur",
+"name:ar": "منزل 13",
+"tourism": "guest_house",
+"addr:street": "Arabie Saoudite",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "node/4620517597",
+"lat": 18.1024152,
+"lon": -15.9898848,
+"tags": {
+"name": "Dar El Beyt",
+"name:en": "Dar El Beyt",
+"name:ar": "منزل 14",
+"tourism": "guest_house",
+"addr:street": "Kharthoum",
+"addr:city": "Las Palmas"
+}
+},
+{
+"osm": "node/4620557294",
+"lat": 18.1035366,
+"lon": -15.9898887,
+"tags": {
+"name:en": "Maison 11",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4620578092",
+"lat": 18.1034697,
+"lon": -15.9881726,
+"tags": {
+"name:en": "Maison 10",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4620584389",
+"lat": 18.1029456,
+"lon": -15.9883415,
+"tags": {
+"name:en": "Maison 8",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4621203792",
+"lat": 18.1034687,
+"lon": -15.9884764,
+"tags": {
+"name:en": "Maison 15",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4642941292",
+"lat": 18.1032254,
+"lon": -15.9570977,
+"tags": {
+"name:en": "Appartements: Cheikh Ould Mohameden",
+"name:ar": "شقق: الشيخ ولد محمدن",
+"tourism": "hostel",
+"phone": "48745279",
+"addr:street": "شارع سوق لكصر"
+}
+},
+{
+"osm": "node/4668059490",
+"lat": 18.1094752,
+"lon": -15.9498578,
+"tags": {
+"name:en": "Hel moulay",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4678263090",
+"lat": 22.7469868,
+"lon": -12.4737149,
+"tags": {
+"name": "Ebbouh أبوه",
+"name:en": "Ebbouh",
+"name:ar": "أبوه",
+"tourism": "guest_house",
+"addr:city": "Zouérate الزويرات"
+}
+},
+{
+"osm": "node/4693531990",
+"lat": 20.9393132,
+"lon": -17.0332606,
+"tags": {
+"name": "Al Raha استراحة",
+"name:ar": "استراحة",
+"tourism": "guest_house",
+"addr:street": "Rue de la plage Raha شارع شاطئ الراحة",
+"addr:city": "Nouadhibou نواذيبو"
+}
+},
+{
+"osm": "node/4707371389",
+"lat": 20.5107003,
+"lon": -13.0493568,
+"tags": {
+"name": "Hôtel al-Waha",
+"name:ar": "فندق الواحة",
+"tourism": "hotel",
+"addr:city": "Atar أطار"
+}
+},
+{
+"osm": "node/4710879890",
+"lat": 20.5169402,
+"lon": -13.0532881,
+"tags": {
+"name": "Dom Sneiba دوم سنيبا",
+"name:ar": "دوم سنيبا",
+"tourism": "guest_house",
+"addr:city": "Atar أطار"
+}
+},
+{
+"osm": "node/4716948993",
+"lat": 20.5069317,
+"lon": -13.0546747,
+"tags": {
+"name": "Hôtel chenquitti palace Nouakchout فندق شنقيط قصر نواكشوط",
+"name:ar": "فندق شنقيط قصر نواكشوط",
+"tourism": "hotel",
+"addr:street": "Nouakchout",
+"addr:city": "Atar أطار"
+}
+},
+{
+"osm": "node/4735238521",
+"lat": 17.1742897,
+"lon": -15.1963745,
+"tags": {
+"name": "Darna Bareina دارنا برينة",
+"name:ar": "دارنا برينة",
+"tourism": "guest_house",
+"phone": "41221141",
+"addr:city": "Bareina برينة"
+}
+},
+{
+"osm": "node/4737938822",
+"lat": 18.0727481,
+"lon": -15.9391236,
+"tags": {
+"name": "Auberge Ahl Mohamed Beit منزل أهل محمد بيب",
+"name:en": "Auberge Ahl Mohamed Beit",
+"name:ar": "منزل أهل محمد بيب",
+"tourism": "guest_house",
+"addr:street": "Route de l’Espoir طريق الأمل",
+"addr:housenumber": "H23 2003",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "node/4755940021",
+"lat": 16.1511165,
+"lon": -13.5050914,
+"tags": {
+"name": "le Palmier الكف",
+"name:ar": "الكف",
+"tourism": "hotel",
+"addr:city": "Kaédi كيهيدي"
+}
+},
+{
+"osm": "node/4796700622",
+"lat": 20.948311,
+"lon": -17.03449,
+"tags": {
+"name": "Appartements Andalus شقق الأندلس",
+"name:en": "Apartamentos Andaluss",
+"name:ar": "شقق الأندلس",
+"tourism": "guest_house",
+"addr:city": "Nouadhibou نواذيبو"
+}
+},
+{
+"osm": "node/4796701722",
+"lat": 20.4598973,
+"lon": -12.3626972,
+"tags": {
+"name": "Auberge Tichitt",
+"name:en": "Auberge Tichitt",
+"name:ar": "نزل تيشيت",
+"tourism": "guest_house",
+"phone": "+222 46133122",
+"addr:city": "Chinguetti شنقيط"
+}
+},
+{
+"osm": "node/4803483723",
+"lat": 18.1194767,
+"lon": -15.949972,
+"tags": {
+"name:en": "Dar hel hadrami",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4819146821",
+"lat": 18.1312482,
+"lon": -15.9403875,
+"tags": {
+"name": "Maya مايا",
+"name:ar": "مايا",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/4819171721",
+"lat": 18.134486,
+"lon": -15.9476447,
+"tags": {
+"name": "Riad Mauritania",
+"name:en": "Riad Mauritania",
+"name:ar": "منزل داه مختار",
+"tourism": "guest_house",
+"addr:city": "Ain Ettalh"
+}
+},
+{
+"osm": "node/4874480721",
+"lat": 18.0767794,
+"lon": -15.9513221,
+"tags": {
+"name": "Ahmad Sidiya أحمد سيدية",
+"name:en": "Ahmad Sidiya",
+"name:ar": "أحمد سيدية",
+"tourism": "guest_house",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "node/4936194521",
+"lat": 18.1050824,
+"lon": -16.0012377,
+"tags": {
+"name": "Dar Nafis دار نفيس",
+"name:ar": "دار نفيس",
+"tourism": "guest_house",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "node/4972892157",
+"lat": 16.6227548,
+"lon": -11.402257,
+"tags": {
+"name": "Hôtel Kiffa فندق كيفة",
+"name:ar": "فندق كيفة",
+"tourism": "hotel",
+"addr:city": "Kiffa كيفة"
+}
+},
+{
+"osm": "node/4972894867",
+"lat": 20.0214986,
+"lon": -13.0561845,
+"tags": {
+"name": "L'Auberge des Sables",
+"name:ar": "منزلنا",
+"tourism": "hotel",
+"addr:city": "Aoujeft اوجفت"
+}
+},
+{
+"osm": "node/4974212742",
+"lat": 16.9205212,
+"lon": -15.6629026,
+"tags": {
+"name": "Résidence Mederdra إقامة المذرذرة",
+"name:ar": "إقامة المذرذرة",
+"tourism": "hotel",
+"addr:city": "Mederdra المذرذرة"
+}
+},
+{
+"osm": "node/5008485201",
+"lat": 16.6611846,
+"lon": -9.6170625,
+"tags": {
+"name": "Hôtel Aïoun فندق العيون",
+"name:ar": "فندق العيون",
+"tourism": "hotel",
+"addr:city": "Aïoun العيون"
+}
+},
+{
+"osm": "node/5009848421",
+"lat": 17.2970261,
+"lon": -7.0226945,
+"tags": {
+"name": "Dar Hakem دار الحاكم",
+"name:ar": "دار الحاكم",
+"tourism": "hotel",
+"addr:city": "Oualata ولاتة"
+}
+},
+{
+"osm": "node/5010141533",
+"lat": 15.168463,
+"lon": -12.1910696,
+"tags": {
+"name": "Auberge Dar El Khatter نزل دار الخاطر",
+"name:ar": "نزل دار الخاطر",
+"tourism": "hostel",
+"addr:city": "Sélibabi سيليبابي"
+}
+},
+{
+"osm": "node/5010163241",
+"lat": 16.8263163,
+"lon": -11.8249677,
+"tags": {
+"name": "Hotel Le Palais فندق كرو",
+"name:en": "Hotel Le Palais",
+"name:ar": "فندق كرو",
+"tourism": "hotel",
+"addr:city": "Guérou كرو"
+}
+},
+{
+"osm": "node/5012958723",
+"lat": 18.1252609,
+"lon": -15.9882771,
+"tags": {
+"name:en": "abdallah bah",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5012978821",
+"lat": 18.1000453,
+"lon": -15.9698819,
+"tags": {
+"name:en": "mouni tijani",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5012978921",
+"lat": 18.1002509,
+"lon": -15.9695312,
+"tags": {
+"name:en": "mouni tijani",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5013086083",
+"lat": 16.6630431,
+"lon": -9.5975683,
+"tags": {
+"name": "Nezaha Hotel نزل نهازا",
+"name:en": "Nezaha",
+"name:ar": "نزل نهازا",
+"tourism": "hostel",
+"addr:city": "Aïoun العيون"
+}
+},
+{
+"osm": "node/5016494432",
+"lat": 20.9351003,
+"lon": -17.0399078,
+"tags": {
+"name": "Dar Ahl Lekhdim دار أهل لخديم",
+"name:en": "Dar Ahl Lekhdim",
+"name:ar": "دار أهل لخديم",
+"tourism": "guest_house",
+"phone": "+22246448718",
+"addr:street": "Route nationale n° 2 الطريق الوطنية رقم",
+"addr:city": "Nouadhibou نواذيبو"
+}
+},
+{
+"osm": "node/5016500722",
+"lat": 20.9394978,
+"lon": -17.0323988,
+"tags": {
+"name": "Moktar Dah منزل مختار داه عليوة",
+"name:ar": "منزل مختار داه عليوة",
+"tourism": "guest_house",
+"phone": "+22222056405",
+"addr:city": "Nouadhibou نواذيبو"
+}
+},
+{
+"osm": "node/5016512124",
+"lat": 20.9363679,
+"lon": -17.0458376,
+"tags": {
+"name": "Dar Ehel Tayeb دار أهل الطيب",
+"name:ar": "دار أهل الطيب",
+"tourism": "guest_house",
+"addr:city": "Nouadhibou نواذيبو"
+}
+},
+{
+"osm": "node/5016512125",
+"lat": 20.9374325,
+"lon": -17.0429041,
+"tags": {
+"name": "Dar Ehel Baban دار أهل ببان",
+"name:ar": "دار أهل ببان",
+"tourism": "guest_house",
+"phone": "+22222099607",
+"addr:city": "Nouadhibou نواذيبو"
+}
+},
+{
+"osm": "node/5016831493",
+"lat": 16.2401003,
+"lon": -8.1829726,
+"tags": {
+"name": "Hôtel Raha فندق راحة",
+"name:ar": "فندق راحة",
+"tourism": "hotel",
+"addr:city": "Timbedra تمبدغة"
+}
+},
+{
+"osm": "node/5018653227",
+"lat": 17.5694795,
+"lon": -15.0441473,
+"tags": {
+"name": "Ehel Bab Noubaghiya أهل باب النباغية",
+"name:ar": "أهل باب النباغية",
+"tourism": "guest_house",
+"addr:city": "Noubaghiya النباغية"
+}
+},
+{
+"osm": "node/5023757721",
+"lat": 18.1099496,
+"lon": -15.9982363,
+"tags": {
+"name:en": "beddi keiri",
+"tourism": "guest_house",
+"phone": "36599928",
+"addr:housenumber": "229"
+}
+},
+{
+"osm": "node/5027571447",
+"lat": 20.4573384,
+"lon": -12.3588432,
+"tags": {
+"name": "Lodge du Maure Bleu لودج مور الأزرق",
+"name:en": "Lodge du Maure Bleu",
+"name:ar": "لودج مور الأزرق",
+"tourism": "hotel",
+"addr:city": "Chinguetti شنقيط"
+}
+},
+{
+"osm": "node/5027571448",
+"lat": 20.4611339,
+"lon": -12.3675634,
+"tags": {
+"name": "Hôtel Fleur d'Epée نزل الوردة السيوف",
+"name:ar": "نزل الوردة السيوف",
+"tourism": "hostel",
+"addr:city": "Chinguetti شنقيط"
+}
+},
+{
+"osm": "node/5032585721",
+"lat": 18.0957535,
+"lon": -15.9859331,
+"tags": {
+"name:en": "ehl mahmoudi",
+"tourism": "guest_house",
+"phone": "33296747"
+}
+},
+{
+"osm": "node/5051520622",
+"lat": 18.0979053,
+"lon": -16.0080921,
+"tags": {
+"name:en": "dar cheikh ah bd mhmd",
+"tourism": "guest_house",
+"phone": "36629001"
+}
+},
+{
+"osm": "node/5062038122",
+"lat": 18.116348,
+"lon": -15.9714338,
+"tags": {
+"name:en": "ehl seyid bah",
+"tourism": "guest_house",
+"phone": "+22231441107"
+}
+},
+{
+"osm": "node/5084301622",
+"lat": 18.1044783,
+"lon": -15.9883275,
+"tags": {
+"name:en": "ehl sidi yaaraf",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5084318121",
+"lat": 18.0921138,
+"lon": -15.9876124,
+"tags": {
+"name:en": "med vall ahmed",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5108309522",
+"lat": 18.1334996,
+"lon": -15.9425984,
+"tags": {
+"name:en": "beddi ould cheikhany",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5144881921",
+"lat": 18.0673366,
+"lon": -15.9581764,
+"tags": {
+"name": "Ehel Agherbat أهل اغرباط",
+"name:ar": "أهل اغرباط",
+"tourism": "guest_house",
+"addr:city": "Nouakchott"
+}
+},
+{
+"osm": "node/5179188634",
+"lat": 18.1406009,
+"lon": -15.9357777,
+"tags": {
+"name": "Maison Ehel Tajdine منزل أهل تجدين",
+"name:ar": "منزل أهل تجدين",
+"tourism": "motel",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "node/5186347822",
+"lat": 18.1211529,
+"lon": -15.9496505,
+"tags": {
+"name": "Dar ehel selack",
+"name:ar": "Dar ehel selack",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5195747927",
+"lat": 18.13587,
+"lon": -15.944116,
+"tags": {
+"name": "Ehel Souleymane Emoud أهل سليمان عماد",
+"name:ar": "أهل سليمان عماد",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5224895623",
+"lat": 18.133054,
+"lon": -15.943461,
+"tags": {
+"name:en": "MohamedGhaddour",
+"tourism": "guest_house",
+"addr:street": "طريق صكوك",
+"addr:housenumber": "0004"
+}
+},
+{
+"osm": "node/5322150721",
+"lat": 18.1002999,
+"lon": -16.0067126,
+"tags": {
+"name:en": "dar ch Ayah Ghaddour",
+"tourism": "guest_house",
+"phone": "26771371",
+"addr:housenumber": "00086"
+}
+},
+{
+"osm": "node/5338033944",
+"lat": 21.2754808,
+"lon": -16.5287563,
+"tags": {
+"name": "El Ezze Raha نزل الراحة",
+"name:en": "El Ezze Raha",
+"name:ar": "نزل الراحة",
+"tourism": "motel",
+"addr:city": "Boulenouar بو انوار"
+}
+},
+{
+"osm": "node/5338034323",
+"lat": 18.1200979,
+"lon": -16.0004993,
+"tags": {
+"name": "El Kheir",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5394124121",
+"lat": 18.1033874,
+"lon": -15.9880908,
+"tags": {
+"name": "ARM TEGH SARL سكن عمال",
+"name:ar": "سكن عمال",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/5441212801",
+"lat": 16.5081875,
+"lon": -15.8031525,
+"tags": {
+"name": "Residence du Centre نزل صانتر روصو",
+"name:ar": "نزل صانتر روصو",
+"tourism": "hotel",
+"addr:city": "Rosso روصو"
+}
+},
+{
+"osm": "node/5441212806",
+"lat": 16.512389,
+"lon": -15.8048086,
+"tags": {
+"name": "Hotel Mauritour فندق موريتور",
+"name:ar": "فندق موريتور",
+"tourism": "hotel",
+"addr:city": "Rosso روصو"
+}
+},
+{
+"osm": "node/5441212807",
+"lat": 16.5163983,
+"lon": -15.8025794,
+"tags": {
+"name": "Hôtel Bowbe فندق بووبي",
+"name:ar": "فندق بووبي",
+"tourism": "hotel",
+"addr:city": "Rosso روصو"
+}
+},
+{
+"osm": "node/5503041423",
+"lat": 18.1198546,
+"lon": -15.9538968,
+"tags": {
+"name:en": "Ehl Abdallahi Mbeirick",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5514311847",
+"lat": 20.92559,
+"lon": -17.0403253,
+"tags": {
+"name": "Hotel Prestige فندق برستيج",
+"name:en": "Hotel Prestige",
+"name:ar": "فندق برستيج",
+"tourism": "hotel",
+"addr:city": "Nouadhibou نواذيبو"
+}
+},
+{
+"osm": "node/5537879186",
+"lat": 18.1176718,
+"lon": -16.0024273,
+"tags": {
+"name": "CasaHouse",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5548745921",
+"lat": 20.9404676,
+"lon": -17.0335248,
+"tags": {
+"name": "Hotel El-Medina فندق المدينة",
+"name:en": "Hotel El-Medina",
+"name:ar": "فندق المدينة",
+"tourism": "hotel",
+"addr:city": "Nouadhibou نواذيبو"
+}
+},
+{
+"osm": "node/5559281743",
+"lat": 18.0922077,
+"lon": -15.9767582,
+"tags": {
+"name:en": "Maison d'hôtes La Bienvenue",
+"tourism": "hotel",
+"addr:street": "Général Charles de Gaulle",
+"addr:housenumber": "44"
+}
+},
+{
+"osm": "node/5559289324",
+"lat": 18.096597,
+"lon": -15.9803958,
+"tags": {
+"name:en": "Auberge Diaguili",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/5604143522",
+"lat": 18.0842535,
+"lon": -16.0016056,
+"tags": {
+"name:en": "منزل أبو الفتوح الشيخ محمد",
+"tourism": "hostel",
+"addr:street": "شارع جمال عبد الناصر",
+"addr:housenumber": "K32"
+}
+},
+{
+"osm": "node/5765441958",
+"lat": 17.1743632,
+"lon": -15.1973809,
+"tags": {
+"name": "Dar Anna",
+"name:en": "Dar Anna",
+"tourism": "guest_house",
+"addr:city": "Bareina برينة"
+}
+},
+{
+"osm": "node/5765515453",
+"lat": 17.1679015,
+"lon": -15.1968302,
+"tags": {
+"name": "Maison Balla Cheikhani",
+"tourism": "guest_house",
+"addr:city": "Bareina"
+}
+},
+{
+"osm": "node/5858923287",
+"lat": 18.0746094,
+"lon": -15.9542717,
+"tags": {
+"name:en": "Appartement Med Lemine WEDDAD",
+"name:ar": "شقق محمد الامين وداد",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/5970724687",
+"lat": 18.092159,
+"lon": -15.9766887,
+"tags": {
+"name": "Maison des hôtes La Bienvenue",
+"tourism": "hotel",
+"phone": "0022247599850",
+"addr:street": "Général Charles de Gaulle",
+"addr:housenumber": "+22248526116"
+}
+},
+{
+"osm": "node/6023694642",
+"lat": 16.1532016,
+"lon": -13.5047392,
+"tags": {
+"name": "Auberge Fatama نزل فاطمة",
+"name:ar": "نزل فاطمة",
+"tourism": "hostel",
+"phone": "+222 43 43 08 64",
+"addr:city": "Kaédi كيهيدي"
+}
+},
+{
+"osm": "node/6069211386",
+"lat": 17.0915492,
+"lon": -15.0641967,
+"tags": {
+"name:en": "Ligweyssi",
+"name:ar": "لگويسي",
+"tourism": "guest_house",
+"addr:street": "طريق بوتلميت روصو",
+"addr:housenumber": "001"
+}
+},
+{
+"osm": "node/6150972986",
+"lat": 25.2297516,
+"lon": -11.5765952,
+"tags": {
+"name": "Tirris نزل تيرس",
+"name:en": "Motel Tirris",
+"name:ar": "نزل تيرس",
+"tourism": "motel",
+"addr:city": "Bir Moghreïn بئر أم قرين"
+}
+},
+{
+"osm": "node/6159141388",
+"lat": 25.6308709,
+"lon": -11.2183055,
+"tags": {
+"name:en": "Beir Mariem",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/6159183887",
+"lat": 24.2917696,
+"lon": -11.8823145,
+"tags": {
+"name": "Rich Enajim ريش اناجيم",
+"name:en": "Rich Enajim",
+"name:ar": "ريش اناجيم",
+"tourism": "motel"
+}
+},
+{
+"osm": "node/6228054617",
+"lat": 18.0933754,
+"lon": -16.0117734,
+"tags": {
+"name": "Talamidi تلاميذي",
+"name:ar": "تلاميذي",
+"tourism": "guest_house",
+"addr:city": "Nouakchott"
+}
+},
+{
+"osm": "node/6232666488",
+"lat": 20.92739,
+"lon": -11.6279872,
+"tags": {
+"name": "Auberge Agoueidir",
+"name:en": "Auberge Agoueidir",
+"tourism": "hotel",
+"addr:city": "Ouadane"
+}
+},
+{
+"osm": "node/6237978385",
+"lat": 20.4638783,
+"lon": -12.3646402,
+"tags": {
+"name": "La Rose de Sables",
+"tourism": "hostel",
+"phone": "+222 45400148"
+}
+},
+{
+"osm": "node/6255736786",
+"lat": 15.8654605,
+"lon": -5.9546963,
+"tags": {
+"name:en": "UNHCR",
+"tourism": "guest_house",
+"addr:street": "باسكنو-مبرا"
+}
+},
+{
+"osm": "node/6275506885",
+"lat": 18.1091227,
+"lon": -15.9742186,
+"tags": {
+"name": "Hôtel Raha Dune",
+"name:en": "Hotel Dune",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6327028785",
+"lat": 18.065545,
+"lon": -15.938339,
+"tags": {
+"name": "دار سدين التيجاني",
+"name:ar": "دار سدين التيجاني",
+"tourism": "hostel",
+"phone": "49656958"
+}
+},
+{
+"osm": "node/6373806387",
+"lat": 17.5494169,
+"lon": -14.7033716,
+"tags": {
+"name": "Ehl Baba",
+"name:en": "Ehl Baba",
+"name:ar": "أهل باب",
+"tourism": "guest_house",
+"addr:housenumber": "46330332"
+}
+},
+{
+"osm": "node/6530427918",
+"lat": 20.151448,
+"lon": -15.965962,
+"tags": {
+"name": "Hotel D'Or",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/6657384285",
+"lat": 16.9467937,
+"lon": -15.6406391,
+"tags": {
+"name:en": "El-Mahrad",
+"name:ar": "El-Mahrad المحرد",
+"tourism": "guest_house",
+"addr:street": "Route Rosso - Boutilimit الطريق بوتلميت - روسو"
+}
+},
+{
+"osm": "node/6732396085",
+"lat": 18.1405027,
+"lon": -15.9361101,
+"tags": {
+"name:en": "Ahmed Salem haiba",
+"tourism": "guest_house",
+"addr:street": "عين الطلح"
+}
+},
+{
+"osm": "node/6790307385",
+"lat": 18.1411082,
+"lon": -15.9453495,
+"tags": {
+"name:en": "Dar ehel lahah",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/6822104709",
+"lat": 20.9106054,
+"lon": -17.054149,
+"tags": {
+"name": "Auberge Sahara",
+"name:ar": "نزل الصحراء",
+"tourism": "hostel",
+"addr:city": "نواذيبو"
+}
+},
+{
+"osm": "node/6924746185",
+"lat": 20.9287802,
+"lon": -11.6349747,
+"tags": {
+"name": "Auberge Boulel",
+"name:en": "Auberge Boulel chez Fatimetou",
+"tourism": "guest_house",
+"addr:city": "Ouadane"
+}
+},
+{
+"osm": "node/7080034692",
+"lat": 19.5875946,
+"lon": -14.5962122,
+"tags": {
+"name:en": "Auberge Meymouna",
+"tourism": "hostel",
+"addr:street": "طريق أكجوجت"
+}
+},
+{
+"osm": "node/7086410487",
+"lat": 20.9382416,
+"lon": -17.0346639,
+"tags": {
+"name:en": "Hotel valencia",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7126730685",
+"lat": 18.1138077,
+"lon": -15.9226919,
+"tags": {
+"name:en": "Keur mouride",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/7156633085",
+"lat": 18.1027448,
+"lon": -15.9941048,
+"tags": {
+"name:en": "Hostel Le Triskell - Auberge",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/7215643485",
+"lat": 17.1753201,
+"lon": -16.0486635,
+"tags": {
+"name": "Royal Wings رويال ونقز",
+"name:en": "Royal Wings",
+"name:ar": "رويال ونقز",
+"tourism": "hotel",
+"addr:street": "طريق روصو السريع",
+"addr:city": "Tiguent تكنت"
+}
+},
+{
+"osm": "node/7281913285",
+"lat": 20.8216886,
+"lon": -16.1443959,
+"tags": {
+"name": "Auberge des Nomades",
+"name:en": "Auberge des Nomades",
+"name:ar": "شلخت - محل ومطعم وغرف",
+"tourism": "guest_house",
+"addr:street": "Route nationale 2 الطريق الوطني رقم",
+"addr:city": "Chelkha Ras El-imane شلخت الإيمان"
+}
+},
+{
+"osm": "node/7429065352",
+"lat": 20.252956,
+"lon": -13.0884062,
+"tags": {
+"name": "Auberge Sahara a Terjit",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/7429101554",
+"lat": 20.4608892,
+"lon": -12.3645718,
+"tags": {
+"name": "Auberge des Caravanes",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/7429110114",
+"lat": 18.1129333,
+"lon": -15.9760013,
+"tags": {
+"name:en": "Guesthouse Ziena",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/7429110115",
+"lat": 18.1033962,
+"lon": -15.9964384,
+"tags": {
+"name": "Auberge Samiraa",
+"name:ar": "نزل سميرة",
+"tourism": "hostel",
+"addr:city": "نواكشوط"
+}
+},
+{
+"osm": "node/7429110116",
+"lat": 18.100027,
+"lon": -15.9748547,
+"tags": {
+"name": "Hôtel Tfeila",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/7527327723",
+"lat": 15.6865517,
+"lon": -9.3298878,
+"tags": {
+"name": "Sambi",
+"name:ar": "سامبي",
+"tourism": "hostel",
+"phone": "+223 82 34 55 21"
+}
+},
+{
+"osm": "node/7637989585",
+"lat": 16.654342,
+"lon": -14.9556446,
+"tags": {
+"name": "La Cour du Fleuve",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8017631735",
+"lat": 20.9784486,
+"lon": -17.0253232,
+"tags": {
+"name:en": "My house",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/8194733017",
+"lat": 18.1423517,
+"lon": -15.9341125,
+"tags": {
+"name:en": "Yahia Baiba",
+"name:ar": "يحي بيب",
+"tourism": "guest_house",
+"addr:street": "عين الطلح"
+}
+},
+{
+"osm": "node/8222341828",
+"lat": 16.7287154,
+"lon": -14.1380415,
+"tags": {
+"name:en": "Ehleddllahi",
+"name:ar": "أهل الداللاهي",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/8392849517",
+"lat": 18.5507214,
+"lon": -11.4313351,
+"tags": {
+"name:en": "Auberge",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/8591252217",
+"lat": 18.4497648,
+"lon": -12.0512095,
+"tags": {
+"name:en": "Ed Dendane",
+"name:ar": "الدندان",
+"tourism": "guest_house",
+"website": "http://aabdaraehmaen@yahoo.com",
+"phone": "26806650",
+"addr:street": "18.450033,-12.049961",
+"addr:housenumber": "26806650"
+}
+},
+{
+"osm": "node/8591252219",
+"lat": 18.1244182,
+"lon": -15.9191202,
+"tags": {
+"name:en": "أهل محمد الخضير عبود",
+"name:ar": "أهل محمد الخضير عبود",
+"tourism": "guest_house",
+"website": "http://aabdaraehmaen@yahoo.com",
+"phone": "26806650",
+"addr:street": "بنشاب",
+"addr:housenumber": "49482650"
+}
+},
+{
+"osm": "node/8591252317",
+"lat": 18.4493019,
+"lon": -12.0510774,
+"tags": {
+"name:en": "اهل عبد الله اتلاميد",
+"name:ar": "اهل عبد الله اتلاميد",
+"tourism": "guest_house",
+"website": "http://abdaraehmaen72@gmail.com",
+"addr:street": "الدندان في ولاية تكانت",
+"addr:housenumber": "44174176"
+}
+},
+{
+"osm": "node/8628774982",
+"lat": 18.0471441,
+"lon": -15.9456763,
+"tags": {
+"name": "Strada artelor",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/8628774984",
+"lat": 18.0488094,
+"lon": -15.9423503,
+"tags": {
+"name": "ehle cheikh lwely emeynne",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/8628774985",
+"lat": 18.0496114,
+"lon": -15.9438577,
+"tags": {
+"name": "Med el mamoune",
+"tourism": "hostel"
+}
+},
+{
+"osm": "node/8656916821",
+"lat": 16.5238657,
+"lon": -15.5085759,
+"tags": {
+"name": "Fort de Dagana",
+"tourism": "hotel",
+"phone": "+221339631363"
+}
+},
+{
+"osm": "node/8665142118",
+"lat": 25.4428768,
+"lon": -10.9781153,
+"tags": {
+"name": "Maflek Salah مفلك الصلاح",
+"name:en": "مفلك الصلاح",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/8696420175",
+"lat": 18.1230409,
+"lon": -16.0020885,
+"tags": {
+"name": "Luna",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8699687809",
+"lat": 18.1076269,
+"lon": -15.9732132,
+"tags": {
+"name": "Hôtel Restaurant Terrasse",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8701721834",
+"lat": 18.1074191,
+"lon": -15.9867731,
+"tags": {
+"name": "Sunset Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/8874524217",
+"lat": 18.1120354,
+"lon": -15.9807021,
+"tags": {
+"name:en": "منزل الولي ولد محمودا",
+"name:ar": "منزل الولي ولد محمودا",
+"tourism": "guest_house",
+"addr:street": "Gleiguem Ould Habiboullah"
+}
+},
+{
+"osm": "node/8984899217",
+"lat": 20.6931989,
+"lon": -13.0131708,
+"tags": {
+"name": "ELY Yslem bkheyr",
+"name:en": "ELY bkheyr",
+"name:ar": "أعلي بخير",
+"tourism": "guest_house"
+}
+},
+{
+"osm": "node/8998076920",
+"lat": 18.0991744,
+"lon": -15.9709542,
+"tags": {
+"name": "Hôtel The Best Semiramis",
+"tourism": "hotel",
+"stars": "4",
+"website": "https://thebestsemiramishotel.com/",
+"addr:street": "ILOT C ZRC",
+"addr:housenumber": "470",
+"addr:city": "Nouakchott"
+}
+},
+{
+"osm": "node/9137845418",
+"lat": 16.150432,
+"lon": -13.512886,
+"tags": {
+"name:en": "Maison",
+"tourism": "guest_house",
+"phone": "20204106"
+}
+},
+{
+"osm": "node/9237868891",
+"lat": 15.1740799,
+"lon": -12.1893937,
+"tags": {
+"name": "Hotel Wagadu",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9568970150",
+"lat": 20.5702724,
+"lon": -13.1128191,
+"tags": {
+"name": "Camping et Auberge Du Puigaudeau et Aziza",
+"tourism": "hotel",
+"website": "https://auberge-puigaudeau-aziza.dromy.co/",
+"phone": "+22246454916",
+"addr:city": "Azougui"
+}
+},
+{
+"osm": "node/9670658519",
+"lat": 20.173402,
+"lon": -15.9741871,
+"tags": {
+"name": "Hotel Iwik",
+"tourism": "hotel"
+}
+},
+{
+"osm": "node/9793054917",
+"lat": 20.9431336,
+"lon": -17.0328233,
+"tags": {
+"name:en": "Hotel Besma",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1096505070",
+"lat": 20.9395281,
+"lon": -17.0311762,
+"tags": {
+"name": "Hôtel Millennium فندق ميلينيوم",
+"name:ar": "فندق ميلينيوم",
+"tourism": "hotel",
+"phone": "0022242008686",
+"addr:street": "Rue de la plage Raha شارع شاطئ الراحة"
+}
+},
+{
+"osm": "way/1147958338",
+"lat": 16.6120046,
+"lon": -7.281782,
+"tags": {
+"name": "Saada السعادة",
+"name:en": "Al Saada",
+"name:ar": "السعادة",
+"tourism": "hotel",
+"phone": "+222 22 91 02 02",
+"addr:street": "Ancien amphithéâtre المدرج القديم",
+"addr:city": "Néma النعمة"
+}
+},
+{
+"osm": "way/1224195620",
+"lat": 19.7518904,
+"lon": -14.3709996,
+"tags": {
+"name": "Auberge Galaxy",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1224384644",
+"lat": 21.017195,
+"lon": -17.0035836,
+"tags": {
+"name": "Villa Maguela",
+"tourism": "guest_house",
+"phone": "+222 41565490"
+}
+},
+{
+"osm": "way/1329323246",
+"lat": 20.9255637,
+"lon": -11.6256777,
+"tags": {
+"name": "Auberge El Ghalawiya",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1512578801",
+"lat": 18.0901,
+"lon": -16.0076036,
+"tags": {
+"name": "Hôtel Dianel فندق ديانيل",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/1593606359",
+"lat": 20.2584173,
+"lon": -13.0963629,
+"tags": {
+"name": "L'Auberge Caravane du Désert",
+"tourism": "guest_house",
+"contact:phone": "+222 44 30 45 11"
+}
+},
+{
+"osm": "way/224231299",
+"lat": 20.5617553,
+"lon": -13.1052898,
+"tags": {
+"name": "Auberge Oued Illij",
+"name:ar": "نزل",
+"tourism": "hostel",
+"addr:city": "Azougui آزوكي"
+}
+},
+{
+"osm": "way/227409819",
+"lat": 17.5594013,
+"lon": -14.6829494,
+"tags": {
+"name": "Complexe touristique de Boutilimit",
+"name:ar": "فندق بوتلميت",
+"tourism": "hotel",
+"addr:city": "Boutilimit بوتلميت"
+}
+},
+{
+"osm": "way/227413646",
+"lat": 18.0882041,
+"lon": -15.9784892,
+"tags": {
+"name": "AL AMANE",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/227413647",
+"lat": 18.0883141,
+"lon": -15.9788175,
+"tags": {
+"name": "PARK",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/228762884",
+"lat": 18.1118887,
+"lon": -16.024625,
+"tags": {
+"name": "Auberge Terjit نزل ترجيت",
+"name:ar": "نزل ترجيت",
+"tourism": "hostel"
+}
+},
+{
+"osm": "way/228767551",
+"lat": 18.0891669,
+"lon": -15.9782568,
+"tags": {
+"name": "Auberge Nomade",
+"tourism": "hostel"
+}
+},
+{
+"osm": "way/228768022",
+"lat": 18.0887023,
+"lon": -15.9768812,
+"tags": {
+"name": "Hôtel Houda",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/228768025",
+"lat": 18.0883709,
+"lon": -15.9770169,
+"tags": {
+"name": "Chinguity Hôtel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/228842063",
+"lat": 18.0935571,
+"lon": -15.9786516,
+"tags": {
+"name": "Jardins d'Afrique حدائق أفريقيا",
+"name:ar": "حدائق أفريقيا",
+"tourism": "hostel",
+"addr:city": "نواكشوط"
+}
+},
+{
+"osm": "way/228898756",
+"lat": 18.0972514,
+"lon": -15.984633,
+"tags": {
+"name": "Monotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/229118382",
+"lat": 18.1003148,
+"lon": -15.9942354,
+"tags": {
+"name": "Hôtel Iman فندق إيمان",
+"name:ar": "فندق إيمان",
+"tourism": "hotel",
+"addr:city": "نواكشوط"
+}
+},
+{
+"osm": "way/229600280",
+"lat": 18.1007773,
+"lon": -15.9941616,
+"tags": {
+"name": "Annexe Iman الملحق إيمان",
+"name:ar": "الملحق إيمان",
+"tourism": "hotel",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "way/230864446",
+"lat": 18.1022758,
+"lon": -15.9737415,
+"tags": {
+"name": "Hotel Wissal وصال",
+"name:en": "Hotel Wissal",
+"name:ar": "وصال",
+"tourism": "hotel",
+"addr:city": "نواكشوط"
+}
+},
+{
+"osm": "way/231170534",
+"lat": 18.0855911,
+"lon": -15.9693886,
+"tags": {
+"name": "Projet Hôtel مشروع فندق",
+"name:ar": "مشروع فندق",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/231773963",
+"lat": 18.0933258,
+"lon": -15.9774158,
+"tags": {
+"name": "MENATA",
+"tourism": "hostel"
+}
+},
+{
+"osm": "way/231775155",
+"lat": 18.0995975,
+"lon": -15.9750158,
+"tags": {
+"name": "BIMO بيمو",
+"name:en": "BIMO",
+"name:ar": "بيمو",
+"tourism": "hotel",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "way/232197900",
+"lat": 20.8507328,
+"lon": -17.0327857,
+"tags": {
+"name": "فندق أواسين",
+"name:ar": "فندق أواسين",
+"tourism": "hotel",
+"addr:city": "كانصادو"
+}
+},
+{
+"osm": "way/232497130",
+"lat": 18.1034499,
+"lon": -15.9811275,
+"tags": {
+"name": "Atlantic Hôtel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/233910890",
+"lat": 18.0997832,
+"lon": -15.971831,
+"tags": {
+"name": "Khater خاطر",
+"name:en": "Khater",
+"name:ar": "خاطر",
+"tourism": "hotel",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "way/236406871",
+"lat": 18.1046645,
+"lon": -15.9749498,
+"tags": {
+"name": "Mouna منى",
+"name:en": "Mouna",
+"name:ar": "منى",
+"tourism": "hotel",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "way/236406874",
+"lat": 18.1051323,
+"lon": -15.9802071,
+"tags": {
+"name": "Le Royal Nouakchott",
+"name:ar": "فندق",
+"tourism": "hotel",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "way/236407330",
+"lat": 18.0843831,
+"lon": -15.9773687,
+"tags": {
+"name": "Hôtel Adrar فندق أدرار",
+"name:ar": "فندق أدرار",
+"tourism": "hotel",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "way/238513553",
+"lat": 18.1043892,
+"lon": -15.9968065,
+"tags": {
+"name": "Aweker أويكر",
+"name:en": "Aweker",
+"name:ar": "أويكر",
+"tourism": "hotel",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "way/243711488",
+"lat": 17.9912658,
+"lon": -16.021456,
+"tags": {
+"name": "Afcons accomodation Mauritania",
+"tourism": "hostel"
+}
+},
+{
+"osm": "way/325992733",
+"lat": 18.1039336,
+"lon": -15.9986552,
+"tags": {
+"name": "Emira عميرة",
+"name:ar": "عميرة",
+"tourism": "hotel",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "way/325992734",
+"lat": 18.1026987,
+"lon": -15.9970405,
+"tags": {
+"name": "Auberge Sahara حانة الصحراء",
+"name:ar": "حانة الصحراء",
+"tourism": "hotel",
+"addr:city": "نواكشوط"
+}
+},
+{
+"osm": "way/332249722",
+"lat": 18.1001776,
+"lon": -15.9745192,
+"tags": {
+"name": "Hotel Halima",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/446835340",
+"lat": 16.6489875,
+"lon": -14.955466,
+"tags": {
+"name": "Chez Omar Kane",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/447760133",
+"lat": 16.5080405,
+"lon": -15.8022687,
+"tags": {
+"name": "Hôtel de Ville قاعة المدينة",
+"name:ar": "قاعة المدينة",
+"tourism": "hotel",
+"addr:city": "Rosso روصو"
+}
+},
+{
+"osm": "way/448461098",
+"lat": 18.5528804,
+"lon": -11.4336385,
+"tags": {
+"name": "Auberge la Caravane Du Désert",
+"tourism": "guest_house",
+"addr:city": "Tidjikja تجكجة"
+}
+},
+{
+"osm": "way/449969956",
+"lat": 18.0930525,
+"lon": -15.9878426,
+"tags": {
+"name": "Le K الكاف",
+"name:ar": "الكاف",
+"tourism": "hotel",
+"addr:city": "Nouakchott نواكشوط"
+}
+},
+{
+"osm": "way/455470672",
+"lat": 16.6089339,
+"lon": -11.398115,
+"tags": {
+"name": "Hôtel Ahd Gueye فندق العهد غويي",
+"name:ar": "فندق العهد غويي",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/457299015",
+"lat": 20.9275127,
+"lon": -11.6318982,
+"tags": {
+"name": "Hôtel Oumou Maabed",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/458027862",
+"lat": 20.4625916,
+"lon": -12.3666785,
+"tags": {
+"name": "La Gueïla نزل الغيلا",
+"name:en": "La Gueïla",
+"name:ar": "نزل الغيلا",
+"tourism": "hostel",
+"contact:website": "http://www.lagueila.com/",
+"addr:city": "Chinguetti شنقيط"
+}
+},
+{
+"osm": "way/506746475",
+"lat": 16.1504263,
+"lon": -13.5048121,
+"tags": {
+"name": "Hotel Yewti فندق يوتي",
+"name:ar": "فندق يوتي",
+"tourism": "hotel",
+"addr:city": "Kaédi كيهيدي"
+}
+},
+{
+"osm": "way/514650954",
+"lat": 20.4629378,
+"lon": -12.3681748,
+"tags": {
+"name": "Auberge Ouarane نزل واران",
+"name:ar": "نزل واران",
+"tourism": "hostel",
+"addr:city": "Chinguetti شنقيط"
+}
+},
+{
+"osm": "way/523379582",
+"lat": 18.1132593,
+"lon": -15.9793083,
+"tags": {
+"name": "Residence Arc-en-Ciel إقامة القوس القزح",
+"name:ar": "إقامة القوس القزح",
+"tourism": "hotel",
+"addr:city": "نواكشوط"
+}
+},
+{
+"osm": "way/698237803",
+"lat": 16.5091029,
+"lon": -15.7983456,
+"tags": {
+"name": "Hôtel la Case لاكاز",
+"name:ar": "لاكاز",
+"tourism": "hotel",
+"addr:city": "Rosso روصو"
+}
+},
+{
+"osm": "way/698300992",
+"lat": 18.073583,
+"lon": -15.9978164,
+"tags": {
+"name": "Hôtel de Villa de la Commune de Sebkha فندق فيلا بلدية السبخة",
+"name:ar": "فندق فيلا بلدية السبخة",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/794306775",
+"lat": 17.0572664,
+"lon": -13.8983677,
+"tags": {
+"name": "Hotel Oasis Aleg",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/794306776",
+"lat": 16.5409893,
+"lon": -15.8054189,
+"tags": {
+"name": "فندق شيماما",
+"name:ar": "فندق شيماما",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/794306874",
+"lat": 20.9270112,
+"lon": -11.6242041,
+"tags": {
+"name": "Auberge Vasque chez Zaida",
+"tourism": "hostel"
+}
+},
+{
+"osm": "way/794306875",
+"lat": 20.460872,
+"lon": -12.3704158,
+"tags": {
+"name": "Azoueiga Hotel",
+"tourism": "hotel"
+}
+},
+{
+"osm": "way/94938551",
+"lat": 18.0866608,
+"lon": -15.9735151,
+"tags": {
+"name": "Hôtel Marhaba Groupe Azalai فندق مرحبا مجموعة أزالاي",
+"name:ar": "فندق مرحبا مجموعة أزالاي",
+"tourism": "hotel",
+"phone": "36268300"
+}
+},
+{
+"osm": "way/94947803",
+"lat": 18.1005362,
+"lon": -15.9749163,
+"tags": {
+"name": "TFEILA Hôtel",
+"tourism": "hotel"
+}
+}
+]
+}

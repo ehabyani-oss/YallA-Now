@@ -104,7 +104,8 @@
 "lon": 35.4801724,
 "tags": {
 "name": "Hotel Mayflower",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111399768"
 }
 },
 {
@@ -331,7 +332,8 @@
 "stars": "3",
 "contact:website": "http://www.marbletowerhotel.com",
 "contact:phone": "+9611354586",
-"addr:street": "شارع نعمة يافت"
+"addr:street": "شارع نعمة يافت",
+"wikidata": "Q111997427"
 }
 },
 {
@@ -433,7 +435,8 @@
 "name:ar": "أمباسي هوتيل",
 "tourism": "hotel",
 "contact:website": "https://embassyhotellebanon.com/",
-"addr:street": "شارع المقدسي"
+"addr:street": "شارع المقدسي",
+"wikidata": "Q111855786"
 }
 },
 {
@@ -588,7 +591,8 @@
 "tourism": "hostel",
 "contact:website": "http://hostelbeirut.com",
 "addr:street": "شارع 56",
-"addr:city": "الجعيتاوي"
+"addr:city": "الجعيتاوي",
+"wikidata": "Q111126201"
 }
 },
 {
@@ -1005,7 +1009,8 @@
 "tags": {
 "name": "Gems",
 "name:en": "Gems",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111855792"
 }
 },
 {
@@ -1552,7 +1557,8 @@
 "name": "Caesar's Park Hotel",
 "name:en": "Caesar's Park Hotel",
 "tourism": "hotel",
-"contact:phone": "+961747711"
+"contact:phone": "+961747711",
+"wikidata": "Q111997421"
 }
 },
 {
@@ -1878,7 +1884,8 @@
 "name:en": "3 O Nine",
 "name:ar": "ثري أو ناين",
 "tourism": "hotel",
-"addr:city": "Beyrouth"
+"addr:city": "Beyrouth",
+"wikidata": "Q111855783"
 }
 },
 {
@@ -2167,7 +2174,8 @@
 "lon": 35.4863539,
 "tags": {
 "name": "Hamra Urban Gardens",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111126202"
 }
 },
 {
@@ -2223,7 +2231,8 @@
 "tags": {
 "name": "The Diplomat",
 "name:en": "The Diplomat",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111997437"
 }
 },
 {
@@ -2502,7 +2511,8 @@
 "name:en": "The Colony Beirut Hostel",
 "tourism": "hostel",
 "addr:street": "شارع السنغال",
-"addr:housenumber": "77"
+"addr:housenumber": "77",
+"wikidata": "Q111126200"
 }
 },
 {
@@ -2791,7 +2801,8 @@
 "name": "The J Hotel & Spa",
 "name:en": "The J Hotel & Spa",
 "tourism": "hotel",
-"contact:phone": "+9611344626"
+"contact:phone": "+9611344626",
+"wikidata": "Q111997425"
 }
 },
 {
@@ -3202,7 +3213,8 @@
 "contact:website": "https://www.hilton.com/en/hotels/beymphi-hilton-beirut-metropolitan-palace/",
 "contact:phone": "+961 1 496 666",
 "addr:street": "Dimitri El Hayek",
-"addr:city": "بيروت"
+"addr:city": "بيروت",
+"wikidata": "Q6825178"
 }
 },
 {
@@ -3274,7 +3286,9 @@
 "name:en": "Saint Georges Hotel",
 "name:ar": "فندق سان جورج",
 "tourism": "hotel",
-"contact:phone": "+9611370741"
+"contact:phone": "+9611370741",
+"wikidata": "Q12231140",
+"wikimedia_commons": "Category:St. Georges Hotel Beirut"
 }
 },
 {
@@ -3429,7 +3443,8 @@
 "name:en": "Plaza",
 "name:ar": "بلازا",
 "tourism": "hotel",
-"addr:street": "شارع الحمرا"
+"addr:street": "شارع الحمرا",
+"wikidata": "Q111855795"
 }
 },
 {
@@ -3521,7 +3536,8 @@
 "name:ar": "كراون بلازا",
 "tourism": "hotel",
 "addr:street": "شارع أنطون الجميل",
-"addr:country": "LB"
+"addr:country": "LB",
+"wikidata": "Q5189542"
 }
 },
 {
@@ -3600,7 +3616,8 @@
 "name:en": "Raouche Arjaan",
 "name:ar": "روشة أرجان",
 "tourism": "hotel",
-"addr:city": "بيروت"
+"addr:city": "بيروت",
+"wikidata": "Q111399771"
 }
 },
 {
@@ -3722,7 +3739,8 @@
 "name:en": "Casa D'Or",
 "name:ar": "كازا دور",
 "tourism": "hotel",
-"addr:street": "شارع جان دارك"
+"addr:street": "شارع جان دارك",
+"wikidata": "Q111855787"
 }
 },
 {

@@ -208,7 +208,8 @@
 "tourism": "hotel",
 "stars": "5",
 "website": "https://www.jazhotels.com/hoteldetail/52-egypt-marsa-alam-jaz-grand-marsa",
-"phone": "+20 653750150"
+"phone": "+20 653750150",
+"wikidata": "Q111400680"
 }
 },
 {
@@ -1211,7 +1212,9 @@
 "tags": {
 "name": "New Capry Hotel",
 "tourism": "hotel",
-"phone": "+20 1116669160"
+"phone": "+20 1116669160",
+"wikidata": "Q111569358",
+"wikimedia_commons": "File:New Capry Hotel 01.jpg"
 }
 },
 {
@@ -2271,7 +2274,8 @@
 "lon": 30.5305319,
 "tags": {
 "name": "Jazirat Al Qarn Hostel",
-"tourism": "hostel"
+"tourism": "hostel",
+"image": "https://www.facebook.com/photo/?fbid=1081446280658842&set=a.471014321702044"
 }
 },
 {
@@ -2464,7 +2468,8 @@
 "phone": "+20653750171",
 "addr:street": "Al Qusair - Marsa Allam Rd",
 "addr:housenumber": "67",
-"addr:city": "Marsa Alam"
+"addr:city": "Marsa Alam",
+"wikidata": "Q134103613"
 }
 },
 {
@@ -3507,7 +3512,9 @@
 "stars": "3",
 "website": "https://www.elgouna.com/hotels/turtles-inn",
 "contact:phone": "+20 65 358 0171",
-"addr:city": "El Gouna"
+"addr:city": "El Gouna",
+"wikidata": "Q57656117",
+"wikimedia_commons": "Category:Turtle’s Inn, El Gouna"
 }
 },
 {
@@ -3520,7 +3527,9 @@
 "stars": "3",
 "website": "https://www.elgouna.com/hotels/captains-inn",
 "contact:phone": "+20 65 358 0170",
-"addr:city": "El Gouna"
+"addr:city": "El Gouna",
+"wikidata": "Q57655796",
+"wikimedia_commons": "Category:Captain’s Inn, El Gouna"
 }
 },
 {
@@ -3595,7 +3604,8 @@
 "addr:suburb": "Nazlet El-Semman",
 "addr:city": "Giza",
 "addr:district": "Al Haram",
-"addr:country": "EG"
+"addr:country": "EG",
+"image": "https://whiterabbitpyramids.tech/images/rooftop-night.jpg"
 }
 },
 {
@@ -4137,7 +4147,8 @@
 "tourism": "hotel",
 "stars": "5",
 "website": "https://www.jazhotels.com/hoteldetail/13-egypt-marsa-alam-jaz-solaya",
-"phone": "+20 65 375 0015"
+"phone": "+20 65 375 0015",
+"wikidata": "Q111400677"
 }
 },
 {
@@ -4150,7 +4161,8 @@
 "tourism": "hotel",
 "stars": "5",
 "website": "https://www.jazhotels.com/hoteldetail/11-egypt-marsa-alam-jaz-lamaya-resort",
-"phone": "+20 653750030"
+"phone": "+20 653750030",
+"wikidata": "Q111400679"
 }
 },
 {
@@ -4183,7 +4195,8 @@
 "phone": "+20653750015",
 "addr:street": "El Quseir-Marsa Alam",
 "addr:housenumber": "67",
-"addr:city": "Marsa Alam"
+"addr:city": "Marsa Alam",
+"wikidata": "Q111400678"
 }
 },
 {
@@ -4399,7 +4412,8 @@
 "name": "فندق أناكاتو",
 "name:en": "Anakato Hotel",
 "name:ar": "فندق أناكاتو",
-"tourism": "hotel"
+"tourism": "hotel",
+"image": "https://photos.app.goo.gl/kaouqeA4MPq1N2fy9"
 }
 },
 {
@@ -4459,7 +4473,9 @@
 "name": "Paradise Inn Windsor Palace",
 "tourism": "hotel",
 "website": "https://www.paradiseinnegypt.com/Home/windsor/index.html",
-"phone": "+20 34808700"
+"phone": "+20 34808700",
+"wikidata": "Q12231151",
+"wikimedia_commons": "Category:Windsor Palace Hotel, Alexandria"
 }
 },
 {
@@ -4481,7 +4497,8 @@
 "name": "Marina Lodge at Port Ghalib",
 "name:en": "Marina Lodge",
 "name:ar": "مارينا لودج",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q64027494"
 }
 },
 {
@@ -4557,7 +4574,8 @@
 "name:en": "Cook's Club El Gouna",
 "name:ar": "آرينا إنّ",
 "tourism": "hotel",
-"website": "https://www.cooksclub.com/en/cooks-club-el-gouna-egypt"
+"website": "https://www.cooksclub.com/en/cooks-club-el-gouna-egypt",
+"wikimedia_commons": "File:Cook's Club El Gouna 2026-11-30 cd4ef1f5e6da.jpg"
 }
 },
 {
@@ -4987,7 +5005,9 @@
 "name:en": "Le Metropole",
 "name:ar": "المتروبول",
 "tourism": "hotel",
-"phone": "+201285839731"
+"phone": "+201285839731",
+"wikidata": "Q63985038",
+"wikimedia_commons": "Category:Le Metropole Hotel, Alexandria"
 }
 },
 {
@@ -5043,7 +5063,8 @@
 "addr:street": "Cairo - Borg El Arab Desert Road",
 "addr:housenumber": "10.5 km",
 "addr:city": "Alexandria",
-"addr:country": "EG"
+"addr:country": "EG",
+"wikidata": "Q30308807"
 }
 },
 {
@@ -5068,7 +5089,8 @@
 "tourism": "hotel",
 "website": "https://www.sandrose-hotel-baharia.com/",
 "phone": "(+2) 02 39840872",
-"addr:city": "Bawiti"
+"addr:city": "Bawiti",
+"wikidata": "Q57825490"
 }
 },
 {
@@ -5390,7 +5412,8 @@
 "tags": {
 "name": "Sultan Bey",
 "tourism": "hotel",
-"stars": "4"
+"stars": "4",
+"wikidata": "Q57651724"
 }
 },
 {
@@ -6277,7 +6300,9 @@
 "lon": 28.8894116,
 "tags": {
 "name": "Desert Safari Home",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q57891870",
+"wikimedia_commons": "Category:Desert Safari Home"
 }
 },
 {
@@ -6300,7 +6325,8 @@
 "name": "Club Paradisio",
 "tourism": "hotel",
 "stars": "4",
-"addr:city": "El Gouna"
+"addr:city": "El Gouna",
+"wikidata": "Q57623251"
 }
 },
 {
@@ -6719,7 +6745,8 @@
 "lon": 29.8980989,
 "tags": {
 "name": "Hôtel Normandie",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q110090554"
 }
 },
 {
@@ -6796,7 +6823,8 @@
 "name": "Acropole Hotel",
 "name:en": "Acropole Hotel",
 "name:ar": "فندق أكروبول",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111530503"
 }
 },
 {
@@ -7513,7 +7541,8 @@
 "lon": 29.9166745,
 "tags": {
 "name": "Alexandria Youth Hostel",
-"tourism": "hostel"
+"tourism": "hostel",
+"wikidata": "Q130408282"
 }
 },
 {
@@ -7536,7 +7565,9 @@
 "name:ar": "فندق النصر",
 "tourism": "hotel",
 "website": "https://www.triomphehotel.com/",
-"phone": "+20 34807585"
+"phone": "+20 34807585",
+"wikidata": "Q110285078",
+"wikimedia_commons": "Category:Triomphe Hotel"
 }
 },
 {
@@ -7863,7 +7894,9 @@
 "tags": {
 "name:en": "Ahmed Safari Camp",
 "tourism": "hotel",
-"phone": "+20 (0) 1221179521"
+"phone": "+20 (0) 1221179521",
+"wikidata": "Q57821388",
+"wikimedia_commons": "Category:Ahmed Safari Camp & Hotel"
 }
 },
 {
@@ -8086,7 +8119,8 @@
 "name": "Crillon Hotel",
 "name:en": "Crillon Hotel",
 "name:ar": "فندق كريون",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111530665"
 }
 },
 {
@@ -8307,7 +8341,9 @@
 "lon": 31.2617601,
 "tags": {
 "name": "Le Riad Hotel de Charme",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111857788",
+"wikimedia_commons": "Category:Le Riad Hotel de Charme"
 }
 },
 {
@@ -9011,7 +9047,9 @@
 "phone": "+20 2 2579 9104",
 "addr:street": "شارع محمود بسيوني",
 "addr:housenumber": "26",
-"addr:city": "القاهرة"
+"addr:city": "القاهرة",
+"wikidata": "Q109908700",
+"wikimedia_commons": "Category:Dahab Hostel"
 }
 },
 {
@@ -9923,7 +9961,8 @@
 "name": "Suisse Hotel",
 "tourism": "hotel",
 "addr:street": "شارع محمود بسيوني",
-"addr:housenumber": "26"
+"addr:housenumber": "26",
+"wikidata": "Q110012142"
 }
 },
 {
@@ -9936,7 +9975,8 @@
 "website": "https://hotel-5094.business.site/",
 "phone": "+20 122 589 5745",
 "addr:street": "شارع محمود بسيوني",
-"addr:housenumber": "26"
+"addr:housenumber": "26",
+"wikidata": "Q109910114"
 }
 },
 {
@@ -10062,7 +10102,8 @@
 "name": "فندق دلتا",
 "name:en": "Hotel Delta",
 "name:ar": "فندق دلتا",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111531949"
 }
 },
 {
@@ -10093,7 +10134,9 @@
 "name": "Cherry Maryski",
 "tourism": "hotel",
 "website": "https://cm-alex.com/",
-"phone": "+20-3-4881111"
+"phone": "+20-3-4881111",
+"wikidata": "Q110493429",
+"wikimedia_commons": "Category:Cherry Maryski Hotel"
 }
 },
 {
@@ -10264,7 +10307,8 @@
 "name": "المغربى",
 "name:en": "Al Maghraby Hotel",
 "name:ar": "المغربى",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111523170"
 }
 },
 {
@@ -10278,7 +10322,8 @@
 "addr:housenumber": "21",
 "addr:district": "العطارين",
 "addr:province": "الاسكندرية",
-"addr:country": "EG"
+"addr:country": "EG",
+"wikidata": "Q111522985"
 }
 },
 {
@@ -10294,7 +10339,8 @@
 "addr:housenumber": "44",
 "addr:district": "باب شرق",
 "addr:province": "الاسكندرية",
-"addr:country": "EG"
+"addr:country": "EG",
+"wikidata": "Q111533411"
 }
 },
 {
@@ -10729,7 +10775,9 @@
 "name": "شتيجنبرجر سيسيل الإسكندرية",
 "name:en": "Steigenberger Cecil Alexandria",
 "name:ar": "شتيجنبرجر سيسيل الإسكندرية",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q5056137",
+"wikimedia_commons": "Category:Cecil Hotel (Alexandria)"
 }
 },
 {
@@ -10753,7 +10801,10 @@
 "website": "https://www.hyatt.com/en-US/hotel/egypt/hyatt-regency-cairo-west/hberc",
 "phone": "+20235369500",
 "addr:housenumber": "km 22",
-"addr:city": "Giza Governorate"
+"addr:city": "Giza Governorate",
+"wikidata": "Q111857734",
+"wikimedia_commons": "File:HBERC-P0024-Outdoor-Exterior.jpg",
+"image": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2021/11/15/0206/HBERC-P0024-Outdoor-Exterior.jpg/HBERC-P0024-Outdoor-Exterior.16x9.jpg?imwidth=1920"
 }
 },
 {
@@ -10790,7 +10841,9 @@
 "lon": 33.9490805,
 "tags": {
 "name": "Palm Royale Resort Soma Bay",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q64023430",
+"wikimedia_commons": "Category:Intercontinental Abu Soma Resort"
 }
 },
 {
@@ -11165,7 +11218,8 @@
 "name": "Calimera Blend Paradise Resort",
 "tourism": "hotel",
 "stars": "4",
-"contact:phone": "+20 11 15565708"
+"contact:phone": "+20 11 15565708",
+"image": "Golden 5"
 }
 },
 {
@@ -11281,7 +11335,8 @@
 "phone": "+20-65-3740060",
 "addr:street": "Al Qusair - Marsa Allam Rd",
 "addr:housenumber": "km 97",
-"addr:city": "Marsa Alam"
+"addr:city": "Marsa Alam",
+"wikidata": "Q61885625"
 }
 },
 {
@@ -11300,7 +11355,9 @@
 "tags": {
 "name": "Mountain Camp Ali Khaled",
 "name:en": "Mountain Camp Ali Khaled",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q130315914",
+"wikimedia_commons": "Category:Mountain Camp Ali Khaled"
 }
 },
 {
@@ -11334,7 +11391,9 @@
 "name": "International Hot Spring Hotel",
 "tourism": "hotel",
 "website": "https://www.whitedeserttours.com/",
-"phone": "+20-2-38477283"
+"phone": "+20-2-38477283",
+"wikidata": "Q57820519",
+"wikimedia_commons": "Category:International Hot Spring Hotel"
 }
 },
 {
@@ -11392,7 +11451,9 @@
 "phone": "+ 20235367000",
 "addr:street": "Km 22",
 "addr:housenumber": "Business Park, Building 10, Pyramids Heights",
-"addr:city": "Giza Governorate"
+"addr:city": "Giza Governorate",
+"wikidata": "Q135010449",
+"image": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2024/01/03/0618/CAICT-R0007-Hotel-Entrance.jpg/CAICT-R0007-Hotel-Entrance.16x9.jpg"
 }
 },
 {
@@ -11402,7 +11463,8 @@
 "tags": {
 "name": "Mövenpick Resort & Spa",
 "tourism": "hotel",
-"phone": "+2065 3544501"
+"phone": "+2065 3544501",
+"wikidata": "Q57243653"
 }
 },
 {
@@ -11520,7 +11582,8 @@
 "website": "https://www.hilton.com/en/hotels/caignhi-cairo-grand-nile/",
 "phone": "+20 2 21300700",
 "addr:street": "Nile Corniche",
-"addr:city": "Cairo"
+"addr:city": "Cairo",
+"wikidata": "Q5594835"
 }
 },
 {
@@ -12147,7 +12210,8 @@
 "name": "Titanic Palace",
 "tourism": "hotel",
 "stars": "5",
-"contact:phone": "+20 65 3461220"
+"contact:phone": "+20 65 3461220",
+"wikidata": "Q111400537"
 }
 },
 {
@@ -12177,7 +12241,8 @@
 "tourism": "hotel",
 "stars": "5",
 "contact:phone": "+20 65 3461060",
-"addr:city": "Hurghada"
+"addr:city": "Hurghada",
+"wikidata": "Q111400540"
 }
 },
 {
@@ -12287,7 +12352,8 @@
 "website": "https://www.hilton.com/en/hotels/caihehi-hilton-cairo-heliopolis/",
 "phone": "+20-2-22677730",
 "addr:street": "El-Orouba, Qism El-Nozha,",
-"addr:city": "Cairo"
+"addr:city": "Cairo",
+"wikidata": "Q5430586"
 }
 },
 {
@@ -12603,7 +12669,9 @@
 "tourism": "hotel",
 "addr:street": "Saray El Gezira Street",
 "addr:housenumber": "16",
-"addr:city": "Cairo"
+"addr:city": "Cairo",
+"wikidata": "Q5017782",
+"wikimedia_commons": "Category:Cairo Marriott Hotel"
 }
 },
 {
@@ -12865,7 +12933,8 @@
 "lon": 33.6774348,
 "tags": {
 "name": "Steigenberger Golf Resort",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikimedia_commons": "Category:Steigenberger Golf Resort El Gouna"
 }
 },
 {
@@ -12877,7 +12946,8 @@
 "tourism": "hotel",
 "stars": "4",
 "contact:website": "https://threecorners.com",
-"contact:phone": "+20 12 22431294"
+"contact:phone": "+20 12 22431294",
+"wikimedia_commons": "Category:Three Corners Ocean View Hotel (El Gouna)"
 }
 },
 {
@@ -13106,7 +13176,8 @@
 "lon": 32.887002,
 "tags": {
 "name": "New Cataract Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"image": "https://photos.app.goo.gl/XawBRnbsLnhBEMDS9"
 }
 },
 {
@@ -13312,7 +13383,9 @@
 "name": "النيل",
 "name:en": "The Nile Ritz-Carlton, Cairo",
 "name:ar": "النيل",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q56506795",
+"wikimedia_commons": "Category:Nile Ritz Carlton"
 }
 },
 {
@@ -13753,7 +13826,8 @@
 "tourism": "hotel",
 "website": "https://www.hotels.elgouna.com/ali-pasha-hotel/",
 "addr:street": "Abu Tig Marina",
-"addr:city": "El Gouna"
+"addr:city": "El Gouna",
+"wikidata": "Q57655323"
 }
 },
 {
@@ -13765,7 +13839,8 @@
 "tourism": "hotel",
 "website": "https://www.hotels.elgouna.com/de/mosaique-hotel/",
 "addr:street": "Abu Tig Marina",
-"addr:city": "El Gouna"
+"addr:city": "El Gouna",
+"wikidata": "Q57654536"
 }
 },
 {
@@ -13838,7 +13913,8 @@
 "name": "فندق نفرتاري",
 "name:en": "Hotel Nefertari",
 "name:ar": "فندق نفرتاري",
-"tourism": "hotel"
+"tourism": "hotel",
+"image": "https://photos.app.goo.gl/NdA53R3EpHVaMRoz6"
 }
 },
 {
@@ -14103,7 +14179,8 @@
 "stars": "5",
 "website": "https://www.hilton.com/en/hotels/luxhitw-hilton-luxor-resort-and-spa/",
 "phone": "+20 95 2399999",
-"addr:city": "Luxor"
+"addr:city": "Luxor",
+"wikidata": "Q73621829"
 }
 },
 {
@@ -14288,7 +14365,8 @@
 "tags": {
 "name": "Fanadir Hotel",
 "tourism": "hotel",
-"website": "https://www.elgouna.com/hotels/fanadir-hotel"
+"website": "https://www.elgouna.com/hotels/fanadir-hotel",
+"wikidata": "Q57654071"
 }
 },
 {
@@ -14665,7 +14743,9 @@
 "tourism": "hotel",
 "stars": "5",
 "website": "https://lamaison-bleue.com",
-"contact:phone": "+20 12 83591110"
+"contact:phone": "+20 12 83591110",
+"wikidata": "Q57241344",
+"wikimedia_commons": "Category:La Maison Bleue, El Gouna (27.42250° N, 33.67027° E)"
 }
 },
 {
@@ -14705,7 +14785,8 @@
 "name": "Casa Cook El Gouna",
 "tourism": "hotel",
 "stars": "5",
-"contact:phone": "+20 65 3545163"
+"contact:phone": "+20 65 3545163",
+"wikimedia_commons": "Category:Casa Cook El Gouna"
 }
 },
 {
@@ -14747,7 +14828,8 @@
 "tags": {
 "name": "הנסיכה",
 "name:en": "The Princess",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q55650054"
 }
 },
 {
@@ -14800,7 +14882,9 @@
 "name:ar": "إنتركونتيننتال سميراميس",
 "tourism": "hotel",
 "stars": "5",
-"website": "https://www.ihg.com/intercontinental/hotels/gb/en/cairo/croha/hoteldetail"
+"website": "https://www.ihg.com/intercontinental/hotels/gb/en/cairo/croha/hoteldetail",
+"wikidata": "Q20949716",
+"wikimedia_commons": "Category:Semiramis InterContinental Cairo"
 }
 },
 {
@@ -14933,7 +15017,9 @@
 "addr:housenumber": "19",
 "addr:district": "الازبكيه",
 "addr:province": "القاهرة",
-"addr:country": "EG"
+"addr:country": "EG",
+"wikidata": "Q8024637",
+"wikimedia_commons": "Category:Windsor Hotel, Cairo"
 }
 },
 {
@@ -15037,7 +15123,9 @@
 "lon": 28.864102,
 "tags": {
 "name": "el-Beshmo Lodge",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q57888345",
+"wikimedia_commons": "Category:El Beshmo Lodge"
 }
 },
 {
@@ -15192,7 +15280,8 @@
 "lon": 34.3253906,
 "tags": {
 "name": "Ghazala Beach",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q131311879"
 }
 },
 {
@@ -15333,7 +15422,9 @@
 "tourism": "hotel",
 "website": "https://sofitel.accor.com/en/hotels/1666.html",
 "addr:street": "Abtal El Tahrir",
-"addr:housenumber": "81511"
+"addr:housenumber": "81511",
+"wikidata": "Q1283262",
+"wikimedia_commons": "Category:Old Cataract Hotel"
 }
 },
 {
@@ -15405,7 +15496,8 @@
 "phone": "+20 2 27373737",
 "addr:street": "شارع منتزه الجزيره",
 "addr:housenumber": "3",
-"addr:city": "القاهرة"
+"addr:city": "القاهرة",
+"wikidata": "Q20949285"
 }
 },
 {
@@ -15430,7 +15522,8 @@
 "website": "https://www.hilton.com/en/hotels/caipghi-hilton-pyramids-golf/",
 "phone": "+20-2-21280100",
 "addr:street": "El Wahat Road",
-"addr:city": "6th of October City"
+"addr:city": "6th of October City",
+"wikidata": "Q41300192"
 }
 },
 {
@@ -15549,7 +15642,8 @@
 "lon": 34.3224372,
 "tags": {
 "name": "Ghazala Gardens",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q5555998"
 }
 },
 {
@@ -15567,7 +15661,8 @@
 "lon": 34.3173447,
 "tags": {
 "name": "Sharm Holiday",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111400632"
 }
 },
 {
@@ -16253,7 +16348,8 @@
 "website": "https://www.accorhotels.com/gb/hotel-1815-mercure-hurghada-hotel",
 "phone": "+20 65 3464646",
 "addr:street": "Safaga Road km 12",
-"addr:city": "Hurghada"
+"addr:city": "Hurghada",
+"wikidata": "Q111400525"
 }
 },
 {
@@ -16765,7 +16861,8 @@
 "lon": 33.9900162,
 "tags": {
 "name": "Robinson Club Soma Bay",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q64016780"
 }
 },
 {
@@ -16779,7 +16876,8 @@
 "website": "https://www3.hilton.com/en/hotels/egypt/hilton-taba-resort-and-nelson-village-TBAHITW/index.html?WT.mc_id=zELWAKN0EMEA1HI2DMH3LocalSearch4DGGenericx6TBAHITW",
 "phone": "+20-69-353 0140",
 "addr:street": "Newabaa - Taba Rd",
-"addr:city": "Taba"
+"addr:city": "Taba",
+"wikidata": "Q5764739"
 }
 },
 {
@@ -16912,7 +17010,9 @@
 "website": "https://www3.hilton.com/en/hotels/egypt/hilton-hurghada-plaza-HRGHITW/index.html?WT.mc_id=zELWAKN0EMEA1HI2DMH3LocalSearch4DGGenericx6HRGHITW",
 "phone": "+20 100 168 6120",
 "addr:street": "Gabal El Hareem Street",
-"addr:city": "Hurghada"
+"addr:city": "Hurghada",
+"wikidata": "Q30307361",
+"wikimedia_commons": "Category:Hilton Hurghada Plaza"
 }
 },
 {

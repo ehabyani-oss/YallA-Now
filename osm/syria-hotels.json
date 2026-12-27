@@ -196,7 +196,8 @@
 "name:ar": "فندق شيراتون",
 "tourism": "hotel",
 "stars": "5",
-"phone": "+963113734630"
+"phone": "+963113734630",
+"wikidata": "Q56376864"
 }
 },
 {
@@ -1293,7 +1294,8 @@
 "tourism": "hotel",
 "stars": "5",
 "website": "https://www.almamlouka.com",
-"phone": "+963 11 543 0445;+963 11 543 0446"
+"phone": "+963 11 543 0445;+963 11 543 0446",
+"wikidata": "Q4881466"
 }
 },
 {
@@ -1843,7 +1845,8 @@
 "website": "http://www.bluetowerhotel.com/",
 "phone": "+963 11 3340240",
 "addr:street": "شارع الحمراء",
-"addr:city": "دمشق"
+"addr:city": "دمشق",
+"wikidata": "Q4929960"
 }
 },
 {
@@ -4332,7 +4335,8 @@
 "tourism": "hotel",
 "stars": "5",
 "website": "https://www.golden-mazzeh.com",
-"phone": "+963 11 9663"
+"phone": "+963 11 9663",
+"wikidata": "Q114799303"
 }
 },
 {
@@ -4414,7 +4418,8 @@
 "name": "فندق الشام",
 "name:en": "Cham Palace",
 "name:ar": "فندق الشام",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q12231131"
 }
 },
 {
@@ -4443,7 +4448,8 @@
 "tags": {
 "name": "فـنـدق شيراتون حلب",
 "name:en": "Sheraton Aleppo Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q7494669"
 }
 },
 {
@@ -4506,7 +4512,8 @@
 "name:ar": "فندق بارون",
 "tourism": "hotel",
 "addr:street": "شارع بارون",
-"addr:city": "حلب"
+"addr:city": "حلب",
+"wikidata": "Q3555533"
 }
 },
 {
@@ -4720,7 +4727,8 @@
 "stars": "5",
 "phone": "+963 11 3391000",
 "addr:street": "شارع شكري القوتلي",
-"addr:city": "دمشق"
+"addr:city": "دمشق",
+"wikidata": "Q5475500"
 }
 }
 ]

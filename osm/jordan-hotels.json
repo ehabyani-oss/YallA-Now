@@ -128,7 +128,8 @@
 "website": "https://www.hilton.com/en/hotels/ammhasa-signia-amman/",
 "phone": "+962 6 520 0200",
 "addr:street": "Al-Qadhi Ayyadh Street",
-"addr:city": "Amman"
+"addr:city": "Amman",
+"wikidata": "Q142304883"
 }
 },
 {
@@ -580,7 +581,8 @@
 "name": "Wadi Rum Village Lodge",
 "tourism": "hostel",
 "phone": "+962779347883",
-"addr:city": "Wadi Rum Village"
+"addr:city": "Wadi Rum Village",
+"image": "https://postimg.cc/87K2tDKW"
 }
 },
 {
@@ -1082,7 +1084,8 @@
 "lon": 35.0058197,
 "tags": {
 "name": "Cedar Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111855718"
 }
 },
 {
@@ -1285,7 +1288,8 @@
 "tourism": "hotel",
 "website": "https://oryx-hotel.com/",
 "addr:street": "Al Sharif Shakir Bin Zayd Street",
-"addr:city": "Aqaba"
+"addr:city": "Aqaba",
+"wikidata": "Q111399730"
 }
 },
 {
@@ -1344,7 +1348,8 @@
 "lon": 35.0024414,
 "tags": {
 "name": "Captain's Hotel",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q111855720"
 }
 },
 {
@@ -1863,7 +1868,8 @@
 "lon": 35.5893474,
 "tags": {
 "name": "King Hussein Bin Talal Convention Center",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q6411726"
 }
 },
 {
@@ -1941,7 +1947,8 @@
 "tourism": "hotel",
 "phone": "+962795168821",
 "addr:street": "شارع الملك حسين",
-"addr:city": "العقبة"
+"addr:city": "العقبة",
+"wikidata": "Q111123390"
 }
 },
 {
@@ -2942,7 +2949,8 @@
 "website": "https://www.booking.com/Share-nrnM98",
 "phone": "+962799042101",
 "addr:street": "Al Awdah street",
-"addr:city": "aqaba"
+"addr:city": "aqaba",
+"wikidata": "Q111997323"
 }
 },
 {
@@ -2963,7 +2971,8 @@
 "lon": 35.0006848,
 "tags": {
 "name": "Hakaia home",
-"tourism": "hostel"
+"tourism": "hostel",
+"wikidata": "Q111123385"
 }
 },
 {
@@ -3060,7 +3069,8 @@
 "name:en": "Movenpick",
 "name:ar": "موفنبيك",
 "tourism": "hotel",
-"addr:city": "العقبة"
+"addr:city": "العقبة",
+"wikidata": "Q111399732"
 }
 },
 {
@@ -4204,7 +4214,8 @@
 "website": "https://www.hyatt.com/grand-hyatt/en-US/ammgh-grand-hyatt-amman",
 "phone": "+962 6 465 1234",
 "addr:street": "Hussein Bin Ali St",
-"addr:city": "Amman"
+"addr:city": "Amman",
+"wikidata": "Q111399739"
 }
 },
 {
@@ -4381,7 +4392,8 @@
 "tourism": "hotel",
 "website": "https://www.sofiahotel.jo/",
 "phone": "+962 6 5357832;+962 6 5357831",
-"addr:housenumber": "4"
+"addr:housenumber": "4",
+"image": "https://photos.app.goo.gl/vRQErf1SDEZbUMydA"
 }
 },
 {
@@ -4618,7 +4630,10 @@
 "tags": {
 "name": "Rotana Tower",
 "name:en": "Rotana Tower",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q22948612",
+"wikimedia_commons": "Category:Rotana Amman",
+"image": "https://photos.app.goo.gl/7ug53cqEjvhyaT5RA"
 }
 },
 {
@@ -4658,7 +4673,8 @@
 "stars": "5",
 "website": "https://www.booking.com/hotel/jo/intercontinental-jordan.en.html?aid=8134623&no_rooms=1&group_adults=2",
 "addr:street": "شارع الكلية العلمية الإسلامية",
-"addr:city": "عمان"
+"addr:city": "عمان",
+"wikidata": "Q20768441"
 }
 },
 {
@@ -4674,7 +4690,10 @@
 "website": "https://www.leroyal.com/amman/",
 "phone": "+962 6 460 3000",
 "addr:street": "شارع المتنبي",
-"addr:housenumber": "8"
+"addr:housenumber": "8",
+"wikidata": "Q6507622",
+"wikimedia_commons": "Category:Le Royal Hotel Amman",
+"image": "https://photos.app.goo.gl/NCqB14YxvKm6rZhL9"
 }
 },
 {
@@ -4854,7 +4873,8 @@
 "addr:street": "King Hussein Street",
 "addr:housenumber": "1312",
 "addr:city": "Aqaba",
-"addr:country": "JO"
+"addr:country": "JO",
+"wikidata": "Q111855721"
 }
 },
 {
@@ -4905,7 +4925,8 @@
 "website": "https://www.hilton.com/en/hotels/aqjdtdi-doubletree-aqaba/",
 "phone": "+962-3-2093209",
 "addr:street": "Al-Hammamat Al-Tunisyya Street",
-"addr:city": "Aqaba"
+"addr:city": "Aqaba",
+"wikidata": "Q74812978"
 }
 },
 {
@@ -5074,7 +5095,8 @@
 "phone": "+962 6 534 9773;+962 6 53 9667;+962 79 901 6160",
 "addr:street": "Rifa'Ah Al Ansari Street",
 "addr:housenumber": "83",
-"addr:city": "Amman"
+"addr:city": "Amman",
+"image": "https://photos.app.goo.gl/t6nUdF6KFgyEWEpA6"
 }
 },
 {
@@ -5133,7 +5155,8 @@
 "tourism": "hotel",
 "website": "https://www.gerasahotel.com/",
 "phone": "+962 6 5300 666",
-"addr:street": "شارع الملكة رانيا العبد الله"
+"addr:street": "شارع الملكة رانيا العبد الله",
+"image": "https://photos.app.goo.gl/76KRZ8WrmhmGLNb67"
 }
 },
 {
@@ -5424,7 +5447,9 @@
 "tags": {
 "name": "W Amman",
 "tourism": "hotel",
-"website": "https://www.booking.com/hotel/jo/w-amman.en.html?aid=8134623&no_rooms=1&group_adults=2"
+"website": "https://www.booking.com/hotel/jo/w-amman.en.html?aid=8134623&no_rooms=1&group_adults=2",
+"wikidata": "Q24909634",
+"image": "https://photos.app.goo.gl/LLtwzZcbRewUKvmX8"
 }
 },
 {

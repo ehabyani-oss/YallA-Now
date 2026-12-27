@@ -1100,7 +1100,8 @@
 "website": "fairmontaden.con",
 "phone": "+967779999979",
 "addr:street": "شارع ساحل ابين",
-"addr:city": "مدينة عدن"
+"addr:city": "مدينة عدن",
+"image": "https://maps.app.goo.gl/kWxxqRnvFU3PBBim7"
 }
 },
 {
@@ -3036,7 +3037,8 @@
 "website": "https://hawtaPalaceHotel.com",
 "phone": "+9675425010",
 "addr:street": "Qaru Distrect",
-"addr:city": "Seiyun"
+"addr:city": "Seiyun",
+"image": "https://maps.app.goo.gl/AuaSunxC6FbWF1fh9"
 }
 },
 {
@@ -6308,7 +6310,8 @@
 "name": "فندق الساحل الذهبي",
 "name:en": "Gold Mohur Hotel",
 "name:ar": "فندق الساحل الذهبي",
-"tourism": "hotel"
+"tourism": "hotel",
+"wikidata": "Q1582656"
 }
 },
 {
