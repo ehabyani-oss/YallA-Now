@@ -13,7 +13,7 @@ import osmium
 
 KINDS = {'hotel', 'motel', 'hostel', 'guest_house'}
 TAGS = ('name', 'name:en', 'name:ar', 'tourism', 'stars', 'website', 'contact:website', 'phone', 'contact:phone',
-        'addr:street', 'addr:housenumber', 'addr:suburb', 'addr:city', 'addr:district', 'addr:province', 'is_in:city')
+        'addr:street', 'addr:housenumber', 'addr:suburb', 'addr:city', 'addr:district', 'addr:province', 'addr:country', 'is_in:city')
 
 
 class Hotels(osmium.SimpleHandler):

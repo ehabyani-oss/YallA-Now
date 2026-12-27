@@ -1,0 +1,18 @@
+# Geofabrik regions the "OSM hotels" workflow extracts, one per line. Editing this file and pushing runs the workflow.
+africa/egypt
+africa/morocco
+africa/algeria
+africa/tunisia
+africa/libya
+africa/sudan
+africa/mauritania
+africa/somalia
+africa/djibouti
+africa/comores
+asia/gcc-states
+asia/jordan
+asia/lebanon
+asia/syria
+asia/iraq
+asia/yemen
+asia/israel-and-palestine
